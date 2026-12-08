@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="My Trading Journal HK 教學濃縮版：9 個模組、36 課的純文字手機閱讀版。">
+<title>My Trading Journal HK 學習課程 · 教學濃縮版</title>
+<style>
+:root {
+  --bg: #fbfaf7;
+  --paper: #ffffff;
+  --ink: #20201e;
+  --muted: #6c6a64;
+  --line: #ded9cf;
+  --accent: #9c3f22;
+  --soft: #f4eee6;
+  --quiz: #f6f1e7;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  font-size: 17px;
+  line-height: 1.85;
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: #632611; }
+.wrap { width: min(100% - 32px, 760px); margin: 0 auto; padding: 28px 0 72px; }
+header.hero { padding: 12px 0 26px; border-bottom: 2px solid var(--ink); }
+.kicker { margin: 0 0 10px; color: var(--accent); font-size: .72rem; font-weight: 800; letter-spacing: .14em; }
+h1 { margin: 0 0 12px; font-size: clamp(2rem, 9vw, 3rem); line-height: 1.08; letter-spacing: -.045em; }
+.lead { margin: 0 0 14px; color: var(--muted); }
+.meta { margin: 0; color: var(--muted); font-size: .86rem; }
+.note { margin: 18px 0 0; padding: 14px 16px; border-left: 4px solid var(--accent); background: var(--soft); font-size: .92rem; }
+.note p { margin: 0; }
+.note p + p { margin-top: 6px; }
+h2 { margin: 48px 0 8px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 1.5rem; line-height: 1.25; letter-spacing: -.03em; }
+.module-sub { margin: 0 0 6px; color: var(--accent); font-size: .9rem; font-weight: 700; }
+.module-desc { margin: 0 0 12px; color: var(--muted); font-size: .94rem; }
+.toc { margin: 28px 0 0; padding: 18px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--paper); }
+.toc-title { margin: 0 0 10px; font-size: .78rem; font-weight: 800; letter-spacing: .12em; color: var(--muted); }
+.toc ol { margin: 0; padding-left: 1.3em; }
+.toc > ol > li { margin: 6px 0; font-weight: 700; }
+.toc-lessons { margin: 4px 0 10px; padding-left: 1.3em; font-weight: 400; font-size: .9rem; }
+.toc-lessons li { margin: 2px 0; }
+.lesson { padding: 26px 0 10px; border-top: 1px solid var(--line); }
+.lesson h3 { margin: 0 0 2px; font-size: 1.18rem; line-height: 1.45; letter-spacing: -.02em; }
+.lesson-number { color: var(--accent); font-size: .84rem; font-variant-numeric: tabular-nums; }
+.summary { margin: 14px 0 16px; font-size: 1rem; }
+.label { margin: 18px 0 4px; color: var(--muted); font-size: .74rem; font-weight: 800; letter-spacing: .1em; }
+ul { margin: 4px 0 12px; padding-left: 1.35em; }
+li { margin: 4px 0; }
+.checklist li::marker { content: "✓ "; color: #2f6b4f; }
+.drill { margin: 4px 0 12px; padding: 12px 14px; border-radius: 10px; background: var(--soft); }
+.quiz { margin: 20px 0 10px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--quiz); }
+.quiz .label { margin-top: 0; }
+.question { margin: 4px 0 8px; font-weight: 700; }
+.answer { margin: 0 0 4px; }
+.explain { margin: 0; color: var(--muted); font-size: .9rem; }
+.source { margin: 16px 0 0; color: var(--muted); font-size: .78rem; }
+.back { margin: 14px 0 0; font-size: .84rem; }
+.disclaimer { margin: 40px 0 0; padding-top: 18px; border-top: 2px solid var(--ink); color: var(--muted); font-size: .82rem; }
+footer { margin-top: 26px; color: var(--muted); font-size: .78rem; }
+@media (max-width: 520px) {
+  body { font-size: 16px; line-height: 1.8; }
+  .wrap { width: min(100% - 24px, 760px); padding-top: 20px; }
+  h2 { margin-top: 38px; }
+  .toc { padding: 14px 15px; }
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #171614;
+    --paper: #1f1e1b;
+    --ink: #eee9df;
+    --muted: #aaa397;
+    --line: #3b3832;
+    --accent: #e39a77;
+    --soft: #25221d;
+    --quiz: #24211b;
+  }
+  a:hover { color: #ffc1a1; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero" id="top">
+  <p class="kicker">MY TRADING JOURNAL HK · TEXT EDITION</p>
+  <h1>教學濃縮版</h1>
+  <p class="lead">把 9 個模組、36 課濃縮成一份可以喺手機慢慢睇嘅純文字筆記。沒有圖片、沒有影片、沒有外部資源。</p>
+  <p class="meta">36 課 · 9 個模組 · 最後更新 2026-12-07</p>
+  <div class="note">
+    <p><strong>用法：</strong>先用目錄跳去有興趣嘅模組；每課先讀摘要，再讀目標與檢查表。</p>
+    <p>開市前讀一次檢查表，收市後回答測驗，並把結果寫入交易日誌。</p>
+  </div>
+  <nav class="toc" aria-label="目錄">
+    <p class="toc-title">目錄 · CONTENTS</p>
+    <ol><li><a href="#m1">模組 1 · 基礎與交易優勢</a><ol class="toc-lessons"><li><a href="#m1l1">課程導覽：如何有效學習交易</a></li><li><a href="#m1l2">交易優勢與期望值 EV</a></li><li><a href="#m1l3">交易時段與時間</a></li><li><a href="#m1l4">單的種類與 Long/Short/SSR/Halt</a></li></ol></li><li><a href="#m2">模組 2 · 工具與工作流</a><ol class="toc-lessons"><li><a href="#m2l1">證券行與交易平台</a></li><li><a href="#m2l2">Trading Journal 與交易日誌</a></li><li><a href="#m2l3">Scanner、新聞與每日選股流程</a></li><li><a href="#m2l4">模擬交易、Hotkey 與 Daily Report Card</a></li></ol></li><li><a href="#m3">模組 3 · 選股</a><ol class="toc-lessons"><li><a href="#m3l1">選股是重中之重</a></li><li><a href="#m3l2">Stock in Play 與 0.1% 機會</a></li><li><a href="#m3l3">Low float、RVOL、Gap 與成交量</a></li><li><a href="#m3l4">建立每日 Watchlist</a></li></ol></li><li><a href="#m4">模組 4 · 技術分析與盤面</a><ol class="toc-lessons"><li><a href="#m4l1">技術分析 Introduction</a></li><li><a href="#m4l2">趨勢</a></li><li><a href="#m4l3">橫行區間</a></li><li><a href="#m4l4">盤面基礎與 Tape Reading</a></li><li><a href="#m4l5">VWAP、EMA 與過度延伸</a></li></ol></li><li><a href="#m5">模組 5 · Playbook 核心</a><ol class="toc-lessons"><li><a href="#m5l1">建立 Playbook 與 Anti-Playbook</a></li><li><a href="#m5l2">Breakout Play</a></li><li><a href="#m5l3">Second Day Play</a></li><li><a href="#m5l4">Bouncy Ball</a></li><li><a href="#m5l5">UCU Setup</a></li><li><a href="#m5l6">Range Play</a></li><li><a href="#m5l7">Trend Play</a></li></ol></li><li><a href="#m6">模組 6 · 高階 Setup</a><ol class="toc-lessons"><li><a href="#m6l1">Daily Over-extended Reversal</a></li><li><a href="#m6l2">Capitulation Trade</a></li><li><a href="#m6l3">No Man&#x27;s Land</a></li><li><a href="#m6l4">Easy Money Trade</a></li></ol></li><li><a href="#m7">模組 7 · 風險管理與倉位</a><ol class="toc-lessons"><li><a href="#m7l1">風險管理四招</a></li><li><a href="#m7l2">Position Sizing 與 Exponential Bet Sizing</a></li><li><a href="#m7l3">止損、R Multiple 與 Bad Day</a></li></ol></li><li><a href="#m8">模組 8 · 交易心理</a><ol class="toc-lessons"><li><a href="#m8l1">Bobblehead Concept</a></li><li><a href="#m8l2">Steady Strong vs Capitulatory</a></li><li><a href="#m8l3">面對逆境、失控與大輸</a></li></ol></li><li><a href="#m9">模組 9 · 實戰與持續進步</a><ol class="toc-lessons"><li><a href="#m9l1">建立自己的 Playbook 與 Daily Report Card</a></li><li><a href="#m9l2">30 天學習計劃與持續進步</a></li></ol></li></ol>
+  </nav>
+</header>
+
+<main>
+
+<section class="module" id="m1">
+  <h2>模組 1 · 基礎與交易優勢</h2>
+  <p class="module-sub">先建立正確框架，再談技術</p>
+  <p class="module-desc">交易不是背圖形，而是長期做正期望值的決策。這個模組先處理學習方法、EV、時間與下單規則。</p>
+  
+<article class="lesson" id="m1l1">
+  <h3><span class="lesson-number">1.1</span> 課程導覽：如何有效學習交易</h3>
+  <p class="meta">15 分鐘 · 入門 · 學習方法 · 刻意練習</p>
+  <p class="summary">先建立正確的學習框架：交易是技能，不是知識競賽。用「知識 → 刻意練習 → 實戰 → 覆盤」循環，把內容變成可重複的決策。</p>
+  <p class="label">本課目標</p>
+  <ul><li>分辨「知道」與「做到」的分別</li><li>設計每週的刻意練習</li><li>用交易日誌追蹤學習進度</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>固定每週學習時間</li><li>每次只專注一個概念</li><li>把規則寫成 if/then</li><li>用模擬或細注驗證</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">選一課，寫下 3 條明天開市前可以讀一次的可執行規則。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：這個課程最重要的學習目標是甚麼？</p><p class="answer">A：建立可重複、可檢驗的決策流程</p><p class="explain">交易沒有保證勝率，重點是建立長期正期望值、可重複的流程。</p></div>
+  <p class="source">原始內容：Chapter 5. 我如何學習交易、Oliver 的刻意練習計劃、如果我是新手，我會這樣學</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m1l2">
+  <h3><span class="lesson-number">1.2</span> 交易優勢與期望值 EV</h3>
+  <p class="meta">18 分鐘 · 入門 · EV · 期望值 · 風險回報</p>
+  <p class="summary">交易優勢不是「今次贏」，而是同一個 setup 重複做，長期期望值為正。EV 讓你接受單次虧損，專注在可重複的優勢。</p>
+  <p class="label">本課目標</p>
+  <ul><li>理解期望值的基本公式</li><li>分辨好交易與好結果</li><li>用 R 思考風險與回報</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>入場前寫下 risk 與 reward</li><li>只做正 EV 的機會</li><li>不因單次結果修改規則</li><li>用至少 20 筆交易評估</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">找最近 10 筆交易，計出每筆 R multiple，再計整體 EV。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：勝率 60%，每次贏 1R、輸 2R，長期期望值最可能是？</p><p class="answer">A：負 EV，因為 0.6×1 - 0.4×2 = -0.2R</p><p class="explain">勝率不是全部，R multiple 才是關鍵。這個例子長期是負 EV。</p></div>
+  <p class="source">原始內容：Chapter 4. 交易優勢 Expected Value、The Broken Slot Machine、The 0.1% of Stocks and Setups</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m1l3">
+  <h3><span class="lesson-number">1.3</span> 交易時段與時間</h3>
+  <p class="meta">14 分鐘 · 入門 · 時間 · 時段 · 執行</p>
+  <p class="summary">時間是 day trading 的過濾器。不同時段有不同流動性與參與者，同一 setup 在錯的時間會失效。</p>
+  <p class="label">本課目標</p>
+  <ul><li>知道開盤、中段、收盤的特性</li><li>選擇適合自己的交易時段</li><li>避開低質量時段</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>只在計劃時段交易</li><li>避開沒有成交量的時段</li><li>收市前減倉或平倉</li><li>記錄每筆交易時段</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">記錄一週每筆交易的時段與結果，找出自己最有優勢的時段。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：哪個時段最需要事先計劃？</p><p class="answer">A：開盤</p><p class="explain">開盤波動與陷阱最多，最需要預案與風險控制。</p></div>
+  <p class="source">原始內容：Chapter 4. Time 時間、Chapter 4. 單的種類與應用</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m1l4">
+  <h3><span class="lesson-number">1.4</span> 單的種類與 Long/Short/SSR/Halt</h3>
+  <p class="meta">20 分鐘 · 入門 · 下單 · Short · SSR · Halt</p>
+  <p class="summary">Order types、Long/Short、ETB/HTB/NTB/SSR/Halt 是執行層的基本語言。懂規則才不會在關鍵時刻做錯方向或無法平倉。</p>
+  <p class="label">本課目標</p>
+  <ul><li>分辨 market、limit、stop 單</li><li>理解 short sale 限制</li><li>知道 halt 與流動性風險</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>開市前確認可 short 名單</li><li>設定止損單</li><li>不用 market 追薄股票</li><li>知道 halt 風險</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">在交易平台找出 market、limit、stop 三種單，截圖並寫下使用時機。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：SSR 通常限制的是甚麼？</p><p class="answer">A：Short sale 的價格</p><p class="explain">SSR 是 short sale restriction，主要限制 short sale 的價格。</p></div>
+  <p class="source">原始內容：Chapter 4. 單的種類與應用、Chapter 4. Long, Short, ETB, HTB, NTB, SSR, Halt</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+</section>
+<section class="module" id="m2">
+  <h2>模組 2 · 工具與工作流</h2>
+  <p class="module-sub">把交易變成可重複的流程</p>
+  <p class="module-desc">平台、日誌、scanner、新聞、模擬交易與 hotkey，都是為了讓你在正確時間做正確的事。</p>
+  
+<article class="lesson" id="m2l1">
+  <h3><span class="lesson-number">2.1</span> 證券行與交易平台</h3>
+  <p class="meta">16 分鐘 · 入門 · 平台 · 證券行 · 工具</p>
+  <p class="summary">證券行是工具，不是策略。選擇平台要看佣金、成交、short 能力、資料與穩定度。</p>
+  <p class="label">本課目標</p>
+  <ul><li>比較不同平台</li><li>知道下單流程</li><li>避免平台風險</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>測試下單與平倉</li><li>確認 short 費與借貨</li><li>準備備用平台</li><li>記錄平台問題</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">列出你目前平台 3 個優點與 3 個風險，寫下備用方案。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：選擇交易平台最重要的條件是甚麼？</p><p class="answer">A：穩定、成交與風險控制能力</p><p class="explain">穩定與成交能力直接影響風險控制，比介面或單純低佣金重要。</p></div>
+  <p class="source">原始內容：Chapter 2. 證券行分享</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m2l2">
+  <h3><span class="lesson-number">2.2</span> Trading Journal 與交易日誌</h3>
+  <p class="meta">18 分鐘 · 入門 · 日誌 · 覆盤 · 數據</p>
+  <p class="summary">交易日誌不是記流水帳，而是把「決策 → 結果 → 修正」變成數據。好的日誌讓你看到自己的 pattern。</p>
+  <p class="label">本課目標</p>
+  <ul><li>記錄入場理由</li><li>標記 setup 與交易等級</li><li>每週回顧與修正</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>每筆交易截圖</li><li>標記 A/B/C/D 等級</li><li>寫一句教訓</li><li>每週只改一個變數</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">用同一格式記錄接下來 5 筆交易，週末做一次回顧。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：交易日誌最重要的作用是甚麼？</p><p class="answer">A：改善決策品質</p><p class="explain">日誌的價值在於找出決策 pattern，改善未來決策，而不是單純記錄盈虧。</p></div>
+  <p class="source">原始內容：Chapter 3. Trading Journal、每次的損失，都會有學習的機會</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m2l3">
+  <h3><span class="lesson-number">2.3</span> Scanner、新聞與每日選股流程</h3>
+  <p class="meta">20 分鐘 · 入門 · Scanner · 新聞 · 選股</p>
+  <p class="summary">Scanner 與新聞幫你找 stock in play。選股流程要固定，避免每天重新發明，亦避免被太多資訊牽著走。</p>
+  <p class="label">本課目標</p>
+  <ul><li>設定基本 scanner</li><li>過濾重要新聞</li><li>建立每日 watchlist</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>開市前 15 分鐘完成 watchlist</li><li>只選 3 至 5 隻</li><li>每隻寫下 catalyst</li><li>不用所有新聞都交易</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">用 scanner 建立明日 3 隻股票的 watchlist，寫下 catalyst 與關鍵價位。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：Scanner 的最主要作用是甚麼？</p><p class="answer">A：快速找出有異常的股票，作為分析起點</p><p class="explain">Scanner 幫你收窄範圍，但仍然需要人手分析與風險控制。</p></div>
+  <p class="source">原始內容：Chapter 3. Scanner 分享、Chapter 3. 免費新聞網分享、The Broken Slot Machine</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m2l4">
+  <h3><span class="lesson-number">2.4</span> 模擬交易、Hotkey 與 Daily Report Card</h3>
+  <p class="meta">22 分鐘 · 入門 · 模擬交易 · Hotkey · DRC</p>
+  <p class="summary">模擬交易、Hotkey 與 Daily Report Card 是把知識變成肌肉記憶的三件工具。先用模擬驗證流程，再用 hotkey 提升執行，最後用 DRC 每日評分。</p>
+  <p class="label">本課目標</p>
+  <ul><li>用模擬交易驗證流程</li><li>設定基本 hotkey</li><li>建立每日評分習慣</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>設定 3 個常用 hotkey</li><li>每日填 DRC</li><li>每週回顧 DRC</li><li>模擬穩定後才加大注碼</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">寫出你的 DRC 三條問題，貼在交易桌前。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：模擬交易最重要的目的是甚麼？</p><p class="answer">A：驗證並熟練交易流程</p><p class="explain">模擬交易用來驗證流程與建立肌肉記憶，不是用來證明自己會賺錢。</p></div>
+  <p class="source">原始內容：Chapter 3. 模擬交易工具、Chapter 3. My TD Hotkey and Setting、Chapter 10. Daily Report Card</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+</section>
+<section class="module" id="m3">
+  <h2>模組 3 · 選股</h2>
+  <p class="module-sub">選股是重中之重</p>
+  <p class="module-desc">大部分利潤來自少數 stock in play。這個模組教你用 catalyst、float、RVOL、gap 與 watchlist 找到它們。</p>
+  
+<article class="lesson" id="m3l1">
+  <h3><span class="lesson-number">3.1</span> 選股是重中之重</h3>
+  <p class="meta">16 分鐘 · 入門 · 選股 · Stock in Play · Edge</p>
+  <p class="summary">選錯股票，最好的技巧都會輸；選對股票，普通執行也可能賺。選股先於 setup，setup 只是入場時機。</p>
+  <p class="label">本課目標</p>
+  <ul><li>理解選股優先於技巧</li><li>建立基本過濾條件</li><li>放棄沒有 edge 的股票</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>只交易 stock in play</li><li>不因熟悉而交易</li><li>每日檢討 watchlist</li><li>沒有 catalyst 就放棄</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">回顧最近 10 筆交易，有幾筆真的是 stock in play？寫下其餘的交易為甚麼會發生。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：選股與 setup，哪一個應該先決定？</p><p class="answer">A：選股先，因為沒有 edge 的股票不應交易</p><p class="explain">選股決定有沒有優勢；setup 只是在有優勢的股票上等待入場時機。</p></div>
+  <p class="source">原始內容：Chapter 6. 選股、The Broken Slot Machine</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m3l2">
+  <h3><span class="lesson-number">3.2</span> Stock in Play 與 0.1% 機會</h3>
+  <p class="meta">18 分鐘 · 入門 · 0.1% · Stock in Play · Catalyst</p>
+  <p class="summary">0.1% 的機會提供大部分利潤：極端新聞、極端成交、極端走勢。你要學會辨認，並集中火力。</p>
+  <p class="label">本課目標</p>
+  <ul><li>辨認 0.1% 機會</li><li>理解 stock in play 的特徵</li><li>避免分散注意力</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>每日只找 1 至 3 個 0.1% 機會</li><li>寫下 catalyst</li><li>不為交易而交易</li><li>大機會才加大注碼</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">找出今日最強 3 隻股票，寫下它們為甚麼是 stock in play。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：0.1% 的機會是指甚麼？</p><p class="answer">A：稀有但高影響力的機會</p><p class="explain">0.1% 指稀有但影響力極大的機會，通常帶來大部分利潤。</p></div>
+  <p class="source">原始內容：The 0.1% of Stocks and Setups、The Broken Slot Machine、Stocks in Play Checklist</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m3l3">
+  <h3><span class="lesson-number">3.3</span> Low float、RVOL、Gap 與成交量</h3>
+  <p class="meta">20 分鐘 · 入門 · Float · RVOL · Gap · 成交量</p>
+  <p class="summary">Low float、RVOL、Gap 與成交量是選股的核心過濾器。它們決定股票是否容易出現單邊走勢。</p>
+  <p class="label">本課目標</p>
+  <ul><li>理解 float 的影響</li><li>計算 relative volume</li><li>辨認有效 gap</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>檢查 float、RVOL、gap、news</li><li>避免低流動性股票</li><li>寫下 catalyst</li><li>等價格確認</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">用 scanner 找 3 隻 RVOL 大於 3 的股票，寫下 float 與 catalyst。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：RVOL 是甚麼？</p><p class="answer">A：今日成交量相對平均成交量的倍數</p><p class="explain">RVOL 是 relative volume，衡量今日成交量相對過去平均的異常程度。</p></div>
+  <p class="source">原始內容：Low float stock 的玩法與風險、The Broken Slot Machine</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m3l4">
+  <h3><span class="lesson-number">3.4</span> 建立每日 Watchlist</h3>
+  <p class="meta">15 分鐘 · 入門 · Watchlist · 選股 · 計劃</p>
+  <p class="summary">每日 watchlist 是選股流程的輸出。好的 watchlist 少而精，有 catalyst、有關鍵價位、有計劃。</p>
+  <p class="label">本課目標</p>
+  <ul><li>建立 3 至 5 隻 watchlist</li><li>設定關鍵價位</li><li>分配注意力</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>開市前完成 watchlist</li><li>標記 A/B/C 優先次序</li><li>不超過 5 隻</li><li>沒有 setup 就不交易</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">建立明日 watchlist 表格，包含 catalyst、關鍵價位、setup 與風險。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：好的 watchlist 應該有幾多隻股票？</p><p class="answer">A：少而精，3 至 5 隻</p><p class="explain">注意力有限，少而精的 watchlist 才能專注執行。</p></div>
+  <p class="source">原始內容：Stocks in Play Checklist、Morning Game Plan、Chapter 3. Scanner 分享</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+</section>
+<section class="module" id="m4">
+  <h2>模組 4 · 技術分析與盤面</h2>
+  <p class="module-sub">讀結構，不讀預言</p>
+  <p class="module-desc">趨勢、區間、支撐阻力、VWAP、EMA、盤面與過度延伸，都是描述供需與風險位置的工具。</p>
+  
+<article class="lesson" id="m4l1">
+  <h3><span class="lesson-number">4.1</span> 技術分析 Introduction</h3>
+  <p class="meta">14 分鐘 · 入門 · 技術分析 · Price Action · 結構</p>
+  <p class="summary">技術分析不是預測，而是描述供需與風險位置。先學結構，再學指標。</p>
+  <p class="label">本課目標</p>
+  <ul><li>理解 price action 的角色</li><li>分辨趨勢與區間</li><li>避免指標過多</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>先畫關鍵價位</li><li>再看成交量</li><li>最後才看指標</li><li>保持圖表簡潔</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">選一隻股票，只畫 3 條關鍵價位，寫下每個價位的意義。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：技術分析最重要的角色是甚麼？</p><p class="answer">A：描述供需與定義風險位置</p><p class="explain">技術分析不是預言，而是幫你理解結構與定義風險。</p></div>
+  <p class="source">原始內容：Chapter 7. 技術分析 Introduction、Chapter 7. 技術分析例子</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m4l2">
+  <h3><span class="lesson-number">4.2</span> 趨勢</h3>
+  <p class="meta">16 分鐘 · 入門 · 趨勢 · Pullback · EMA</p>
+  <p class="summary">趨勢是 higher highs / higher lows 或 lower highs / lower lows。順勢交易的核心是等待回調與確認。</p>
+  <p class="label">本課目標</p>
+  <ul><li>辨認上升與下降趨勢</li><li>找 pullback 入場</li><li>避免追高</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>標記 HH/HL 或 LH/LL</li><li>等 pullback</li><li>不逆勢</li><li>用 trailing stop 保護利潤</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">找 3 隻上升趨勢股票，標記最近一次 pullback 與入場位。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：上升趨勢的定義是甚麼？</p><p class="answer">A：Higher highs 與 higher lows</p><p class="explain">上升趨勢由更高的高點與更高的低點構成。</p></div>
+  <p class="source">原始內容：Chapter 7. 論趨勢、PINS Uptrend Play</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m4l3">
+  <h3><span class="lesson-number">4.3</span> 橫行區間</h3>
+  <p class="meta">16 分鐘 · 入門 · 區間 · Support · Resistance · 突破</p>
+  <p class="summary">橫行區間是供需平衡。區間內低吸高拋，突破後才做趨勢。最危險的是區間中間。</p>
+  <p class="label">本課目標</p>
+  <ul><li>辨認區間</li><li>找支持與阻力</li><li>避免在中間交易</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>畫出上下邊界</li><li>只在邊界交易</li><li>等突破確認</li><li>假突破立即止損</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">找一隻區間股票，標記上下邊界與中間 no man&#x27;s land。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：區間中間通常應該怎樣做？</p><p class="answer">A：避免交易</p><p class="explain">區間中間是低勝率地帶，應等待邊界或突破。</p></div>
+  <p class="source">原始內容：Chapter 7. 論橫行區間、Range Play NCLH</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m4l4">
+  <h3><span class="lesson-number">4.4</span> 盤面基礎與 Tape Reading</h3>
+  <p class="meta">22 分鐘 · 進階 · Tape Reading · 盤面 · Level 2</p>
+  <p class="summary">盤面與 Tape Reading 是看即時買賣盤與成交，判斷誰在控制價格。它是短線執行的顯微鏡。</p>
+  <p class="label">本課目標</p>
+  <ul><li>看 Level 2 與 time and sales</li><li>辨認吸收與拒絕</li><li>用 tape 確認 setup</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>觀察 bid refill</li><li>看成交速度與方向</li><li>寫下 tape 結論</li><li>矛盾時降低注碼</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">選一隻股票觀察 10 分鐘 tape，記錄 3 個明顯現象。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：大 bid 一定代表股價會上升嗎？</p><p class="answer">A：不一定，要看是否被消耗與 refill</p><p class="explain">大 bid 可能被消耗，也可能有人不斷補回。要觀察雙方才知。</p></div>
+  <p class="source">原始內容：Chapter 8. 盤面基礎、Tape Read Secrets、NYCB Tape Reading</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m4l5">
+  <h3><span class="lesson-number">4.5</span> VWAP、EMA 與過度延伸</h3>
+  <p class="meta">20 分鐘 · 進階 · VWAP · EMA · 過度延伸</p>
+  <p class="summary">VWAP 與 EMA 是短線的動態參考。過度延伸則是價格離平均值太遠，反轉風險上升，但不代表立即反轉。</p>
+  <p class="label">本課目標</p>
+  <ul><li>使用 VWAP</li><li>使用 EMA</li><li>衡量過度延伸</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>標記 VWAP 與 20EMA</li><li>計算價格與 EMA 距離</li><li>等 price acceptance</li><li>不單靠延伸做逆勢</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">找一隻股票，計算現價與 20EMA 的距離百分比。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：VWAP 是甚麼？</p><p class="answer">A：成交量加權平均價</p><p class="explain">VWAP 是 Volume Weighted Average Price，成交量加權平均價。</p></div>
+  <p class="source">原始內容：My Price Action Lesson 5: VWAP、如何定義及衡量過度延伸、移動平均線概述</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+</section>
+<section class="module" id="m5">
+  <h2>模組 5 · Playbook 核心</h2>
+  <p class="module-sub">把 setup 寫成可重複的手冊</p>
+  <p class="module-desc">Breakout、Second Day、Bouncy Ball、UCU、Range、Trend。每個 setup 都要有入場、止損、目標與注碼規則。</p>
+  
+<article class="lesson" id="m5l1">
+  <h3><span class="lesson-number">5.1</span> 建立 Playbook 與 Anti-Playbook</h3>
+  <p class="meta">20 分鐘 · 入門 · Playbook · Anti-Playbook · 規則</p>
+  <p class="summary">Playbook 是你的 if/then 手冊；Anti-Playbook 是你絕對不做的事。兩者一起定義你的 edge。</p>
+  <p class="label">本課目標</p>
+  <ul><li>寫出第一個 playbook</li><li>列出 anti-playbook</li><li>用規則取代感覺</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>每個 setup 寫一頁</li><li>列出 3 條 anti-playbook</li><li>每週更新</li><li>開市前讀一次</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">寫出你的第一個 playbook：setup、entry、stop、target、size。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：Anti-Playbook 的主要用途是甚麼？</p><p class="answer">A：避免負 EV 行為</p><p class="explain">Anti-playbook 幫你避開不該做的交易，减少負 EV 行為。</p></div>
+  <p class="source">原始內容：Chapter 10. Playbook、Chapter 10. Anti-Playbook、建立 Playbook 的好處</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m5l2">
+  <h3><span class="lesson-number">5.2</span> Breakout Play</h3>
+  <p class="meta">20 分鐘 · 入門 · Breakout · 突破 · 成交量</p>
+  <p class="summary">Breakout 是在關鍵價位突破後順勢入場。成功的突破需要成交量、盤整與市場配合。</p>
+  <p class="label">本課目標</p>
+  <ul><li>找 breakout 機會</li><li>確認成交量</li><li>設定止損與目標</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>畫出關鍵阻力</li><li>等成交量確認</li><li>止損放突破位下方</li><li>不追太遠</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">找 3 個 breakout setup，標記 entry、stop、target。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：Breakout 最重要的確認是甚麼？</p><p class="answer">A：成交量</p><p class="explain">成交量代表參與者與需求，是突破有效性的重要確認。</p></div>
+  <p class="source">原始內容：Breakout Trade、如何提昇 Breakout Trade 勝率、My Playbook Trade: Breakout Play</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m5l3">
+  <h3><span class="lesson-number">5.3</span> Second Day Play</h3>
+  <p class="meta">18 分鐘 · 入門 · Second Day · 延續 · Stock in Play</p>
+  <p class="summary">Second Day Play 是炒昨日強勢股的第二日延續。重點是昨日有明確 catalyst，今日開盤仍然強。</p>
+  <p class="label">本課目標</p>
+  <ul><li>辨認 second day 機會</li><li>找入場位</li><li>控制追高風險</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>檢查昨日 catalyst</li><li>今日 relative strength</li><li>不追太遠</li><li>止損明確</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">找 1 隻昨日強勢股，寫下今日 second day 計劃。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：Second Day Play 的核心是甚麼？</p><p class="answer">A：炒昨日強勢的延續</p><p class="explain">Second day play 是炒昨日有 catalyst 的強勢股，在第二日延續。</p></div>
+  <p class="source">原始內容：Second Day Playbook 研究、Second Day Play Example、Perfect Example of Second Day Play: IQ</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m5l4">
+  <h3><span class="lesson-number">5.4</span> Bouncy Ball</h3>
+  <p class="meta">18 分鐘 · 進階 · Bouncy Ball · 反彈 · Capitulation</p>
+  <p class="summary">Bouncy Ball 是急跌後的反彈 setup。重點是等拋售耗盡，而不是接飛刀。</p>
+  <p class="label">本課目標</p>
+  <ul><li>辨認拋售耗盡</li><li>等反彈確認</li><li>設定風險</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>等拋售停止</li><li>等反彈確認</li><li>止損放近期低點</li><li>不接飛刀</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">找 1 個 bouncy ball 例子，標記進場與止損。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：Bouncy Ball 是順勢還是逆勢？</p><p class="answer">A：逆勢反彈</p><p class="explain">Bouncy Ball 是急跌後的逆勢反彈交易。</p></div>
+  <p class="source">原始內容：My Best Easy Layup Setup: Bouncy Ball、Second Day Play + Bouncy Ball: CRWD、Bouncy Ball Example</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m5l5">
+  <h3><span class="lesson-number">5.5</span> UCU Setup</h3>
+  <p class="meta">15 分鐘 · 入門 · UCU · 趨勢延續 · 整理</p>
+  <p class="summary">UCU 是 Uptrend、Consolidation、Uptrend：上升趨勢、橫行整理、再次上升。它是趨勢延續的典型結構。</p>
+  <p class="label">本課目標</p>
+  <ul><li>辨認 UCU 結構</li><li>找突破入場</li><li>控制風險</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>標記 U、C、U 三段</li><li>等突破</li><li>不買在整理中間</li><li>成交量確認</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">找 1 隻 UCU 股票，標記三段與入場位。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：UCU 代表甚麼？</p><p class="answer">A：上升、整理、上升</p><p class="explain">UCU 是 Uptrend、Consolidation、Uptrend 的縮寫。</p></div>
+  <p class="source">原始內容：My Setup: Uptrend-Consolidation-Uptrend、UCU Setup 實例</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m5l6">
+  <h3><span class="lesson-number">5.6</span> Range Play</h3>
+  <p class="meta">16 分鐘 · 入門 · Range · 均值回歸 · 區間</p>
+  <p class="summary">Range Play 是在區間邊界做均值回歸：低位買、高位賣，突破則停止。</p>
+  <p class="label">本課目標</p>
+  <ul><li>找區間</li><li>在邊界交易</li><li>設定止損</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>畫出上下邊界</li><li>只在邊界交易</li><li>突破止損</li><li>不交易中間</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">找 1 隻區間股票，寫下上下邊界與入場計劃。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：Range Play 應該在哪裡進場？</p><p class="answer">A：區間邊界</p><p class="explain">區間邊界的風險回報較好，中間是低勝率地帶。</p></div>
+  <p class="source">原始內容：Chapter 7. My Setup: Range Play、Range Play NCLH</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m5l7">
+  <h3><span class="lesson-number">5.7</span> Trend Play</h3>
+  <p class="meta">18 分鐘 · 入門 · Trend · 順勢 · Pullback</p>
+  <p class="summary">Trend Play 是順勢交易：等待趨勢回調，然後在動能恢復時入場。</p>
+  <p class="label">本課目標</p>
+  <ul><li>辨認趨勢</li><li>找 pullback 入場</li><li>持倉與移動止損</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>標記趨勢結構</li><li>等 pullback</li><li>用 trailing stop</li><li>不逆勢</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">找 1 隻趨勢股票，寫下 pullback 入場計劃與 trailing stop。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：Trend Play 的最佳入場時機是甚麼？</p><p class="answer">A：趨勢回調後動能恢復</p><p class="explain">順勢交易等待回調，然後在動能恢復時入場。</p></div>
+  <p class="source">原始內容：Chapter 7. My Setup: Trend Play、PINS Uptrend Play</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+</section>
+<section class="module" id="m6">
+  <h2>模組 6 · 高階 Setup</h2>
+  <p class="module-sub">極端機會，極端紀律</p>
+  <p class="module-desc">Daily Over-extended、Capitulation、No Man&#x27;s Land、Easy Money Trade。這些 setup 風險高，但也是大錢所在。</p>
+  
+<article class="lesson" id="m6l1">
+  <h3><span class="lesson-number">6.1</span> Daily Over-extended Reversal</h3>
+  <p class="meta">20 分鐘 · 進階 · Over-extended · 均值回歸 · 反轉</p>
+  <p class="summary">Daily Over-extended Reversal 是炒日線過度延伸後的均值回歸。重點是極端、成交量與反轉確認。</p>
+  <p class="label">本課目標</p>
+  <ul><li>辨認日線過度延伸</li><li>等反轉確認</li><li>設定風險與目標</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>計算延伸程度</li><li>等反轉確認</li><li>止損放極端點</li><li>不接飛刀</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">找 1 隻日線過度延伸股票，標記反轉位與目標。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：Daily Over-extended Reversal 屬於哪一類策略？</p><p class="answer">A：均值回歸</p><p class="explain">它是押注過度延伸後回到平均值，屬於均值回歸。</p></div>
+  <p class="source">原始內容：Playbook 研究: Daily Over-extended Reversal、Daily Over extended Short: MPW、Market Update: Daily over extended Stocks</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m6l2">
+  <h3><span class="lesson-number">6.2</span> Capitulation Trade</h3>
+  <p class="meta">22 分鐘 · 進階 · Capitulation · 逆勢 · 成交量</p>
+  <p class="summary">Capitulation 是恐慌性拋售或搶購的末端。只有當價格與成交量同時極端，反轉機會才值得考慮。</p>
+  <p class="label">本課目標</p>
+  <ul><li>辨認 capitulation</li><li>分辨 steady strong</li><li>等確認才逆勢</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>檢查 bar 幅度與成交量</li><li>不逆勢 steady strong</li><li>等反轉確認</li><li>止損極端點</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">找 1 個 capitulation 例子，寫下價格與成交量怎樣極端。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：Capitulation 最重要的兩個條件是甚麼？</p><p class="answer">A：價格與成交量極端</p><p class="explain">Capitulation 需要價格與成交量同時出現極端加速。</p></div>
+  <p class="source">原始內容：Capitulation Trade Evernotes Playbook、Daily Capitulation Playbook: XPEV, TAL、Monthly Live Meeting: Daily Capitulation Play</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m6l3">
+  <h3><span class="lesson-number">6.3</span> No Man&#x27;s Land</h3>
+  <p class="meta">16 分鐘 · 進階 · No Man&#x27;s Land · Over trading · 區間</p>
+  <p class="summary">No Man&#x27;s Land 是區間中間的低勝率地帶。專業交易者會避開，而不是硬做。</p>
+  <p class="label">本課目標</p>
+  <ul><li>辨認 No Man&#x27;s Land</li><li>設定交易規則</li><li>減少 over trading</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>標記 No Man&#x27;s Land</li><li>降低注碼或不做</li><li>等突破或跌破</li><li>記錄有此類交易的天數</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">回顧今日交易，有無在 No Man&#x27;s Land 進場？寫下當時原因。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：No Man&#x27;s Land 通常應該怎樣做？</p><p class="answer">A：避免交易，等待明確突破</p><p class="explain">No Man&#x27;s Land 是低勝率地帶，應避免交易，等待明確方向。</p></div>
+  <p class="source">原始內容：No Man&#x27;s Land</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m6l4">
+  <h3><span class="lesson-number">6.4</span> Easy Money Trade</h3>
+  <p class="meta">18 分鐘 · 進階 · Easy Money · 穩定 · 重複</p>
+  <p class="summary">Easy Money Trade 是穩定、可重複、低風險、高勝率的 setup。先靠它建立穩定 P&amp;L，再放大。</p>
+  <p class="label">本課目標</p>
+  <ul><li>找出自己的 easy money trade</li><li>重複執行</li><li>穩定後才 size up</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>找出最穩定的 setup</li><li>每日重複</li><li>記錄勝率與 R</li><li>穩定後才 size up</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">寫下你最穩定、最可重複的 setup，並定義入場與止損。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：Easy Money Trade 的目標是甚麼？</p><p class="answer">A：穩定、可重複的利潤</p><p class="explain">Easy money trade 重點是穩定與可重複，建立長期 P&amp;L。</p></div>
+  <p class="source">原始內容：Easy Money Trades Make Trading Careers、Lance&#x27;s Concept: Easy Money Trade</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+</section>
+<section class="module" id="m7">
+  <h2>模組 7 · 風險管理與倉位</h2>
+  <p class="module-sub">先存活，再盈利</p>
+  <p class="module-desc">風險管理、position sizing、R multiple、bad day 規則。這些決定你能不能在市場留下來。</p>
+  
+<article class="lesson" id="m7l1">
+  <h3><span class="lesson-number">7.1</span> 風險管理四招</h3>
+  <p class="meta">20 分鐘 · 入門 · 風險管理 · Position Size · 1R</p>
+  <p class="summary">風險管理不是止損咁簡單，而是控制每筆交易、每日、每週的風險總量。</p>
+  <p class="label">本課目標</p>
+  <ul><li>設定每筆風險</li><li>設定每日上限</li><li>避免爆倉</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>入場前計算 size</li><li>設定每日最大虧損</li><li>達上限停手</li><li>連續虧損降低注碼</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">計算你的 1R 金額，寫下每日最大虧損與停手規則。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：Position size 主要由甚麼決定？</p><p class="answer">A：風險金額與止損距離</p><p class="explain">倉位大小由可承受風險與止損距離計算，不是凭感覺。</p></div>
+  <p class="source">原始內容：Chapter 9. 風險管理、Your Real Risk Part 1、Day Trade 風險管理 Step by Step</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m7l2">
+  <h3><span class="lesson-number">7.2</span> Position Sizing 與 Exponential Bet Sizing</h3>
+  <p class="meta">20 分鐘 · 進階 · Position Sizing · 注碼 · A/B/C/D</p>
+  <p class="summary">Exponential Bet Sizing 是根據機會質量調整注碼：A 級大注，C/D 級細注或不注。</p>
+  <p class="label">本課目標</p>
+  <ul><li>分辨 A/B/C/D 交易</li><li>按質量調整注碼</li><li>避免過度交易</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>每筆標記 A/B/C/D</li><li>A 級才加大</li><li>D 級不做</li><li>先穩定 easy money</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">將最近 10 筆交易分為 A/B/C/D，寫下分類理由。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：Exponential Bet Sizing 的前提是甚麼？</p><p class="answer">A：能分辨交易機會質量</p><p class="explain">你必須能區分 A/B/C/D 級機會，才能按質量調整注碼。</p></div>
+  <p class="source">原始內容：Exponential Bet Sizing、Lance 對交易機會分級的討論</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m7l3">
+  <h3><span class="lesson-number">7.3</span> 止損、R Multiple 與 Bad Day</h3>
+  <p class="meta">18 分鐘 · 進階 · 止損 · R Multiple · Bad Day</p>
+  <p class="summary">止損是風險定義，不是預測。R multiple 幫你用統一單位衡量交易，bad day 規則幫你保住資本。</p>
+  <p class="label">本課目標</p>
+  <ul><li>用 R multiple 衡量交易</li><li>設定合理止損</li><li>處理壞日子</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>每筆記錄 1R</li><li>不擴大止損</li><li>計算 R multiple</li><li>Bad day 停手</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">計算最近 10 筆交易的 R multiple，找出平均 R。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：R multiple 是甚麼？</p><p class="answer">A：盈利或虧損相對初始風險的倍數</p><p class="explain">R multiple 用初始風險作為單位，衡量交易結果。</p></div>
+  <p class="source">原始內容：Your Real Risk Part 1、什麼時候不該遵循系統的停損指示、Chapter 9. 風險管理</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+</section>
+<section class="module" id="m8">
+  <h2>模組 8 · 交易心理</h2>
+  <p class="module-sub">處理結果，專注過程</p>
+  <p class="module-desc">Bobblehead、Steady Strong vs Capitulatory、逆境與失控。心理不是安慰，而是風險管理的一部分。</p>
+  
+<article class="lesson" id="m8l1">
+  <h3><span class="lesson-number">8.1</span> Bobblehead Concept</h3>
+  <p class="meta">18 分鐘 · 進階 · 心理 · 過程 · EV</p>
+  <p class="summary">Bobblehead Concept：專注可控的過程與長期期望值，不被每日 P&amp;L 牽動。</p>
+  <p class="label">本課目標</p>
+  <ul><li>分清過程與結果</li><li>接受虧損為學習機會</li><li>建立長期成長心態</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>每日寫過程分數</li><li>不看 P&amp;L 決定自我價值</li><li>記錄學到的錯誤</li><li>專注可控行動</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">寫下今日 3 個可控行動，並為自己的過程打分。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：Bobblehead Concept 的重點是甚麼？</p><p class="answer">A：專注過程與長期期望值</p><p class="explain">Bobblehead 強調專注可控過程與長期 EV，不被每日 P&amp;L 牽動。</p></div>
+  <p class="source">原始內容：Bobblehead Concept</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m8l2">
+  <h3><span class="lesson-number">8.2</span> Steady Strong vs Capitulatory</h3>
+  <p class="meta">18 分鐘 · 進階 · Steady Strong · Capitulation · 逆勢</p>
+  <p class="summary">穩定趨勢不要逆勢；只有價格與成交量極端加速，才是 capitulation。升得多不是做空理由。</p>
+  <p class="label">本課目標</p>
+  <ul><li>分辨穩定強勢與恐慌走勢</li><li>避免逆勢</li><li>等待極端信號</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>看 slope</li><li>看成交量</li><li>看離 EMA 距離</li><li>不逆勢穩定趨勢</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">找 1 隻 steady strong 與 1 隻 capitulation 股票，寫下分別。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：股票升了很多，是否應該立即做空？</p><p class="answer">A：不是，要看是否出現 capitulation</p><p class="explain">升得多不是理由。只有價格與成交量極端加速，才考慮逆勢。</p></div>
+  <p class="source">原始內容：Steady Strong vs Capitulatory、如何定義及衡量過度延伸、移動平均線概述</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m8l3">
+  <h3><span class="lesson-number">8.3</span> 面對逆境、失控與大輸</h3>
+  <p class="meta">20 分鐘 · 進階 · 逆境 · 失控 · 檢討</p>
+  <p class="summary">面對逆境、失控與大輸，第一步是停手，第二步是分析，第三步是修正規則。</p>
+  <p class="label">本課目標</p>
+  <ul><li>辨認失控</li><li>建立停手規則</li><li>把虧損變成修正</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>設停手規則</li><li>寫決策鏈檢討</li><li>下一日細注</li><li>不報復交易</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">寫一個最近虧損的決策鏈：信念、決定、結果、新規則。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：大輸之後第一步應該做甚麼？</p><p class="answer">A：停手，冷靜分析</p><p class="explain">停手可以避免情緒化決策，之後再分析與修正。</p></div>
+  <p class="source">原始內容：我分享一下我會點樣面對逆境、每次的損失，都會有學習的機會、交易時的心態、希望、貪婪、The Best Trades Do Not Look Back</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+</section>
+<section class="module" id="m9">
+  <h2>模組 9 · 實戰與持續進步</h2>
+  <p class="module-sub">把課程變成自己的系統</p>
+  <p class="module-desc">用 Playbook、日誌與 Daily Report Card 建立 SOP，再用 30 天計劃把一個 setup 練到穩定。</p>
+  
+<article class="lesson" id="m9l1">
+  <h3><span class="lesson-number">9.1</span> 建立自己的 Playbook 與 Daily Report Card</h3>
+  <p class="meta">18 分鐘 · 進階 · SOP · DRC · 系統</p>
+  <p class="summary">把課程變成自己的系統：用 Playbook、日誌與 Daily Report Card 建立可重複的交易流程。</p>
+  <p class="label">本課目標</p>
+  <ul><li>整合所學</li><li>建立交易 SOP</li><li>持續改進</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>寫出每日 SOP</li><li>每日填 DRC</li><li>每週改一個變數</li><li>每月統計</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">寫出你的每日交易 SOP，由開市前到收市後。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：交易系統化最重要的是甚麼？</p><p class="answer">A：可重複與可檢驗的流程</p><p class="explain">系統化讓流程可重複、可檢驗，才能持續改進。</p></div>
+  <p class="source">原始內容：Chapter 10. Playbook、Chapter 10. Daily Report Card、My Playbook</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+<article class="lesson" id="m9l2">
+  <h3><span class="lesson-number">9.2</span> 30 天學習計劃與持續進步</h3>
+  <p class="meta">20 分鐘 · 進階 · 30 天 · 刻意練習 · 進步</p>
+  <p class="summary">30 天學習計劃：用少量、重複、刻意練習，把一個 setup 練到穩定，再擴展。</p>
+  <p class="label">本課目標</p>
+  <ul><li>設計 30 天計劃</li><li>練習刻意練習</li><li>追蹤進度</li></ul>
+  <p class="label">實戰檢查表</p>
+  <ul class="checklist"><li>選一個 setup</li><li>每日練習</li><li>週末檢討</li><li>不比較短期成績</li></ul>
+  <p class="label">今日練習</p>
+  <p class="drill">寫下你的 30 天計劃：每週目標、每日練習、檢討方式。</p>
+  <div class="quiz"><p class="label">快速測驗</p><p class="question">Q：30 天計劃最重要的是甚麼？</p><p class="answer">A：重複與刻意練習一個目標</p><p class="explain">少量、重複、刻意練習，比一次學很多更有效。</p></div>
+  <p class="source">原始內容：Oliver 的刻意練習計劃、學習階段、Lance 對新手的建議、Mindset in the A.M.</p>
+  <p class="back"><a href="#top">↑ 返回目錄</a></p>
+</article>
+</section>
+</main>
+
+<p class="disclaimer">學習聲明：本頁是根據 My Trading Journal HK 內容重新編排的濃縮學習筆記，只供教育與個人研究用途，不構成投資建議。交易涉及風險，任何策略都可能在特定市況下失效。完整文章、影片與原始內容請在電腦版開啟。</p>
+<footer>My Trading Journal HK · 教學濃縮版 · 2026-12-07</footer>
+</div>
+</body>
+</html>
