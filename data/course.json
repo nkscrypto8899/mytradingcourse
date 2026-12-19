@@ -1,0 +1,4114 @@
+{
+  "meta": {
+    "title": "My Trading Journal HK 學習課程 v2",
+    "subtitle": "由 707 篇文章整理而成的刻意練習課程：規則、原文、練習、覆盤、重溫",
+    "version": "2.0",
+    "updated": "2026-12-19",
+    "lessonCount": 36,
+    "moduleCount": 9,
+    "sourceStats": {
+      "posts": 707,
+      "patreonVideos": 84,
+      "youtubeVideos": 113,
+      "collections": 15,
+      "chats": 556
+    },
+    "rubric": [
+      {
+        "name": "概念準確度",
+        "levels": [
+          "混淆或講錯，要靠提示才答得出。",
+          "講得出定義，但未識用自己的例子解釋。",
+          "能用自己的話解釋，並指出至少一個常見誤解。"
+        ]
+      },
+      {
+        "name": "規則應用到新案例",
+        "levels": [
+          "靠感覺，或直接看答案。",
+          "要對照筆記才做得到。",
+          "未看答案前能寫出 if/then 決定同理由。"
+        ]
+      },
+      {
+        "name": "風險與紀律",
+        "levels": [
+          "冇止蝕、冇倉位計劃。",
+          "有寫，但唔完整或事後才補。",
+          "入場前寫齊止蝕、目標、R 同最大虧損。"
+        ]
+      },
+      {
+        "name": "覆盤與修正",
+        "levels": [
+          "只看賺蝕。",
+          "有記錄錯處，但未寫修正。",
+          "寫出具體下一次修正動作，並排定重溫日期。"
+        ]
+      }
+    ],
+    "reviewSchedule": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "framework": [
+      "先讀本課目標，知道今次只練一個具體動作。",
+      "回到博主原文，將概念寫成 if/then 規則卡。",
+      "做盲測練習：先寫決定與理由，再看答案或之後走勢。",
+      "用 Rubric 自評，找出一個錯處並重做同類案例。",
+      "排定 1／3／7／14／30 日重溫，將弱點寫入交易日誌。"
+    ],
+    "plan": [
+      {
+        "week": 1,
+        "theme": "建立正確框架",
+        "lessonIds": [
+          "m1l1",
+          "m1l2",
+          "m1l3"
+        ],
+        "focus": "用 EV 同時間過濾，寫低自己嘅學習弱點。",
+        "review": "重溫本週 3 課的規則卡；日誌記錄 3 筆 EV 計算。"
+      },
+      {
+        "week": 2,
+        "theme": "執行層與日誌",
+        "lessonIds": [
+          "m1l4",
+          "m2l1",
+          "m2l2"
+        ],
+        "focus": "熟習單種、平台流程，開始完整交易日誌。",
+        "review": "重溫上週 EV；檢查 5 日誌完整度。"
+      },
+      {
+        "week": 3,
+        "theme": "Scanner 與選股優先",
+        "lessonIds": [
+          "m2l3",
+          "m2l4",
+          "m3l1"
+        ],
+        "focus": "固定盤前流程，產出第一份 3 隻 watchlist。",
+        "review": "重溫單種／平台；用 watchlist 對照實際走勢。"
+      },
+      {
+        "week": 4,
+        "theme": "Stock in Play",
+        "lessonIds": [
+          "m3l2",
+          "m3l3",
+          "m3l4"
+        ],
+        "focus": "用 0.1%、RVOL、float 過濾，建立每日 3–5 隻名單。",
+        "review": "階段回顧：重做 M1–M3 的 5 條錯題；檢查 watchlist 命中率。"
+      },
+      {
+        "week": 5,
+        "theme": "結構與趨勢",
+        "lessonIds": [
+          "m4l1",
+          "m4l2",
+          "m4l3"
+        ],
+        "focus": "用裸圖講出趨勢／區間，標出 10 張圖的結構。",
+        "review": "重溫 M3 選股規則；用 5 張新圖重測。"
+      },
+      {
+        "week": 6,
+        "theme": "盤面與 Playbook",
+        "lessonIds": [
+          "m4l4",
+          "m4l5",
+          "m5l1"
+        ],
+        "focus": "用 tape 確認一次入場；寫出第一個 playbook。",
+        "review": "重溫趨勢／區間；用歷史案例測試 playbook。"
+      },
+      {
+        "week": 7,
+        "theme": "核心 Playbook（一）",
+        "lessonIds": [
+          "m5l2",
+          "m5l3",
+          "m5l4"
+        ],
+        "focus": "每個 setup 做 5 個盲測案例，先寫後對。",
+        "review": "重溫 playbook 規則；統計 15 個案例的入場正確率。"
+      },
+      {
+        "week": 8,
+        "theme": "核心 Playbook（二）",
+        "lessonIds": [
+          "m5l5",
+          "m5l6",
+          "m5l7"
+        ],
+        "focus": "完成 UCU／Range／Trend 的盲測與比較。",
+        "review": "階段回顧：重做 M4–M5 的 10 條錯題；更新 playbook。"
+      },
+      {
+        "week": 9,
+        "theme": "高階 Setup",
+        "lessonIds": [
+          "m6l1",
+          "m6l2",
+          "m6l3"
+        ],
+        "focus": "每日找 3 隻極端股票，練習分辨機會與雜訊。",
+        "review": "重溫 M5 全部規則；檢查 No Man's Land 入場次數。"
+      },
+      {
+        "week": 10,
+        "theme": "風險與注碼",
+        "lessonIds": [
+          "m6l4",
+          "m7l1",
+          "m7l2"
+        ],
+        "focus": "寫低每筆／每日上限，將 10 筆交易分 A/B/C/D。",
+        "review": "重溫高階 setup；核對風險上限遵守率。"
+      },
+      {
+        "week": 11,
+        "theme": "止損與心理",
+        "lessonIds": [
+          "m7l3",
+          "m8l1",
+          "m8l2"
+        ],
+        "focus": "用 R 記錄 10 筆；每日寫過程分與結果分。",
+        "review": "重溫風險規則；統計「好交易但輸錢」比例。"
+      },
+      {
+        "week": 12,
+        "theme": "整合與 30 天計劃",
+        "lessonIds": [
+          "m8l3",
+          "m9l1",
+          "m9l2"
+        ],
+        "focus": "完成個人 Playbook、DRC 與 30 天弱點計劃。",
+        "review": "總結：比較第 1 週與第 12 週的遵守率、錯誤次數同 R 分佈。"
+      }
+    ],
+    "onlineBase": "https://nkscrypto8899.github.io/mytradingcourse/",
+    "sourceLinks": "Original Patreon posts"
+  },
+  "modules": [
+    {
+      "id": "m1",
+      "number": 1,
+      "title": "基礎與交易優勢",
+      "subtitle": "先建立正確框架，再談技術",
+      "description": "交易不是背圖形，而是長期做正期望值的決策。這個模組先處理學習方法、EV、時間與下單規則。",
+      "lessons": [
+        {
+          "id": "m1l1",
+          "number": 1,
+          "title": "課程導覽：如何有效學習交易",
+          "duration": "15 分鐘",
+          "level": "入門",
+          "summary": "先建立正確的學習框架：交易是技能，不是知識競賽。用「知識 → 刻意練習 → 實戰 → 覆盤」循環，把內容變成可重複的決策。",
+          "objectives": [
+            "分辨「知道」與「做到」的分別",
+            "設計每週的刻意練習",
+            "用交易日誌追蹤學習進度"
+          ],
+          "sections": [
+            {
+              "heading": "為什麼看很多教學仍然不穩定",
+              "paragraphs": [
+                "交易知識很容易取得，但市場獎勵的是執行力。你知道要止損，不等於你在虧損時會止損；你知道要等 setup，不等於你會放棄一筆衝動交易。",
+                "真正進步來自刻意練習：把一個弱點拆細，設計重複練習，再用實戰結果修正。這與單純「炒多幾年」不同。"
+              ]
+            },
+            {
+              "heading": "這個課程怎樣用",
+              "paragraphs": [
+                "每課先看摘要與目標，再回到原始影片或文章吸收完整內容。之後做一個小練習，最後用測驗確認自己是否理解。",
+                "不要一次看完 36 課。建議一週 2 至 3 課，每次只專注一個概念，並把規則寫成 if/then 句式。"
+              ]
+            }
+          ],
+          "checklist": [
+            "固定每週學習時間",
+            "每次只專注一個概念",
+            "把規則寫成 if/then",
+            "用模擬或細注驗證"
+          ],
+          "drill": "選一課，寫下 3 條明天開市前可以讀一次的可執行規則。",
+          "quiz": {
+            "question": "這個課程最重要的學習目標是甚麼？",
+            "options": [
+              "記住所有技術指標",
+              "建立可重複、可檢驗的決策流程",
+              "每日都要交易",
+              "找到保證勝率的 setup"
+            ],
+            "answer": 1,
+            "explain": "交易沒有保證勝率，重點是建立長期正期望值、可重複的流程。"
+          },
+          "sources": [
+            {
+              "label": "Chapter 5. 我如何學習交易",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-5-wo-ru-98531674",
+              "type": "video"
+            },
+            {
+              "label": "Oliver 的刻意練習計劃",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/olivers-practice-112139893",
+              "type": "article"
+            },
+            {
+              "label": "如果我是新手，我會這樣學",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/ru-guo-wo-shi-wo-119204567",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "學習方法",
+            "刻意練習",
+            "入門"
+          ],
+          "rules": [
+            "如果只係「睇完」內容而冇做練習，就當未學過；每一課要配一個演練。",
+            "如果唔知自己錯喺邊，就先寫低決策同理由，再對照規則／原文，唔好只睇結果。",
+            "如果一個星期唔夠時間，寧願減少課數，都唔好跳過覆盤。"
+          ],
+          "mistakes": [
+            "把「知道」當成「做到」。",
+            "一次過追好多課，未練熟就跳下一課。"
+          ],
+          "practice": {
+            "goal": "寫低自己現時 3 個交易弱點，並設計一個一週可以完成嘅刻意練習計劃。",
+            "setup": "課程首頁、筆記或交易日誌、最近 5 筆交易紀錄（冇就用模擬紀錄）。",
+            "steps": [
+              "用 3 句話寫低你而家最想改善嘅交易問題。",
+              "對照 9 個模組，圈出同呢個問題最相關嘅 2 個模組。",
+              "揀 1 個弱點，拆成一個 15 分鐘練得到嘅動作，寫明成功標準。",
+              "排定本週 3 次練習時間；每次做完即刻寫 1 句覆盤。"
+            ],
+            "feedback": "用 Rubric 自評，再問自己：「下次遇到同一情境，我會唔會做同一個決定？」",
+            "upgrade": "連續 3 次練習都能講出「目標→動作→結果→修正」，才開始下一個弱點。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "Oliver 的刻意練習計劃",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/olivers-practice-112139893",
+              "type": "article",
+              "text": "Day Trading 其實有好多特別既skill set 係需要刻意練習 之前有人問我點睇News 對股票既影響，我好老實講呢個係我既弱項 因為我好少真係去睇新聞，好多時我直頭開市前5分鐘先開機.. 不過我好明顯知道呢個係我弱項,而我見lance 呢方面係prefessional 可以用breaking news 輕鬆幾球美金一年 所以我對我自己這方面既刻意練習，計劃安排如下: 1: 我通常炒到10:30 就收手, 而家10:30 休息5分鐘, 重望10:30-11:30 既要求, 開哂D News sources 放係中間個mon 到睇news, 或等Trade idea 叫Breaking news /Capitulation 等機會 2: 第二日做檢討時重新望返有…"
+            },
+            {
+              "label": "如果我是新手，我會這樣學",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/ru-guo-wo-shi-wo-119204567",
+              "type": "article",
+              "text": "My patreon https://patreon.com/myTradingJournalHK/ Lance Course: https://course.theonelanceb.com/ SMB Course: https://www.smbtraining.com/ 關鍵買賣點: https://www.eslite.com/product/1001129782756562?srsltid=AfmBOoqq2svzhE4Xi4WC1OqrHPzEtQeOCFswZK-5aSGirYNzR6l6NWoh"
+            }
+          ]
+        },
+        {
+          "id": "m1l2",
+          "number": 2,
+          "title": "交易優勢與期望值 EV",
+          "duration": "18 分鐘",
+          "level": "入門",
+          "summary": "交易優勢不是「今次贏」，而是同一個 setup 重複做，長期期望值為正。EV 讓你接受單次虧損，專注在可重複的優勢。",
+          "objectives": [
+            "理解期望值的基本公式",
+            "分辨好交易與好結果",
+            "用 R 思考風險與回報"
+          ],
+          "sections": [
+            {
+              "heading": "EV 是甚麼",
+              "paragraphs": [
+                "期望值可以用簡化公式理解：EV = 勝率 × 平均盈利 - 敗率 × 平均虧損。勝率高不一定賺錢，關鍵是贏的時候賺多少、輸的時候輸多少。",
+                "例如勝率 60%，但每次贏 1R、輸 2R，長期仍然是負 EV。相反，勝率只有 40%，但贏 3R、輸 1R，長期可以是正 EV。"
+              ]
+            },
+            {
+              "heading": "賭場與 0.1% 的機會",
+              "paragraphs": [
+                "市場有幾千隻股票，但每日只有少數股票有顯著優勢。大部分交易其實沒有 edge，就像賭場裡大多數遊戲對玩家不利。",
+                "你的工作不是每日交易，而是辨認那些有 catalyst、成交量、明確結構的機會，然後集中火力。"
+              ]
+            }
+          ],
+          "checklist": [
+            "入場前寫下 risk 與 reward",
+            "只做正 EV 的機會",
+            "不因單次結果修改規則",
+            "用至少 20 筆交易評估"
+          ],
+          "drill": "找最近 10 筆交易，計出每筆 R multiple，再計整體 EV。",
+          "quiz": {
+            "question": "勝率 60%，每次贏 1R、輸 2R，長期期望值最可能是？",
+            "options": [
+              "正 EV，因為勝率高",
+              "負 EV，因為 0.6×1 - 0.4×2 = -0.2R",
+              "一定是零",
+              "無法計算"
+            ],
+            "answer": 1,
+            "explain": "勝率不是全部，R multiple 才是關鍵。這個例子長期是負 EV。"
+          },
+          "sources": [
+            {
+              "label": "Chapter 4. 交易優勢 Expected Value",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-4-jiao-98531514",
+              "type": "video"
+            },
+            {
+              "label": "The Broken Slot Machine",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/broken-slot-135758485",
+              "type": "article"
+            },
+            {
+              "label": "The 0.1% of Stocks and Setups",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/0-1-of-stocks-135916178",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "EV",
+            "期望值",
+            "風險回報"
+          ],
+          "rules": [
+            "如果勝率 × 平均盈利 ≤ 敗率 × 平均虧損，就係負 EV，唔好做。",
+            "如果 R:R 少於 1:1，就要有明顯更高勝率或更強理由，否則放棄。",
+            "如果只用一兩次結果判斷策略好壞，就未算有結論；至少累積 20 筆同類交易。"
+          ],
+          "mistakes": [
+            "只看勝率，唔睇賺蝕比例。",
+            "用單次賺蝕神化或否定一個策略。"
+          ],
+          "practice": {
+            "goal": "用 10 筆交易計算勝率、平均賺／蝕同簡化 EV，並判斷正負。",
+            "setup": "10 筆交易紀錄（真實或模擬）、計數機或表格。",
+            "steps": [
+              "逐筆列出賺蝕 R。",
+              "計勝率、平均盈利 R、平均虧損 R。",
+              "代入 EV 公式，判斷正負。",
+              "寫出一個改善 EV 嘅具體方法（提高 R、減少負 EV 入場等）。"
+            ],
+            "feedback": "用兩組不同假設檢查公式；對照覆盤有冇混淆「好交易」同「好結果」。",
+            "upgrade": "能用正 EV、負 EV、未知三個例子正確解釋，並連續 3 次入場前寫低 EV 理由。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "The Broken Slot Machine",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/broken-slot-135758485",
+              "type": "article",
+              "text": "Lance 將賭場比喻為股市，認為股市就像一個大型賭場，裡面有成千上萬個潛在的投資標的（或稱為「代號」）。他指出，就像賭場一樣，多數股票交易其實並沒有優勢，但有些股票則提供了顯著的機會，而這對於成功至關重要。成功交易的關鍵在於挑選具有「優勢」的股票——也就是那些具備有利特徵的股票，例如價格有強勁波動、重大消息面或成交量很高。 Lance 也強調選股的重要性，並建議交易者應該專注於那些「有表現」、交投活躍的股票，而不是隨意選股碰運氣。市場中的優勢可能轉瞬即逝，因此需要不斷地評估與調整策略，保持適應力。 Lance 也指出，只有極少數（約0.1%）的股票能提供真正有意義的交易優勢，能夠分辨這些稀有機會是成功的關鍵。…"
+            },
+            {
+              "label": "The 0.1% of Stocks and Setups",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/0-1-of-stocks-135916178",
+              "type": "article",
+              "text": "在交易中，應該將重點放在「0.1%」——那些稀有且高影響力的操作機會，因為它們通常帶來最佳的獲利潛力。這類機會包括因重大拋售或利好消息而出現極端價格波動的股票，或者成交量遠高於平均水準的個股。 例如，MSTR 的劇烈下跌與 SMCI 的迅速上漲就是典型的 0.1% 操作機會，因為它們都有過度延伸和成交量激增的情形。同樣地，像微軟的 AI 新聞發表這類具有市場影響力的重大消息，也屬於這一類別。 要在交易中取得成功，應該著重於這些顯著且關鍵的時刻，避免被其他影響力較小的波動所干擾。能夠辨識這些罕見的機會，將大大提升獲利交易的機會。…"
+            }
+          ]
+        },
+        {
+          "id": "m1l3",
+          "number": 3,
+          "title": "交易時段與時間",
+          "duration": "14 分鐘",
+          "level": "入門",
+          "summary": "時間是 day trading 的過濾器。不同時段有不同流動性與參與者，同一 setup 在錯的時間會失效。",
+          "objectives": [
+            "知道開盤、中段、收盤的特性",
+            "選擇適合自己的交易時段",
+            "避開低質量時段"
+          ],
+          "sections": [
+            {
+              "heading": "開盤不是全部",
+              "paragraphs": [
+                "開盤波動最大，機會多，但陷阱也多。點差、假突破、情緒化追價都在這段時間出現。開盤前要有預案，而不是看到升就追。",
+                "有些交易者只做開盤後 1 至 2 小時，之後收手。這不是懶，而是選擇自己最有優勢的時段。"
+              ]
+            },
+            {
+              "heading": "中段與午後",
+              "paragraphs": [
+                "中段流動性下降，價格容易來回掃。除非有明確 catalyst，否則減少交易。",
+                "收盤前可能有倉位調整，但對新手而言，寧願早點收手，保留精神覆盤。"
+              ]
+            }
+          ],
+          "checklist": [
+            "只在計劃時段交易",
+            "避開沒有成交量的時段",
+            "收市前減倉或平倉",
+            "記錄每筆交易時段"
+          ],
+          "drill": "記錄一週每筆交易的時段與結果，找出自己最有優勢的時段。",
+          "quiz": {
+            "question": "哪個時段最需要事先計劃？",
+            "options": [
+              "開盤",
+              "午後淡靜時段",
+              "收市後",
+              "任何時段都一樣"
+            ],
+            "answer": 0,
+            "explain": "開盤波動與陷阱最多，最需要預案與風險控制。"
+          },
+          "sources": [
+            {
+              "label": "Chapter 4. Time 時間",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-4-time-98531484",
+              "type": "video"
+            },
+            {
+              "label": "Chapter 4. 單的種類與應用",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-4-dan-de-98531395",
+              "type": "video"
+            }
+          ],
+          "tags": [
+            "時間",
+            "時段",
+            "執行"
+          ],
+          "rules": [
+            "如果時段流動性低、點差闊，就唔做新倉。",
+            "如果開盤頭幾分鐘太亂，就等結構出現先入場，唔好追第一根。",
+            "如果自己專注力下降，就停止交易，唔好靠加時追回。"
+          ],
+          "mistakes": [
+            "全日坐到尾，喺死市時段硬做。",
+            "冇為自己設交易時段。"
+          ],
+          "practice": {
+            "goal": "記錄 5 個交易日、每節 30 分鐘嘅波幅／成交量／自己表現，揀出最佳 2 個時段。",
+            "setup": "5 日 5 分鐘圖或交易日誌、時段記錄表。",
+            "steps": [
+              "每日記錄開盤、中段、尾段嘅波幅同成交量。",
+              "寫低自己喺每段嘅表現同錯誤。",
+              "標出最差時段。",
+              "訂立「只喺指定時段做新倉」規則。"
+            ],
+            "feedback": "用數據而唔係感覺；對照日誌睇最差時段係咪同衝動交易重疊。",
+            "upgrade": "連續 5 個交易日遵守自己時段規則，才加時段或加倉。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": []
+        },
+        {
+          "id": "m1l4",
+          "number": 4,
+          "title": "單的種類與 Long/Short/SSR/Halt",
+          "duration": "20 分鐘",
+          "level": "入門",
+          "summary": "Order types、Long/Short、ETB/HTB/NTB/SSR/Halt 是執行層的基本語言。懂規則才不會在關鍵時刻做錯方向或無法平倉。",
+          "objectives": [
+            "分辨 market、limit、stop 單",
+            "理解 short sale 限制",
+            "知道 halt 與流動性風險"
+          ],
+          "sections": [
+            {
+              "heading": "三種基本單",
+              "paragraphs": [
+                "Market order 追求成交，不保證價格；limit order 追求價格，不保證成交；stop order 在觸發價後變成市場單，常用於止損。",
+                "薄股票不要用 market order 追，滑價可能吃掉整個 edge。止損可以用 stop 或 stop-limit，但要理解兩者風險。"
+              ]
+            },
+            {
+              "heading": "Short 與特殊規則",
+              "paragraphs": [
+                "不是所有股票都可以 short，也不是任何时候都可以隨意 short。SSR、halt、low float 都會影響執行。",
+                "開市前要確認可 short 名單、借貨費、平台限制。當股票 halt 時，你可能無法即時平倉，所以 size 要控制。"
+              ]
+            }
+          ],
+          "checklist": [
+            "開市前確認可 short 名單",
+            "設定止損單",
+            "不用 market 追薄股票",
+            "知道 halt 風險"
+          ],
+          "drill": "在交易平台找出 market、limit、stop 三種單，截圖並寫下使用時機。",
+          "quiz": {
+            "question": "SSR 通常限制的是甚麼？",
+            "options": [
+              "買入價格",
+              "Short sale 的價格",
+              "交易時間",
+              "佣金"
+            ],
+            "answer": 1,
+            "explain": "SSR 是 short sale restriction，主要限制 short sale 的價格。"
+          },
+          "sources": [
+            {
+              "label": "Chapter 4. 單的種類與應用",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-4-dan-de-98531395",
+              "type": "video"
+            },
+            {
+              "label": "Chapter 4. Long, Short, ETB, HTB, NTB, SSR, Halt",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-4-long-98531562",
+              "type": "video"
+            }
+          ],
+          "tags": [
+            "下單",
+            "Short",
+            "SSR",
+            "Halt"
+          ],
+          "rules": [
+            "如果唔清楚 Market／Limit／Stop 單嘅觸發方式，就唔好實盤用。",
+            "如果股票處於 SSR 或 halt 狀態，先知道規則同流動性風險，才決定做唔做。",
+            "如果開市前冇檢查 shortable 狀態，就唔好臨場先搵。"
+          ],
+          "mistakes": [
+            "止蝕用 market 單遇 halt／跳空失控。",
+            "唔知 SSR 限制就亂 short。"
+          ],
+          "practice": {
+            "goal": "講得出 4 種單種同 3 個 short-sale 限制，並喺模擬戶口完成 5 次下單。",
+            "setup": "券商模擬戶口、課程原文、單種對照表。",
+            "steps": [
+              "整一張對照表（單種、用途、風險）。",
+              "喺模擬戶口練習落 5 種單。",
+              "查一隻股票嘅 shortable／SSR 狀態。",
+              "寫低 halt 時嘅應變流程。"
+            ],
+            "feedback": "對照券商規則同原文；檢查有冇混淆 stop 同 stop-limit。",
+            "upgrade": "模擬中 5 次都能選對單種並解釋原因。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": []
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "m2",
+      "number": 2,
+      "title": "工具與工作流",
+      "subtitle": "把交易變成可重複的流程",
+      "description": "平台、日誌、scanner、新聞、模擬交易與 hotkey，都是為了讓你在正確時間做正確的事。",
+      "lessons": [
+        {
+          "id": "m2l1",
+          "number": 5,
+          "title": "證券行與交易平台",
+          "duration": "16 分鐘",
+          "level": "入門",
+          "summary": "證券行是工具，不是策略。選擇平台要看佣金、成交、short 能力、資料與穩定度。",
+          "objectives": [
+            "比較不同平台",
+            "知道下單流程",
+            "避免平台風險"
+          ],
+          "sections": [
+            {
+              "heading": "平台選擇",
+              "paragraphs": [
+                "Day trading 需要穩定、快速、可 short 的平台。佣金重要，但成交質素、借貨能力、資料準確度與斷線風險更重要。",
+                "不要只看低佣金。當你需要平倉時無法成交，低佣金沒有意義。"
+              ]
+            },
+            {
+              "heading": "備用方案",
+              "paragraphs": [
+                "平台可能斷線、卡單、無法登入。事先準備電話下單號碼、備用平台與截圖記錄。",
+                "把平台設定好 hotkey、預設止損與倉位，可以減少關鍵時刻的錯誤。"
+              ]
+            }
+          ],
+          "checklist": [
+            "測試下單與平倉",
+            "確認 short 費與借貨",
+            "準備備用平台",
+            "記錄平台問題"
+          ],
+          "drill": "列出你目前平台 3 個優點與 3 個風險，寫下備用方案。",
+          "quiz": {
+            "question": "選擇交易平台最重要的條件是甚麼？",
+            "options": [
+              "介面漂亮",
+              "穩定、成交與風險控制能力",
+              "最多人用",
+              "最低佣金"
+            ],
+            "answer": 1,
+            "explain": "穩定與成交能力直接影響風險控制，比介面或單純低佣金重要。"
+          },
+          "sources": [
+            {
+              "label": "Chapter 2. 證券行分享",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-2-zheng-98530933",
+              "type": "video"
+            }
+          ],
+          "tags": [
+            "平台",
+            "證券行",
+            "工具"
+          ],
+          "rules": [
+            "如果平台唔支援你要做嘅訂單類型或 short，就唔好因為佣金平而用。",
+            "如果平台經常斷線或成交延誤，都係策略風險，要計入成本。",
+            "如果未試過模擬下單，就唔好實盤落第一單。"
+          ],
+          "mistakes": [
+            "只睇佣金，忽略成交同穩定度。",
+            "開好多戶口但唔熟操作。"
+          ],
+          "practice": {
+            "goal": "用 5 個標準（佣金、成交、short、資料、穩定）評分比較 2 個平台，揀一個主力。",
+            "setup": "券商資料、佣金表、課程原文。",
+            "steps": [
+              "列出 5 個標準並打分。",
+              "用你平均每月交易量計算總成本。",
+              "測試一次完整落單流程。",
+              "寫低揀邊個平台同原因。"
+            ],
+            "feedback": "用實際交易量計成本，唔好只睇宣傳；檢查自己識唔識最快平倉。",
+            "upgrade": "喺主力平台完成一次由下單到平倉嘅模擬流程。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": []
+        },
+        {
+          "id": "m2l2",
+          "number": 6,
+          "title": "Trading Journal 與交易日誌",
+          "duration": "18 分鐘",
+          "level": "入門",
+          "summary": "交易日誌不是記流水帳，而是把「決策 → 結果 → 修正」變成數據。好的日誌讓你看到自己的 pattern。",
+          "objectives": [
+            "記錄入場理由",
+            "標記 setup 與交易等級",
+            "每週回顧與修正"
+          ],
+          "sections": [
+            {
+              "heading": "必記欄位",
+              "paragraphs": [
+                "每筆交易至少記錄日期、股票、setup、entry、stop、target、size、R multiple、交易等級、情緒與截圖。",
+                "最重要的是入場理由：你是因為計劃、FOMO、報復，還是無聊而交易？這些原因比 P&L 更能解釋長期表現。"
+              ]
+            },
+            {
+              "heading": "覆盤方法",
+              "paragraphs": [
+                "每週只看一個問題，例如「我有沒有在 No Man's Land 交易？」不要一次改十樣。",
+                "用數據找 pattern：某個 setup 勝率特別低？某個時段特別差？某種情緒下特別容易輸？"
+              ]
+            }
+          ],
+          "checklist": [
+            "每筆交易截圖",
+            "標記 A/B/C/D 等級",
+            "寫一句教訓",
+            "每週只改一個變數"
+          ],
+          "drill": "用同一格式記錄接下來 5 筆交易，週末做一次回顧。",
+          "quiz": {
+            "question": "交易日誌最重要的作用是甚麼？",
+            "options": [
+              "記錄賺了多少錢",
+              "改善決策品質",
+              "向別人證明自己",
+              "增加交易次數"
+            ],
+            "answer": 1,
+            "explain": "日誌的價值在於找出決策 pattern，改善未來決策，而不是單純記錄盈虧。"
+          },
+          "sources": [
+            {
+              "label": "Chapter 3. Trading Journal",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-3-98531028",
+              "type": "video"
+            },
+            {
+              "label": "每次的損失，都會有學習的機會",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/mei-ci-de-sun-du-102594456",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "日誌",
+            "覆盤",
+            "數據"
+          ],
+          "rules": [
+            "如果一筆交易冇寫入場理由，就當冇做過，唔計入統計。",
+            "如果日誌只寫賺蝕，就冇診斷價值；要寫 setup、等級、執行、情緒同教訓。",
+            "如果唔係每日寫，至少收市後 30 分鐘內補回，唔好靠記憶。"
+          ],
+          "mistakes": [
+            "只記流水帳。",
+            "選擇性記錄，只記賺錢交易。"
+          ],
+          "practice": {
+            "goal": "連續 5 個交易日完整記錄日誌，每筆有理由、setup、R、錯誤同下次修正。",
+            "setup": "課程 v2 交易日誌頁或筆記模板、交易截圖。",
+            "steps": [
+              "每次入場前寫 planned entry／stop／target。",
+              "平倉後記錄實際 R。",
+              "標記有冇遵守規則。",
+              "寫 1 句「下次會點做」，週末統計遵守率。"
+            ],
+            "feedback": "對照交易截圖同計劃；檢查「入場前」同「事後」記錄有冇分別。",
+            "upgrade": "連續 10 筆日誌完整，並能從日誌找出一個重複錯誤。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "每次的損失，都會有學習的機會",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/mei-ci-de-sun-du-102594456",
+              "type": "article",
+              "text": "每當有比預期更大的意外損失，我會這樣分析細節，盡量學從中找學習機會，以防下次再犯 Big lost from LAC I play too aggressive the support hold the problem here : If the trend is down, then consolidate, it can short big But there is no clearn trend before the Consolidation spend so many time just tight range the support and resistance tend to fake people out See the first Big down mo…"
+            }
+          ]
+        },
+        {
+          "id": "m2l3",
+          "number": 7,
+          "title": "Scanner、新聞與每日選股流程",
+          "duration": "20 分鐘",
+          "level": "入門",
+          "summary": "Scanner 與新聞幫你找 stock in play。選股流程要固定，避免每天重新發明，亦避免被太多資訊牽著走。",
+          "objectives": [
+            "設定基本 scanner",
+            "過濾重要新聞",
+            "建立每日 watchlist"
+          ],
+          "sections": [
+            {
+              "heading": "Scanner 的基本過濾",
+              "paragraphs": [
+                "常用條件包括 gap、relative volume、成交量、float、價格與新聞。你不需要幾十個 filter，只需要找到今日有異常的股票。",
+                "Scanner 是起點，不是答案。篩選出來的股票仍然要看圖表、catalyst 與盤面。"
+              ]
+            },
+            {
+              "heading": "新聞的用法",
+              "paragraphs": [
+                "不是所有新聞都值得交易。重大盈利、收購、FDA、升級、突發消息，才可能帶來持續走勢。",
+                "新聞出現後，等價格確認。不要因為看到標題就立即追，因為市場可能已經反映。"
+              ]
+            }
+          ],
+          "checklist": [
+            "開市前 15 分鐘完成 watchlist",
+            "只選 3 至 5 隻",
+            "每隻寫下 catalyst",
+            "不用所有新聞都交易"
+          ],
+          "drill": "用 scanner 建立明日 3 隻股票的 watchlist，寫下 catalyst 與關鍵價位。",
+          "quiz": {
+            "question": "Scanner 的最主要作用是甚麼？",
+            "options": [
+              "保證找到會升的股票",
+              "快速找出有異常的股票，作為分析起點",
+              "取代圖表分析",
+              "自動下單"
+            ],
+            "answer": 1,
+            "explain": "Scanner 幫你收窄範圍，但仍然需要人手分析與風險控制。"
+          },
+          "sources": [
+            {
+              "label": "Chapter 3. Scanner 分享",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-3-fen-98531197",
+              "type": "video"
+            },
+            {
+              "label": "Chapter 3. 免費新聞網分享",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-3-mian-98531154",
+              "type": "video"
+            },
+            {
+              "label": "The Broken Slot Machine",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/broken-slot-135758485",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "Scanner",
+            "新聞",
+            "選股"
+          ],
+          "rules": [
+            "如果新聞冇明確 catalyst，就唔好只因為「話題」而入 watchlist。",
+            "如果 scanner 條件太多，寧願少而精：成交、波動、新聞 3 個核心過濾。",
+            "如果每日流程唔固定，就會漏機會；用同一張 checklist。"
+          ],
+          "mistakes": [
+            "開太多 scanner 條件。",
+            "被新聞或社交媒體牽住走。"
+          ],
+          "practice": {
+            "goal": "建立固定每日流程（盤前 15 分鐘），用 checklist 產出 3–5 隻 watchlist。",
+            "setup": "Scanner、新聞來源、watchlist 模板。",
+            "steps": [
+              "寫低 3 個核心過濾條件。",
+              "盤前跑一次 scanner。",
+              "為每隻寫 catalyst 同關鍵價位。",
+              "收市後對照哪些有走出來。"
+            ],
+            "feedback": "用「有冇跟 checklist」同「watchlist 質量」評分，唔好用賺蝕評分。",
+            "upgrade": "連續 5 日產出完整 watchlist，並減少一半雜訊名單。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "The Broken Slot Machine",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/broken-slot-135758485",
+              "type": "article",
+              "text": "Lance 將賭場比喻為股市，認為股市就像一個大型賭場，裡面有成千上萬個潛在的投資標的（或稱為「代號」）。他指出，就像賭場一樣，多數股票交易其實並沒有優勢，但有些股票則提供了顯著的機會，而這對於成功至關重要。成功交易的關鍵在於挑選具有「優勢」的股票——也就是那些具備有利特徵的股票，例如價格有強勁波動、重大消息面或成交量很高。 Lance 也強調選股的重要性，並建議交易者應該專注於那些「有表現」、交投活躍的股票，而不是隨意選股碰運氣。市場中的優勢可能轉瞬即逝，因此需要不斷地評估與調整策略，保持適應力。 Lance 也指出，只有極少數（約0.1%）的股票能提供真正有意義的交易優勢，能夠分辨這些稀有機會是成功的關鍵。…"
+            }
+          ]
+        },
+        {
+          "id": "m2l4",
+          "number": 8,
+          "title": "模擬交易、Hotkey 與 Daily Report Card",
+          "duration": "22 分鐘",
+          "level": "入門",
+          "summary": "模擬交易、Hotkey 與 Daily Report Card 是把知識變成肌肉記憶的三件工具。先用模擬驗證流程，再用 hotkey 提升執行，最後用 DRC 每日評分。",
+          "objectives": [
+            "用模擬交易驗證流程",
+            "設定基本 hotkey",
+            "建立每日評分習慣"
+          ],
+          "sections": [
+            {
+              "heading": "模擬交易的正確用法",
+              "paragraphs": [
+                "模擬交易不是為了追求假 P&L，而是驗證你的流程：選股、入場、止損、倉位、記錄。",
+                "當你在模擬中能穩定執行同一套規則，才考慮用真錢細注。不要用模擬交易逃避真實風險。"
+              ]
+            },
+            {
+              "heading": "Hotkey 與 DRC",
+              "paragraphs": [
+                "Hotkey 可以減少執行延誤，但先要慢而準，再追求快。設定前確認每個鍵的功能，避免誤觸。",
+                "Daily Report Card 每日問三個問題：有無跟計劃？有無做 A+ setup？最大錯誤是甚麼？"
+              ]
+            }
+          ],
+          "checklist": [
+            "設定 3 個常用 hotkey",
+            "每日填 DRC",
+            "每週回顧 DRC",
+            "模擬穩定後才加大注碼"
+          ],
+          "drill": "寫出你的 DRC 三條問題，貼在交易桌前。",
+          "quiz": {
+            "question": "模擬交易最重要的目的是甚麼？",
+            "options": [
+              "製造漂亮盈虧曲線",
+              "驗證並熟練交易流程",
+              "代替真實交易",
+              "測試運氣"
+            ],
+            "answer": 1,
+            "explain": "模擬交易用來驗證流程與建立肌肉記憶，不是用來證明自己會賺錢。"
+          },
+          "sources": [
+            {
+              "label": "Chapter 3. 模擬交易工具",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-3-mo-ni-98531247",
+              "type": "video"
+            },
+            {
+              "label": "Chapter 3. My TD Hotkey and Setting",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-3-my-td-98531306",
+              "type": "video"
+            },
+            {
+              "label": "Chapter 10. Daily Report Card",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-10-daily-98532171",
+              "type": "video"
+            }
+          ],
+          "tags": [
+            "模擬交易",
+            "Hotkey",
+            "DRC"
+          ],
+          "rules": [
+            "如果模擬都未做熟流程，就唔好實盤加大倉位。",
+            "如果 hotkey 唔熟，關鍵時刻會執行錯；每日練 5 分鐘。",
+            "如果每日冇 Daily Report Card，就唔知自己有冇進步。"
+          ],
+          "mistakes": [
+            "把模擬當遊戲亂做。",
+            "Hotkey 臨場先搵按鈕。"
+          ],
+          "practice": {
+            "goal": "用模擬戶口完成 5 筆完整交易（含止蝕／止賺），並寫 5 日 Daily Report Card。",
+            "setup": "模擬戶口、hotkey 設定、Daily Report Card 模板。",
+            "steps": [
+              "設定 3 個最常用 hotkey。",
+              "模擬下單 5 次。",
+              "每日收市後用 0–2 分評紀律、執行、情緒。",
+              "寫一個明日修正動作。"
+            ],
+            "feedback": "計執行分同遵守規則率；對照模擬成交同計劃差異。",
+            "upgrade": "模擬 5 日執行分平均 ≥ 1.5，才考慮細注實盤。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": []
+        }
+      ],
+      "prerequisites": [
+        "m1"
+      ]
+    },
+    {
+      "id": "m3",
+      "number": 3,
+      "title": "選股",
+      "subtitle": "選股是重中之重",
+      "description": "大部分利潤來自少數 stock in play。這個模組教你用 catalyst、float、RVOL、gap 與 watchlist 找到它們。",
+      "lessons": [
+        {
+          "id": "m3l1",
+          "number": 9,
+          "title": "選股是重中之重",
+          "duration": "16 分鐘",
+          "level": "入門",
+          "summary": "選錯股票，最好的技巧都會輸；選對股票，普通執行也可能賺。選股先於 setup，setup 只是入場時機。",
+          "objectives": [
+            "理解選股優先於技巧",
+            "建立基本過濾條件",
+            "放棄沒有 edge 的股票"
+          ],
+          "sections": [
+            {
+              "heading": "市場不是每隻股票都值得交易",
+              "paragraphs": [
+                "市場有超過 5,000 個標的，但每日只有少於 25 隻有正期望值，少於 5 隻有顯著正期望值。",
+                "如果你強迫自己在沒有優勢的股票上交易，即使技巧再好，長期也會輸。這與賭場裡玩不利遊戲沒有分別。"
+              ]
+            },
+            {
+              "heading": "選股與 setup 的關係",
+              "paragraphs": [
+                "Setup 是在對的股票上，等待對的價格結構。選股決定你有沒有 edge，setup 決定你何時入場。",
+                "不要因為熟悉某隻股票就交易它。每日問：這隻股票今日有無 catalyst、有無成交量、有無明確結構？"
+              ]
+            }
+          ],
+          "checklist": [
+            "只交易 stock in play",
+            "不因熟悉而交易",
+            "每日檢討 watchlist",
+            "沒有 catalyst 就放棄"
+          ],
+          "drill": "回顧最近 10 筆交易，有幾筆真的是 stock in play？寫下其餘的交易為甚麼會發生。",
+          "quiz": {
+            "question": "選股與 setup，哪一個應該先決定？",
+            "options": [
+              "Setup 先，因為入場點最重要",
+              "選股先，因為沒有 edge 的股票不應交易",
+              "兩者不重要",
+              "只看 P&L"
+            ],
+            "answer": 1,
+            "explain": "選股決定有沒有優勢；setup 只是在有優勢的股票上等待入場時機。"
+          },
+          "sources": [
+            {
+              "label": "Chapter 6. 選股",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-6-xuan-98774426",
+              "type": "video"
+            },
+            {
+              "label": "The Broken Slot Machine",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/broken-slot-135758485",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "選股",
+            "Stock in Play",
+            "Edge"
+          ],
+          "rules": [
+            "如果股票冇成交量、冇 catalyst、冇明顯結構，就唔做；選錯股，技術幾好都輸。",
+            "如果先揀 setup 後揀股，就係本末倒置；先選 stock in play。",
+            "如果每日只可以集中 3–5 隻，就唔好分散睇 20 隻。"
+          ],
+          "mistakes": [
+            "見 pattern 就做，唔理股票本身。",
+            "喺冇 edge 嘅股票上練技巧。"
+          ],
+          "practice": {
+            "goal": "連續 5 日每日只選 3 隻最強 in-play 股，並寫低每隻嘅 edge。",
+            "setup": "每日 Scanner、新聞、成交量資料。",
+            "steps": [
+              "盤前列 10 隻候選。",
+              "用成交、新聞、波動 3 個過濾篩到 3 隻。",
+              "寫低每隻為何有 edge。",
+              "收市後對照表現同自己嘅判斷。"
+            ],
+            "feedback": "由「有冇 edge」而唔係「有冇賺」評分；檢查有冇做咗非 in-play 股。",
+            "upgrade": "5 日內能穩定講出每隻 watchlist 嘅 catalyst 同風險。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "The Broken Slot Machine",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/broken-slot-135758485",
+              "type": "article",
+              "text": "Lance 將賭場比喻為股市，認為股市就像一個大型賭場，裡面有成千上萬個潛在的投資標的（或稱為「代號」）。他指出，就像賭場一樣，多數股票交易其實並沒有優勢，但有些股票則提供了顯著的機會，而這對於成功至關重要。成功交易的關鍵在於挑選具有「優勢」的股票——也就是那些具備有利特徵的股票，例如價格有強勁波動、重大消息面或成交量很高。 Lance 也強調選股的重要性，並建議交易者應該專注於那些「有表現」、交投活躍的股票，而不是隨意選股碰運氣。市場中的優勢可能轉瞬即逝，因此需要不斷地評估與調整策略，保持適應力。 Lance 也指出，只有極少數（約0.1%）的股票能提供真正有意義的交易優勢，能夠分辨這些稀有機會是成功的關鍵。…"
+            }
+          ]
+        },
+        {
+          "id": "m3l2",
+          "number": 10,
+          "title": "Stock in Play 與 0.1% 機會",
+          "duration": "18 分鐘",
+          "level": "入門",
+          "summary": "0.1% 的機會提供大部分利潤：極端新聞、極端成交、極端走勢。你要學會辨認，並集中火力。",
+          "objectives": [
+            "辨認 0.1% 機會",
+            "理解 stock in play 的特徵",
+            "避免分散注意力"
+          ],
+          "sections": [
+            {
+              "heading": "0.1% 是甚麼",
+              "paragraphs": [
+                "0.1% 是指稀有但高影響力的機會：最大新聞、最大成交、最大漲跌幅、最極端的技術型態。",
+                "頂級交易者不需要每日交易。他們等待這些機會，然後在機會出現時加大注碼。"
+              ]
+            },
+            {
+              "heading": "Stock in Play 的特徵",
+              "paragraphs": [
+                "Stock in play 通常有新聞、財報、升級、IPO、併購、FDA 等 catalyst，成交量與波動明顯高於平均。",
+                "只有在 imbalance 的股票上，price action setup 才更有效。沒有成交量的圖形，容易失效。"
+              ]
+            }
+          ],
+          "checklist": [
+            "每日只找 1 至 3 個 0.1% 機會",
+            "寫下 catalyst",
+            "不為交易而交易",
+            "大機會才加大注碼"
+          ],
+          "drill": "找出今日最強 3 隻股票，寫下它們為甚麼是 stock in play。",
+          "quiz": {
+            "question": "0.1% 的機會是指甚麼？",
+            "options": [
+              "每日都有的普通交易",
+              "稀有但高影響力的機會",
+              "只做 long 的機會",
+              "只做 short 的機會"
+            ],
+            "answer": 1,
+            "explain": "0.1% 指稀有但影響力極大的機會，通常帶來大部分利潤。"
+          },
+          "sources": [
+            {
+              "label": "The 0.1% of Stocks and Setups",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/0-1-of-stocks-135916178",
+              "type": "article"
+            },
+            {
+              "label": "The Broken Slot Machine",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/broken-slot-135758485",
+              "type": "article"
+            },
+            {
+              "label": "Stocks in Play Checklist",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/stocks-in-play-38936580",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "0.1%",
+            "Stock in Play",
+            "Catalyst"
+          ],
+          "rules": [
+            "如果一隻股票唔係當日最多人討論、成交或波幅最大之一，就唔好期待大行情。",
+            "如果冇新 catalyst（新聞、業績、IPO、升板），就只做技術突破，唔好當成 0.1% 機會。",
+            "如果每日見到 5 隻以上「機會」，通常係你標準太低。"
+          ],
+          "mistakes": [
+            "把普通股票當 in play。",
+            "每日都想捉 0.1% 機會。"
+          ],
+          "practice": {
+            "goal": "5 個交易日內，每日正確標出 1–3 隻 0.1% 機會，並寫低理由同結果。",
+            "setup": "新聞來源、成交／RVOL 數據、日線圖。",
+            "steps": [
+              "盤前搵 extreme news、volume、move。",
+              "用 checklist 確認（新聞、RVOL、gap、float）。",
+              "寫低入場計劃。",
+              "收市後檢討係真機會定雜訊。"
+            ],
+            "feedback": "對照原文 checklist；計命中率同自己錯判類型（太早／太遲／標準太低）。",
+            "upgrade": "連續 5 日命中率提升，並能講出自己最常錯過嘅特徵。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "The 0.1% of Stocks and Setups",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/0-1-of-stocks-135916178",
+              "type": "article",
+              "text": "在交易中，應該將重點放在「0.1%」——那些稀有且高影響力的操作機會，因為它們通常帶來最佳的獲利潛力。這類機會包括因重大拋售或利好消息而出現極端價格波動的股票，或者成交量遠高於平均水準的個股。 例如，MSTR 的劇烈下跌與 SMCI 的迅速上漲就是典型的 0.1% 操作機會，因為它們都有過度延伸和成交量激增的情形。同樣地，像微軟的 AI 新聞發表這類具有市場影響力的重大消息，也屬於這一類別。 要在交易中取得成功，應該著重於這些顯著且關鍵的時刻，避免被其他影響力較小的波動所干擾。能夠辨識這些罕見的機會，將大大提升獲利交易的機會。…"
+            },
+            {
+              "label": "The Broken Slot Machine",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/broken-slot-135758485",
+              "type": "article",
+              "text": "Lance 將賭場比喻為股市，認為股市就像一個大型賭場，裡面有成千上萬個潛在的投資標的（或稱為「代號」）。他指出，就像賭場一樣，多數股票交易其實並沒有優勢，但有些股票則提供了顯著的機會，而這對於成功至關重要。成功交易的關鍵在於挑選具有「優勢」的股票——也就是那些具備有利特徵的股票，例如價格有強勁波動、重大消息面或成交量很高。 Lance 也強調選股的重要性，並建議交易者應該專注於那些「有表現」、交投活躍的股票，而不是隨意選股碰運氣。市場中的優勢可能轉瞬即逝，因此需要不斷地評估與調整策略，保持適應力。 Lance 也指出，只有極少數（約0.1%）的股票能提供真正有意義的交易優勢，能夠分辨這些稀有機會是成功的關鍵。…"
+            },
+            {
+              "label": "Stocks in Play Checklist",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/stocks-in-play-38936580",
+              "type": "article",
+              "text": "Stock in play 對於Day trading來說很重要，因為我們只想介入一些imbalance既交易。 其實price action setup，如support/resistance, bull/bear flag, UCU等都是買賣關鍵點。 為什麼是關鍵點？因為在當下的setup，買家和賣家正在於imbalance的狀態。 只有在imbalance的點位，交易者才會有優勢。 至於stock in play為何重要，是因為stock in play由於有新的新聞，有很多機構投資者可能都會在當日介入股票買賣。 這樣有好多好處： １如果消息是利好的，可能當日會有比較一面倒的走勢。 ２如果當日有大量買家和賣家新介入，平日的algo通常都會消失。…"
+            }
+          ]
+        },
+        {
+          "id": "m3l3",
+          "number": 11,
+          "title": "Low float、RVOL、Gap 與成交量",
+          "duration": "20 分鐘",
+          "level": "入門",
+          "summary": "Low float、RVOL、Gap 與成交量是選股的核心過濾器。它們決定股票是否容易出現單邊走勢。",
+          "objectives": [
+            "理解 float 的影響",
+            "計算 relative volume",
+            "辨認有效 gap"
+          ],
+          "sections": [
+            {
+              "heading": "Float 與波動",
+              "paragraphs": [
+                "Float 是市場上可交易的股份數量。細 float 股票容易被推動，但流動性與風險也更高。",
+                "不要只看 float 細就衝入。還要看成交量、價位、新聞與盤面，否則容易買賣兩難。"
+              ]
+            },
+            {
+              "heading": "RVOL 與 Gap",
+              "paragraphs": [
+                "Relative volume 是今日成交量相對過去平均的倍數。沒有量，就沒有足夠參與者，setup 容易失效。",
+                "Gap 配合新聞才有意義。Gap up 4% 以上、RVOL 3 以上，是常見的選股起點，但仍要等價格結構。"
+              ]
+            }
+          ],
+          "checklist": [
+            "檢查 float、RVOL、gap、news",
+            "避免低流動性股票",
+            "寫下 catalyst",
+            "等價格確認"
+          ],
+          "drill": "用 scanner 找 3 隻 RVOL 大於 3 的股票，寫下 float 與 catalyst。",
+          "quiz": {
+            "question": "RVOL 是甚麼？",
+            "options": [
+              "股票的總市值",
+              "今日成交量相對平均成交量的倍數",
+              "股票的 Beta",
+              "買賣差價"
+            ],
+            "answer": 1,
+            "explain": "RVOL 是 relative volume，衡量今日成交量相對過去平均的異常程度。"
+          },
+          "sources": [
+            {
+              "label": "Low float stock 的玩法與風險",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/low-float-stock-39587544",
+              "type": "article"
+            },
+            {
+              "label": "The Broken Slot Machine",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/broken-slot-135758485",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "Float",
+            "RVOL",
+            "Gap",
+            "成交量"
+          ],
+          "rules": [
+            "如果 low float 股票已經升咗好多，風險同樣放大；要用更細倉位同更快止蝕。",
+            "如果 RVOL 低於 2–3，代表參與度不足，唔好期待單邊大行情。",
+            "如果 gap 冇成交量或新聞配合，就當普通 gap，唔好追。"
+          ],
+          "mistakes": [
+            "見 low float 就盲目追。",
+            "唔計 RVOL，只睇百分比。"
+          ],
+          "practice": {
+            "goal": "用 10 隻股票計算 float、RVOL、gap%，排出最值得觀察嘅 3 隻。",
+            "setup": "股票數據、計數機或表格、課程原文。",
+            "steps": [
+              "學識計 RVOL（今日量 ÷ 平均量，按時間調整）。",
+              "選 10 隻股票填表。",
+              "標出 low float + 高 RVOL + gap 股票。",
+              "寫低每隻嘅風險。"
+            ],
+            "feedback": "對照數據來源重算；檢查有冇將「成交股數」同「成交金額」混淆。",
+            "upgrade": "能在 3 分鐘內為 5 隻股票完成 float／RVOL／gap 評估。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "Low float stock 的玩法與風險",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/low-float-stock-39587544",
+              "type": "article",
+              "text": "Low float 通常指少於30M的股票，通常愈細，例如1-10M 波幅都會愈大。 Low float 如10M，最好不要炒價格大於$10or$20的股票，因為spread會很大。 Low float 波幅好大，通常價格2-10蚊左右，spread都會拍埋。 因此如果你要炒$10以上，又想spread拍埋D，理論上float 都要大D，如50M-80M。 大家要明白float,同spread 和波幅的關係。 例子：以下例子全部都係Stock in play(即當日高低開大和pre market 已經比平時有超大成交，如過1M)如果唔係stock in play，跟本唔值得炒。…"
+            },
+            {
+              "label": "The Broken Slot Machine",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/broken-slot-135758485",
+              "type": "article",
+              "text": "Lance 將賭場比喻為股市，認為股市就像一個大型賭場，裡面有成千上萬個潛在的投資標的（或稱為「代號」）。他指出，就像賭場一樣，多數股票交易其實並沒有優勢，但有些股票則提供了顯著的機會，而這對於成功至關重要。成功交易的關鍵在於挑選具有「優勢」的股票——也就是那些具備有利特徵的股票，例如價格有強勁波動、重大消息面或成交量很高。 Lance 也強調選股的重要性，並建議交易者應該專注於那些「有表現」、交投活躍的股票，而不是隨意選股碰運氣。市場中的優勢可能轉瞬即逝，因此需要不斷地評估與調整策略，保持適應力。 Lance 也指出，只有極少數（約0.1%）的股票能提供真正有意義的交易優勢，能夠分辨這些稀有機會是成功的關鍵。…"
+            }
+          ]
+        },
+        {
+          "id": "m3l4",
+          "number": 12,
+          "title": "建立每日 Watchlist",
+          "duration": "15 分鐘",
+          "level": "入門",
+          "summary": "每日 watchlist 是選股流程的輸出。好的 watchlist 少而精，有 catalyst、有關鍵價位、有計劃。",
+          "objectives": [
+            "建立 3 至 5 隻 watchlist",
+            "設定關鍵價位",
+            "分配注意力"
+          ],
+          "sections": [
+            {
+              "heading": "Watchlist 的格式",
+              "paragraphs": [
+                "每隻股票寫下：catalyst、昨日走勢、關鍵支持阻力、計劃 setup、入場觸發、止損、目標。",
+                "Watchlist 不是願望清單。沒有 catalyst 或關鍵價位的股票，不應放入。"
+              ]
+            },
+            {
+              "heading": "開市後怎樣用",
+              "paragraphs": [
+                "只交易計劃內的機會。如果出現新機會，先重新評估，不要即時追入。",
+                "如果 watchlist 全部沒有 setup，就不交易。現金也是倉位。"
+              ]
+            }
+          ],
+          "checklist": [
+            "開市前完成 watchlist",
+            "標記 A/B/C 優先次序",
+            "不超過 5 隻",
+            "沒有 setup 就不交易"
+          ],
+          "drill": "建立明日 watchlist 表格，包含 catalyst、關鍵價位、setup 與風險。",
+          "quiz": {
+            "question": "好的 watchlist 應該有幾多隻股票？",
+            "options": [
+              "越多越好",
+              "少而精，3 至 5 隻",
+              "至少 20 隻",
+              "不需要 watchlist"
+            ],
+            "answer": 1,
+            "explain": "注意力有限，少而精的 watchlist 才能專注執行。"
+          },
+          "sources": [
+            {
+              "label": "Stocks in Play Checklist",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/stocks-in-play-38936580",
+              "type": "article"
+            },
+            {
+              "label": "Morning Game Plan",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/morning-game-39717176",
+              "type": "article"
+            },
+            {
+              "label": "Chapter 3. Scanner 分享",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-3-fen-98531197",
+              "type": "video"
+            }
+          ],
+          "tags": [
+            "Watchlist",
+            "選股",
+            "計劃"
+          ],
+          "rules": [
+            "如果 watchlist 超過 5 隻，通常係未揀到最好；寧願少而精。",
+            "如果每隻冇寫關鍵價位或入場條件，就唔算 watchlist，只係名單。",
+            "如果開市後先加股票，要說明新 catalyst，唔好因為 FOMO。"
+          ],
+          "mistakes": [
+            "把 20 隻股票放入 watchlist。",
+            "只寫股票名，冇計劃。"
+          ],
+          "practice": {
+            "goal": "連續 5 日盤前產出 3–5 隻 watchlist，每隻有 catalyst、關鍵價位、入場／放棄條件。",
+            "setup": "watchlist 模板、Scanner、新聞。",
+            "steps": [
+              "盤前 15 分鐘完成。",
+              "每隻寫 3 行：為何留意／關鍵價位／如果…就…。",
+              "開市後只跟名單，唔臨時加。",
+              "收市後為完整度同遵守度評分。"
+            ],
+            "feedback": "由完整度同遵守度評分；統計臨時加股票嘅結果。",
+            "upgrade": "5 日全部按名單交易，臨時加股票 ≤ 1 次。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "Stocks in Play Checklist",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/stocks-in-play-38936580",
+              "type": "article",
+              "text": "Stock in play 對於Day trading來說很重要，因為我們只想介入一些imbalance既交易。 其實price action setup，如support/resistance, bull/bear flag, UCU等都是買賣關鍵點。 為什麼是關鍵點？因為在當下的setup，買家和賣家正在於imbalance的狀態。 只有在imbalance的點位，交易者才會有優勢。 至於stock in play為何重要，是因為stock in play由於有新的新聞，有很多機構投資者可能都會在當日介入股票買賣。 這樣有好多好處： １如果消息是利好的，可能當日會有比較一面倒的走勢。 ２如果當日有大量買家和賣家新介入，平日的algo通常都會消失。…"
+            },
+            {
+              "label": "Morning Game Plan",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/morning-game-39717176",
+              "type": "article",
+              "text": "最近炒業績股，如SNAP,TWTR,INTC，非常非常之熱門！ 我都跟炒一份，因為我學SMB, bearbull, 還有很多其他course都教day trading就要炒in play stock. 首先day trader 追求波動性和流動性，因此之前學到的是: pre market gap up or down 愈大代表波動性可能會愈大 pre market volume 即開市前成交愈大代表流動性愈大 因此要求是找pre market volume異常和有gap 的股票。 萬萬想不到SNAP TWTR INTC，即日係太過in play. 太過in play係咩意思? 即是成交大到，根本很難把握機會。…"
+            }
+          ]
+        }
+      ],
+      "prerequisites": [
+        "m1",
+        "m2"
+      ]
+    },
+    {
+      "id": "m4",
+      "number": 4,
+      "title": "技術分析與盤面",
+      "subtitle": "讀結構，不讀預言",
+      "description": "趨勢、區間、支撐阻力、VWAP、EMA、盤面與過度延伸，都是描述供需與風險位置的工具。",
+      "lessons": [
+        {
+          "id": "m4l1",
+          "number": 13,
+          "title": "技術分析 Introduction",
+          "duration": "14 分鐘",
+          "level": "入門",
+          "summary": "技術分析不是預測，而是描述供需與風險位置。先學結構，再學指標。",
+          "objectives": [
+            "理解 price action 的角色",
+            "分辨趨勢與區間",
+            "避免指標過多"
+          ],
+          "sections": [
+            {
+              "heading": "價格與成交量優先",
+              "paragraphs": [
+                "技術分析的核心是價格結構：趨勢、區間、支持阻力、成交量。指標只是辅助，不應取代價格。",
+                "當圖表有太多線，你反而看不清 price bar。保持圖表簡潔，才能快速判斷。"
+              ]
+            },
+            {
+              "heading": "技術分析的目的",
+              "paragraphs": [
+                "技術分析幫你定義風險位置：在哪裡入場、在哪裡止損、目標在哪裡。",
+                "它不是保證方向，而是讓你在不確定性中，找到正期望值的入場點。"
+              ]
+            }
+          ],
+          "checklist": [
+            "先畫關鍵價位",
+            "再看成交量",
+            "最後才看指標",
+            "保持圖表簡潔"
+          ],
+          "drill": "選一隻股票，只畫 3 條關鍵價位，寫下每個價位的意義。",
+          "quiz": {
+            "question": "技術分析最重要的角色是甚麼？",
+            "options": [
+              "預測未來每一個價位",
+              "描述供需與定義風險位置",
+              "取代風險管理",
+              "保證勝率"
+            ],
+            "answer": 1,
+            "explain": "技術分析不是預言，而是幫你理解結構與定義風險。"
+          },
+          "sources": [
+            {
+              "label": "Chapter 7. 技術分析 Introduction",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-7-ji-shu-98531824",
+              "type": "video"
+            },
+            {
+              "label": "Chapter 7. 技術分析例子",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-7-ji-shu-98532037",
+              "type": "video"
+            }
+          ],
+          "tags": [
+            "技術分析",
+            "Price Action",
+            "結構"
+          ],
+          "rules": [
+            "如果唔知一個指標背後計緊乜，就唔好放上圖。",
+            "如果圖上多過 3–4 條線或指標，先減到最少才做決定。",
+            "如果價格同成交講唔同故事，以價格結構同成交量為主，指標為輔。"
+          ],
+          "mistakes": [
+            "指標堆砌，圖越亂越安心。",
+            "把技術分析當成預言。"
+          ],
+          "practice": {
+            "goal": "用裸圖講出一隻股票嘅趨勢／區間同關鍵位，寫 3 個觀察，唔用指標。",
+            "setup": "一隻股票日線＋5 分鐘圖、課程原文。",
+            "steps": [
+              "只畫支持、阻力同趨勢線。",
+              "寫低而家係趨勢定區間。",
+              "加上成交量觀察。",
+              "之後才加 1 個指標對照。"
+            ],
+            "feedback": "對照原文例子；檢查自己嘅描述係「事實」定「預測」。",
+            "upgrade": "能在 2 分鐘內用裸圖講出結構同一個 if/then 計劃。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": []
+        },
+        {
+          "id": "m4l2",
+          "number": 14,
+          "title": "趨勢",
+          "duration": "16 分鐘",
+          "level": "入門",
+          "summary": "趨勢是 higher highs / higher lows 或 lower highs / lower lows。順勢交易的核心是等待回調與確認。",
+          "objectives": [
+            "辨認上升與下降趨勢",
+            "找 pullback 入場",
+            "避免追高"
+          ],
+          "sections": [
+            {
+              "heading": "趨勢結構",
+              "paragraphs": [
+                "上升趨勢是不斷出現更高的高點與更高的低點；下降趨勢相反。",
+                "EMA 可以幫助看動態支撐，但不要只看 EMA。價格結構才是主體。"
+              ]
+            },
+            {
+              "heading": "趨勢中的回調",
+              "paragraphs": [
+                "順勢交易不是追第一根大陽燭，而是等回調後，動能恢復時入場。",
+                "回調太深或結構破壞，可能代表趨勢轉弱。這時候應該減少注碼或放棄。"
+              ]
+            }
+          ],
+          "checklist": [
+            "標記 HH/HL 或 LH/LL",
+            "等 pullback",
+            "不逆勢",
+            "用 trailing stop 保護利潤"
+          ],
+          "drill": "找 3 隻上升趨勢股票，標記最近一次 pullback 與入場位。",
+          "quiz": {
+            "question": "上升趨勢的定義是甚麼？",
+            "options": [
+              "價格一直上升，沒有回調",
+              "Higher highs 與 higher lows",
+              "價格在 VWAP 下方",
+              "成交量不斷下降"
+            ],
+            "answer": 1,
+            "explain": "上升趨勢由更高的高點與更高的低點構成。"
+          },
+          "sources": [
+            {
+              "label": "Chapter 7. 論趨勢",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-7-lun-qu-98531866",
+              "type": "video"
+            },
+            {
+              "label": "PINS Uptrend Play",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/pins-uptrend-zuo-66907489",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "趨勢",
+            "Pullback",
+            "EMA"
+          ],
+          "rules": [
+            "如果價格形成 higher highs + higher lows（或反過來），就當趨勢，唔好逆勢。",
+            "如果趨勢中冇回調就直接追，風險回報差；等 pullback 或突破確認。",
+            "如果趨勢結構破壞（lower low／lower high），就停止順勢，重新評估。"
+          ],
+          "mistakes": [
+            "追高追低。",
+            "喺趨勢中做逆勢「估頂」。"
+          ],
+          "practice": {
+            "goal": "喺 10 張圖中正確標出趨勢方向、pullback 位同結構破壞點，至少 8 張正確。",
+            "setup": "10 張歷史圖（先遮住之後走勢）、畫圖工具。",
+            "steps": [
+              "先標 HH/HL 或 LH/LL。",
+              "畫趨勢線。",
+              "標出合理回調入場位同止蝕。",
+              "揭開之後走勢對答案。"
+            ],
+            "feedback": "對答案，用 rubric 評「有冇等回調」；重做錯嘅圖。",
+            "upgrade": "10 張中 8 張正確，並能講出趨勢延續同反轉嘅分別。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "PINS Uptrend Play",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/pins-uptrend-zuo-66907489",
+              "type": "article",
+              "text": "PINS news: Second day play, 上一個交易日跟隨SNAP 暴跌20%PINS 30分鐘圖上一天的反彈高點在17.80，如果企穩後，上望上一天的Day high 18.75Trade plan 是盡量找方法入場，以合理的風險回報比進場，以及坐trend 到目"
+            }
+          ]
+        },
+        {
+          "id": "m4l3",
+          "number": 15,
+          "title": "橫行區間",
+          "duration": "16 分鐘",
+          "level": "入門",
+          "summary": "橫行區間是供需平衡。區間內低吸高拋，突破後才做趨勢。最危險的是區間中間。",
+          "objectives": [
+            "辨認區間",
+            "找支持與阻力",
+            "避免在中間交易"
+          ],
+          "sections": [
+            {
+              "heading": "區間的結構",
+              "paragraphs": [
+                "區間有上下邊界，價格在內來回。邊界是交易位置，中間是低勝率地帶。",
+                "區間越緊，突破後動能可能越大；但假突破也越多。"
+              ]
+            },
+            {
+              "heading": "突破與假突破",
+              "paragraphs": [
+                "突破需要成交量與價格接受。沒有量的突破，容易回落。",
+                "如果突破後立即回到區間內，可能是假突破。這時應該止損，而不是加注。"
+              ]
+            }
+          ],
+          "checklist": [
+            "畫出上下邊界",
+            "只在邊界交易",
+            "等突破確認",
+            "假突破立即止損"
+          ],
+          "drill": "找一隻區間股票，標記上下邊界與中間 no man's land。",
+          "quiz": {
+            "question": "區間中間通常應該怎樣做？",
+            "options": [
+              "加大注碼",
+              "避免交易",
+              "一定做 long",
+              "一定做 short"
+            ],
+            "answer": 1,
+            "explain": "區間中間是低勝率地帶，應等待邊界或突破。"
+          },
+          "sources": [
+            {
+              "label": "Chapter 7. 論橫行區間",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-7-lun-qu-98531878",
+              "type": "video"
+            },
+            {
+              "label": "Range Play NCLH",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/2021nian-de-zui-61016082",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "區間",
+            "Support",
+            "Resistance",
+            "突破"
+          ],
+          "rules": [
+            "如果價格喺區間中間，就唔做；只喺接近支持／阻力邊界先考慮。",
+            "如果區間太窄、波動不足，寧願等突破，唔好硬做區間交易。",
+            "如果區間被有效突破（收市或成交確認），就停止區間思路。"
+          ],
+          "mistakes": [
+            "喺區間中間亂入。",
+            "突破後仍然逆勢做區間。"
+          ],
+          "practice": {
+            "goal": "喺 10 張圖中標出區間上下界，並寫低 3 個「唔交易」嘅中間區域。",
+            "setup": "10 張區間圖、畫圖工具。",
+            "steps": [
+              "畫上下界。",
+              "標出區間中間 50% 區域。",
+              "寫低邊界入場條件同止蝕。",
+              "揭開答案檢討。"
+            ],
+            "feedback": "對照 rubric；檢查有冇將窄區間當機會。",
+            "upgrade": "10 張中 8 張能正確避開中間區域。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": []
+        },
+        {
+          "id": "m4l4",
+          "number": 16,
+          "title": "盤面基礎與 Tape Reading",
+          "duration": "22 分鐘",
+          "level": "進階",
+          "summary": "盤面與 Tape Reading 是看即時買賣盤與成交，判斷誰在控制價格。它是短線執行的顯微鏡。",
+          "objectives": [
+            "看 Level 2 與 time and sales",
+            "辨認吸收與拒絕",
+            "用 tape 確認 setup"
+          ],
+          "sections": [
+            {
+              "heading": "Tape 的基本語言",
+              "paragraphs": [
+                "Bid/ask 的大小、refill、sweep、成交速度，都在告訴你買賣雙方的急迫程度。",
+                "大 bid 不代表一定支撐。要看它是否被持續消耗，還是有人不斷補回。"
+              ]
+            },
+            {
+              "heading": "Tape 與圖表結合",
+              "paragraphs": [
+                "Tape 用來確認圖表 setup，不是單獨用來預測。圖表給你位置，tape 給你執行信心。",
+                "如果 tape 與圖表矛盾，降低注碼或等待。不要用 tape 勉強說服自己。"
+              ]
+            }
+          ],
+          "checklist": [
+            "觀察 bid refill",
+            "看成交速度與方向",
+            "寫下 tape 結論",
+            "矛盾時降低注碼"
+          ],
+          "drill": "選一隻股票觀察 10 分鐘 tape，記錄 3 個明顯現象。",
+          "quiz": {
+            "question": "大 bid 一定代表股價會上升嗎？",
+            "options": [
+              "一定",
+              "不一定，要看是否被消耗與 refill",
+              "只在大盤上升時",
+              "只在開盤時"
+            ],
+            "answer": 1,
+            "explain": "大 bid 可能被消耗，也可能有人不斷補回。要觀察雙方才知。"
+          },
+          "sources": [
+            {
+              "label": "Chapter 8. 盤面基礎",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-8-pan-ji-98532022",
+              "type": "video"
+            },
+            {
+              "label": "Tape Read Secrets",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/tape-read-hui-du-109395026",
+              "type": "article"
+            },
+            {
+              "label": "NYCB Tape Reading",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/nycb-tape-99967792",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "Tape Reading",
+            "盤面",
+            "Level 2"
+          ],
+          "rules": [
+            "如果只睇 K 線而冇睇成交同買賣盤，就唔算讀盤；至少睇時間與成交。",
+            "如果大 bid 不斷被測試但跌唔穿，唔好急住 short；等真跌穿先。",
+            "如果 tape 同圖表矛盾，先降低倉位或唔做。"
+          ],
+          "mistakes": [
+            "見大單就當一定支持。",
+            "唔理成交速度同吸收。"
+          ],
+          "practice": {
+            "goal": "用 3 個歷史盤面片段，寫低買賣雙方邊個控制、關鍵價位同一個決定。",
+            "setup": "盤面重播或歷史截圖、筆記。",
+            "steps": [
+              "觀察 1–2 分鐘成交。",
+              "標出大單、吸收、拒絕。",
+              "寫低「如果…就…」。",
+              "對照之後走勢。"
+            ],
+            "feedback": "對照原文 tape reading 原則；重睇錯判片段。",
+            "upgrade": "3 個片段中 2 個判斷正確，並能指出自己錯喺邊個訊號。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "Tape Read Secrets",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/tape-read-hui-du-109395026",
+              "type": "article",
+              "text": "這是7月份Monthly Live Meeting: 內容如下 你將會學到什麼? 1 手把手如何透過盤路找到轉向位 2 MRNA, ARM 的盤路例子 3 如何透過分析真實損失與預期損失，成為更好的風險管理者 4 如何區分容易的股票VS 困難的股票 5 給新手的建議: 先集中練習容易的股票 Value More Than So many 10k Course outside"
+            },
+            {
+              "label": "NYCB Tape Reading",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/nycb-tape-99967792",
+              "type": "article",
+              "text": "這是新聞 11:55:08 之後的Tape Recording 你有睇新聞，基本上趕得切Short 看這條影片之前請先看這條影片: https://www.patreon.com/posts/shi-zhan-jing-yi-99935774"
+            }
+          ]
+        },
+        {
+          "id": "m4l5",
+          "number": 17,
+          "title": "VWAP、EMA 與過度延伸",
+          "duration": "20 分鐘",
+          "level": "進階",
+          "summary": "VWAP 與 EMA 是短線的動態參考。過度延伸則是價格離平均值太遠，反轉風險上升，但不代表立即反轉。",
+          "objectives": [
+            "使用 VWAP",
+            "使用 EMA",
+            "衡量過度延伸"
+          ],
+          "sections": [
+            {
+              "heading": "VWAP 與 EMA",
+              "paragraphs": [
+                "VWAP 是成交量加權平均價，代表當日平均成本。價格在 VWAP 上方通常偏多，下方偏空。",
+                "EMA 是動態趨勢線。價格與 EMA 的距離，可以用來衡量短線延伸程度。"
+              ]
+            },
+            {
+              "heading": "過度延伸不是即時反轉",
+              "paragraphs": [
+                "過度延伸可以用多個指標衡量：離 EMA 距離、離布林通道、連續 bar 數、離盤整區間、加速程度、相對大市表現。",
+                "單一指標不足。即使價格很延伸，如果沒有 capitulation，仍然可以繼續延伸。"
+              ]
+            }
+          ],
+          "checklist": [
+            "標記 VWAP 與 20EMA",
+            "計算價格與 EMA 距離",
+            "等 price acceptance",
+            "不單靠延伸做逆勢"
+          ],
+          "drill": "找一隻股票，計算現價與 20EMA 的距離百分比。",
+          "quiz": {
+            "question": "VWAP 是甚麼？",
+            "options": [
+              "簡單移動平均線",
+              "成交量加權平均價",
+              "相對強弱指標",
+              "布林通道"
+            ],
+            "answer": 1,
+            "explain": "VWAP 是 Volume Weighted Average Price，成交量加權平均價。"
+          },
+          "sources": [
+            {
+              "label": "My Price Action Lesson 5: VWAP",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/my-price-action-39496120",
+              "type": "article"
+            },
+            {
+              "label": "如何定義及衡量過度延伸",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/ru-he-ding-yi-ji-135200044",
+              "type": "article"
+            },
+            {
+              "label": "移動平均線概述",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/yi-dong-ping-jun-133551914",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "VWAP",
+            "EMA",
+            "過度延伸"
+          ],
+          "rules": [
+            "如果價格遠離 EMA／VWAP 好多，唔好追；等回歸或確認。",
+            "如果價格只係升得多，但 EMA 距離唔遠、走勢穩定，就唔好逆勢做空。",
+            "如果過度延伸後出現 inside bar（價格接受），反轉機會下降，唔好急住打 capitulation。"
+          ],
+          "mistakes": [
+            "把「升得多」當「要跌」。",
+            "只用一個指標判斷過度延伸。"
+          ],
+          "practice": {
+            "goal": "用 6 個指標評估 5 隻股票嘅過度延伸，寫出綜合結論。",
+            "setup": "圖表、課程原文〈如何定義及衡量過度延伸〉。",
+            "steps": [
+              "逐項評分 0–2：EMA 距離、BB、連續 K 數、區間距離、加速、相對大市。",
+              "寫低主要同次要證據。",
+              "對照之後走勢。",
+              "記錄自己最常忽略邊一項。"
+            ],
+            "feedback": "對照原文 Oliver notes；檢查有冇單靠一個指標。",
+            "upgrade": "能在 3 分鐘內完成 5 隻股票嘅過度延伸評估。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "My Price Action Lesson 5: VWAP",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/my-price-action-39496120",
+              "type": "article",
+              "text": "What is VWAP? 成交量加權平均價是將多筆交易的價格按各自的成交量加權而算出的平均價，若是計算某一證券在某交易日的 VWAP ，將當日成交總值除以總成交量即可。 VWAP 可作為交易定價的一種方法，亦可作為衡量機構投資者或交易商的交易表現的尺度。 英文亦稱為dynamic time and sales。 經過幾個月贏贏輸輸埋埋，我得出對VWAP的一些感想:(其實這些想法在平時的journal 檢討也有提及，不過而家係一個整理。) 我的用法: 1用VWAP決定long or short side: 如果價格在VWAP之下，不要long。如果價格在VWAP之上不要short。 這樣可以慳不少金錢，long強勢股，short 弱勢股。…"
+            },
+            {
+              "label": "如何定義及衡量過度延伸",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/ru-he-ding-yi-ji-135200044",
+              "type": "article",
+              "text": "Lance 探討了交易者如何定義及衡量一隻股票的過度延伸，並強調精確的定義對於有效交易至關重要。 他列出了六個關鍵指標： 1  偏離移動平均線的距離 2 偏離布林通道的幅度 3 連續上升/下跌的K棒數 4 距離近期盤整區間的遠近 5 價格隨時間的加速程度 6 價格走勢相對於大市或相關板塊的表現 Lance 強調，任何單一指標都不應該被單獨使用，並建議將這些指標視為一個連續光譜。綜合、多指標的分析方式能讓交易者在入市、離場和獲利了結時作出更明智的決策。…"
+            },
+            {
+              "label": "移動平均線概述",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/yi-dong-ping-jun-133551914",
+              "type": "article",
+              "text": "Lance 介紹了移動平均線作為一種多功能且強大的交易工具，並說明其在多種情境下的應用，包括： 移動平均線的用途 判斷過度延伸的指標 作為潛在反彈Reward 的其中一個指標 衡量盤整區間長度的依據 移動平均線本身可以成為支撐或阻力 --------------------------------------------------------------------------------------------------- 1.…"
+            }
+          ]
+        }
+      ],
+      "prerequisites": [
+        "m1"
+      ]
+    },
+    {
+      "id": "m5",
+      "number": 5,
+      "title": "Playbook 核心",
+      "subtitle": "把 setup 寫成可重複的手冊",
+      "description": "Breakout、Second Day、Bouncy Ball、UCU、Range、Trend。每個 setup 都要有入場、止損、目標與注碼規則。",
+      "lessons": [
+        {
+          "id": "m5l1",
+          "number": 18,
+          "title": "建立 Playbook 與 Anti-Playbook",
+          "duration": "20 分鐘",
+          "level": "入門",
+          "summary": "Playbook 是你的 if/then 手冊；Anti-Playbook 是你絕對不做的事。兩者一起定義你的 edge。",
+          "objectives": [
+            "寫出第一個 playbook",
+            "列出 anti-playbook",
+            "用規則取代感覺"
+          ],
+          "sections": [
+            {
+              "heading": "Playbook 的內容",
+              "paragraphs": [
+                "每個 setup 寫清楚：前置條件、入場觸發、止損位置、目標、注碼、適用市況、例子。",
+                "Playbook 不是寫得漂亮就好，而是能在開市前快速讀一次，然後照做。"
+              ]
+            },
+            {
+              "heading": "Anti-Playbook",
+              "paragraphs": [
+                "Anti-playbook 列出你絕對不做的事：不在 No Man's Land 交易、不追過度延伸、不報復交易、不在沒有 catalyst 時交易。",
+                "大部分虧損來自做了不該做的事。先停止負 EV 行為，比尋找新 setup 更重要。"
+              ]
+            }
+          ],
+          "checklist": [
+            "每個 setup 寫一頁",
+            "列出 3 條 anti-playbook",
+            "每週更新",
+            "開市前讀一次"
+          ],
+          "drill": "寫出你的第一個 playbook：setup、entry、stop、target、size。",
+          "quiz": {
+            "question": "Anti-Playbook 的主要用途是甚麼？",
+            "options": [
+              "增加交易次數",
+              "避免負 EV 行為",
+              "預測市場",
+              "取代止損"
+            ],
+            "answer": 1,
+            "explain": "Anti-playbook 幫你避開不該做的交易，减少負 EV 行為。"
+          },
+          "sources": [
+            {
+              "label": "Chapter 10. Playbook",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-10-98532176",
+              "type": "video"
+            },
+            {
+              "label": "Chapter 10. Anti-Playbook",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-10-anti-98532178",
+              "type": "video"
+            },
+            {
+              "label": "建立 Playbook 的好處",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/playbook-part-7-62763360",
+              "type": "video"
+            }
+          ],
+          "tags": [
+            "Playbook",
+            "Anti-Playbook",
+            "規則"
+          ],
+          "rules": [
+            "如果一個 setup 講唔出「如果…就…」嘅入場、止蝕、出場，就唔算 playbook。",
+            "如果某情境你成日蝕錢，就寫入 Anti-Playbook，明確唔做。",
+            "如果規則只喺腦入面，就唔算；要寫低同每次覆盤對照。"
+          ],
+          "mistakes": [
+            "只有一堆 setup 名，冇條件。",
+            "冇 anti-playbook，重複犯錯。"
+          ],
+          "practice": {
+            "goal": "寫出 1 個完整 playbook（條件、入場、止蝕、目標、例外）同 3 條 anti-playbook。",
+            "setup": "課程原文、自己日誌、筆記。",
+            "steps": [
+              "揀一個你最熟嘅 setup。",
+              "用 if/then 寫 5 條規則。",
+              "列 3 個絕對唔做嘅情境。",
+              "用 5 個歷史案例測試規則。"
+            ],
+            "feedback": "對照原文；用歷史案例檢查規則有冇模糊或矛盾。",
+            "upgrade": "規則可以俾另一個人照住執行而唔需要問你。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": []
+        },
+        {
+          "id": "m5l2",
+          "number": 19,
+          "title": "Breakout Play",
+          "duration": "20 分鐘",
+          "level": "入門",
+          "summary": "Breakout 是在關鍵價位突破後順勢入場。成功的突破需要成交量、盤整與市場配合。",
+          "objectives": [
+            "找 breakout 機會",
+            "確認成交量",
+            "設定止損與目標"
+          ],
+          "sections": [
+            {
+              "heading": "突破前的條件",
+              "paragraphs": [
+                "好的 breakout 通常出現在盤整、波動收窄、價格接近關鍵阻力之後。",
+                "成交量是確認。沒有量的突破，容易是假突破。"
+              ]
+            },
+            {
+              "heading": "入場與風險",
+              "paragraphs": [
+                "入場可以在突破高點、突破後回踩確認，或第一根五分鐘 bar 高點。",
+                "止損放在突破位下方或近期結構低點。如果價格重新跌回區間，突破失敗。"
+              ]
+            }
+          ],
+          "checklist": [
+            "畫出關鍵阻力",
+            "等成交量確認",
+            "止損放突破位下方",
+            "不追太遠"
+          ],
+          "drill": "找 3 個 breakout setup，標記 entry、stop、target。",
+          "quiz": {
+            "question": "Breakout 最重要的確認是甚麼？",
+            "options": [
+              "成交量",
+              "股票名稱",
+              "分析師評級",
+              "市值"
+            ],
+            "answer": 0,
+            "explain": "成交量代表參與者與需求，是突破有效性的重要確認。"
+          },
+          "sources": [
+            {
+              "label": "Breakout Trade",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/breakout-trade-40193222",
+              "type": "article"
+            },
+            {
+              "label": "如何提昇 Breakout Trade 勝率",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/daytradejiao-xue-113120755",
+              "type": "article"
+            },
+            {
+              "label": "My Playbook Trade: Breakout Play",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/my-playbook-play-46189317",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "Breakout",
+            "突破",
+            "成交量"
+          ],
+          "rules": [
+            "如果突破前冇盤整或關鍵阻力，就唔算 breakout setup。",
+            "如果突破冇成交量配合，假突破風險高，要更細倉或等確認。",
+            "如果價格已經離突破位太遠，就唔追；等回踩或下一個機會。"
+          ],
+          "mistakes": [
+            "喺阻力前幾分錢追入。",
+            "冇成交量都當突破。"
+          ],
+          "practice": {
+            "goal": "找 5 個歷史 breakout 案例，標出入場、止蝕、目標同成交量確認，判斷成敗原因。",
+            "setup": "歷史圖表、課程原文。",
+            "steps": [
+              "標關鍵阻力同盤整區。",
+              "等突破同成交量。",
+              "寫入場、止蝕、目標。",
+              "揭開之後走勢評分。"
+            ],
+            "feedback": "對照原文 Breakout Trade 同 playbook 例子；檢查入場係咪太早。",
+            "upgrade": "5 個案例中 4 個能正確寫出入場同止蝕位置。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "Breakout Trade",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/breakout-trade-40193222",
+              "type": "article",
+              "text": "今日想講下突破交易，好多人都會知突破交易失敗率好高，市場上有好多假突破。 但我要講個秘密比你聽，如果我搵到一個有效阻力位，有9成時間我係可以賺錢。 大家要先想想自己是如何做突破交易，再去看看我又是如何看待突破交易。 1 日線圖無阻力，同時證明這個位置是阻力位 2 5分鐘圖pattern對住個大阻力，bull flag  一底比底一高。 3 tape reading 要證明到這個阻力係真的! (你一定要有能力見到這個位置是真的有阻力，這個是區分真識炒和興趣炒既分別。…"
+            },
+            {
+              "label": "如何提昇 Breakout Trade 勝率",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/daytradejiao-xue-113120755",
+              "type": "article",
+              "text": "其實條片都好幾年，咁岩有人問我呢條片 第一件事我發現原來有人睇返咁遠既片 我建議還是先看最近，因為我都係持續進步既交易者，我有可能會唔認同以前既炒法 (我三年後亦都可能會否定現在自己的炒法，但這很正常，因為人是會變化與進步) 不過我望返呢條影片講既野都係基礎野，所以無乜錯既空間，咁我就重post，等佢可以比多D人見到"
+            },
+            {
+              "label": "My Playbook Trade: Breakout Play",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/my-playbook-play-46189317",
+              "type": "article",
+              "text": "有關Breakout play setup，請看以下post: (click 入去即可看) Trade Review(how to trade breakout& momentum) Breakout Trade 6月17日:教科書式的突破 因為我已經講了很多次，市場基本都是重複著。 Chat room 入面已經有好多讀者識呢招，唔識既你仲等咩？ 我把總結再例出，如真係唔明，詳情請看post link上面的教學： 1 日線圖真空 2 股票 move 3% above 3 股票呈現上升趨勢 4 在面對重要阻力時，一底比一底高，即Top flag pattern breakout 5 盤要有超大Ask"
+            }
+          ]
+        },
+        {
+          "id": "m5l3",
+          "number": 20,
+          "title": "Second Day Play",
+          "duration": "18 分鐘",
+          "level": "入門",
+          "summary": "Second Day Play 是炒昨日強勢股的第二日延續。重點是昨日有明確 catalyst，今日開盤仍然強。",
+          "objectives": [
+            "辨認 second day 機會",
+            "找入場位",
+            "控制追高風險"
+          ],
+          "sections": [
+            {
+              "heading": "條件",
+              "paragraphs": [
+                "昨日必須有明顯 catalyst、成交量與漲幅。今日開盤仍然強勢，代表市場仍在關注。",
+                "如果昨日只是普通上升，沒有新聞與量，second day play 的成功率會下降。"
+              ]
+            },
+            {
+              "heading": "入場",
+              "paragraphs": [
+                "常見入場包括突破 premarket high、突破 opening range、回調後再突破。",
+                "止損放在入場結構下方。如果股票已經過度延伸，降低注碼或等待回調。"
+              ]
+            }
+          ],
+          "checklist": [
+            "檢查昨日 catalyst",
+            "今日 relative strength",
+            "不追太遠",
+            "止損明確"
+          ],
+          "drill": "找 1 隻昨日強勢股，寫下今日 second day 計劃。",
+          "quiz": {
+            "question": "Second Day Play 的核心是甚麼？",
+            "options": [
+              "炒昨日強勢的延續",
+              "買入最便宜的股票",
+              "逆勢抄底",
+              "每日固定交易"
+            ],
+            "answer": 0,
+            "explain": "Second day play 是炒昨日有 catalyst 的強勢股，在第二日延續。"
+          },
+          "sources": [
+            {
+              "label": "Second Day Playbook 研究",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/second-day-jiao-107913992",
+              "type": "article"
+            },
+            {
+              "label": "Second Day Play Example",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/second-day-play-40469788",
+              "type": "article"
+            },
+            {
+              "label": "Perfect Example of Second Day Play: IQ",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/perfect-example-110796695",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "Second Day",
+            "延續",
+            "Stock in Play"
+          ],
+          "rules": [
+            "如果昨日冇明確 catalyst 或大行情，就唔好期待 second day 延續。",
+            "如果今日開盤已大幅高開或走弱，要等結構，唔好盲目追。",
+            "如果第一日已經過度延伸，第二日風險更高，倉位要細。"
+          ],
+          "mistakes": [
+            "見昨日大升就今日開盤追。",
+            "忽略今日開盤強弱。"
+          ],
+          "practice": {
+            "goal": "找 5 個 second day 案例，寫低昨日 catalyst、今日開盤表現、入場位同結果。",
+            "setup": "歷史圖表、新聞。",
+            "steps": [
+              "記錄第一日特徵。",
+              "第二日開盤觀察。",
+              "寫入場計劃。",
+              "對照結果。"
+            ],
+            "feedback": "對照原文；檢查有冇區分「延續」同「反轉」。",
+            "upgrade": "5 個案例中 4 個能事前寫出合理計劃。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "Second Day Playbook 研究",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/second-day-jiao-107913992",
+              "type": "article",
+              "text": "Second day play 係Winning Trader 其中一個playbook Again if you like I share or teach more about different playbook Please like and comment"
+            },
+            {
+              "label": "Second Day Play Example",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/second-day-play-40469788",
+              "type": "article",
+              "text": "星期4業績有CSCO, ZTO ，有時fresh news 當日可能成交太大，反而好難捉，但通常第二日的second day play 往往提供了不錯的重要支持阻力位置。 由於這些位置是由第一日fresh news大成交量下造成，而支持阻力位重要程度又往往跟成交量成正比。因此我們不要忽視昨天，或前幾天有重大新聞的個股。 CSCO ZTO: 開市前記得點都要為昨天的重要位置set 好alert!"
+            },
+            {
+              "label": "Perfect Example of Second Day Play: IQ",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/perfect-example-110796695",
+              "type": "article",
+              "text": "我每日都會係Tier : Trade like Oliver discord 到打返Oliver's Review 入面會打上一日我做左的Easiest Money Trade, 隨住時間咁慢慢睇 你就會愈黎愈明白我既風格(That's why tier called: Trade like Oliver) 上星期5做左個好簡單既IQ Second day play 而呢個Playbook 之前都有教過, 大家未睇可以睇呢個教學先: https://www.patreon.com/posts/second-day-jiao-107913992 以下是我係Tier $50 Discord Share 的對話:"
+            }
+          ]
+        },
+        {
+          "id": "m5l4",
+          "number": 21,
+          "title": "Bouncy Ball",
+          "duration": "18 分鐘",
+          "level": "進階",
+          "summary": "Bouncy Ball 是急跌後的反彈 setup。重點是等拋售耗盡，而不是接飛刀。",
+          "objectives": [
+            "辨認拋售耗盡",
+            "等反彈確認",
+            "設定風險"
+          ],
+          "sections": [
+            {
+              "heading": "Bouncy Ball 的邏輯",
+              "paragraphs": [
+                "股票急跌後，賣壓可能短期耗盡，出現反彈。這種反彈通常快而急，但風險也高。",
+                "不要在下跌途中猜底。等價格停止下跌，出現反轉結構，再考慮入場。"
+              ]
+            },
+            {
+              "heading": "入場與止損",
+              "paragraphs": [
+                "入場可以是反彈突破前一根 bar 高點，或突破短期下降趨勢線。",
+                "止損放在近期低點下方。如果價格再破低，反彈失敗。"
+              ]
+            }
+          ],
+          "checklist": [
+            "等拋售停止",
+            "等反彈確認",
+            "止損放近期低點",
+            "不接飛刀"
+          ],
+          "drill": "找 1 個 bouncy ball 例子，標記進場與止損。",
+          "quiz": {
+            "question": "Bouncy Ball 是順勢還是逆勢？",
+            "options": [
+              "順勢突破",
+              "逆勢反彈",
+              "長期投資",
+              "套利"
+            ],
+            "answer": 1,
+            "explain": "Bouncy Ball 是急跌後的逆勢反彈交易。"
+          },
+          "sources": [
+            {
+              "label": "My Best Easy Layup Setup: Bouncy Ball",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/my-best-easy-ru-108408754",
+              "type": "article"
+            },
+            {
+              "label": "Second Day Play + Bouncy Ball: CRWD",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/second-day-play-108641051",
+              "type": "article"
+            },
+            {
+              "label": "Bouncy Ball Example",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/bouncy-ball-wu-109691699",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "Bouncy Ball",
+            "反彈",
+            "Capitulation"
+          ],
+          "rules": [
+            "如果急跌後冇止跌跡象（仲係大陰燭、成交量未耗盡），唔好接。",
+            "如果反彈冇量或過唔返關鍵位，當失敗，要快走。",
+            "如果大盤或板塊同時崩，唔好單獨接飛刀。"
+          ],
+          "mistakes": [
+            "急跌就買。",
+            "唔等確認。"
+          ],
+          "practice": {
+            "goal": "找 5 個 bouncy ball 案例，標出「恐慌末端」同「確認反彈」位置。",
+            "setup": "歷史圖表、課程原文。",
+            "steps": [
+              "記錄急跌幅度同成交量。",
+              "等第一個止跌訊號。",
+              "寫入場同止蝕。",
+              "揭開之後走勢。"
+            ],
+            "feedback": "對照原文；數自己太早入場嘅次數。",
+            "upgrade": "5 個案例中 4 個能等到確認先入場。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "Bouncy Ball Example",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/bouncy-ball-wu-109691699",
+              "type": "article",
+              "text": "When you have Private Group ，一班識炒既一齊搵機會，呢D 機會就好易Spot 到 Short 1.10 Risk 1.12 And Short 1.00 Risk 1.02 This is the example explain what is Easy Money in Trading World What you guys trading for? For excited? or For earning money?"
+            }
+          ]
+        },
+        {
+          "id": "m5l5",
+          "number": 22,
+          "title": "UCU Setup",
+          "duration": "15 分鐘",
+          "level": "入門",
+          "summary": "UCU 是 Uptrend、Consolidation、Uptrend：上升趨勢、橫行整理、再次上升。它是趨勢延續的典型結構。",
+          "objectives": [
+            "辨認 UCU 結構",
+            "找突破入場",
+            "控制風險"
+          ],
+          "sections": [
+            {
+              "heading": "UCU 的三段",
+              "paragraphs": [
+                "先有一段上升趨勢，然後進入橫行整理，最後突破整理區間，展開新一段上升。",
+                "整理期間成交量通常收縮，突破時成交量放大。"
+              ]
+            },
+            {
+              "heading": "入場",
+              "paragraphs": [
+                "入場在突破整理高點。止損放整理低點或突破位下方。",
+                "如果突破後立即跌回整理區間，可能是假突破。"
+              ]
+            }
+          ],
+          "checklist": [
+            "標記 U、C、U 三段",
+            "等突破",
+            "不買在整理中間",
+            "成交量確認"
+          ],
+          "drill": "找 1 隻 UCU 股票，標記三段與入場位。",
+          "quiz": {
+            "question": "UCU 代表甚麼？",
+            "options": [
+              "上升、整理、上升",
+              "下跌、整理、下跌",
+              "上升、下跌、上升",
+              "完全不動"
+            ],
+            "answer": 0,
+            "explain": "UCU 是 Uptrend、Consolidation、Uptrend 的縮寫。"
+          },
+          "sources": [
+            {
+              "label": "My Setup: Uptrend-Consolidation-Uptrend",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/my-setup-uptrend-37722281",
+              "type": "article"
+            },
+            {
+              "label": "UCU Setup 實例",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/6yue-11ri-jin-de-38155527",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "UCU",
+            "趨勢延續",
+            "整理"
+          ],
+          "rules": [
+            "如果冇明顯上升趨勢加橫行整理，就唔係 UCU。",
+            "如果整理期間成交量太大或形態太亂，質量下降。",
+            "如果突破後跌返整理區，當失敗，止蝕。"
+          ],
+          "mistakes": [
+            "把普通橫行當 UCU。",
+            "整理未完成就早入。"
+          ],
+          "practice": {
+            "goal": "找 5 個 UCU 案例，畫出三個階段（U-C-U）同入場點。",
+            "setup": "歷史圖表、課程原文。",
+            "steps": [
+              "標 U 段。",
+              "標 C 段範圍。",
+              "標突破入場同止蝕。",
+              "對照結果。"
+            ],
+            "feedback": "對照原文；檢查 C 段是否夠清晰。",
+            "upgrade": "5 個案例中 4 個能正確分段。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "My Setup: Uptrend-Consolidation-Uptrend",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/my-setup-uptrend-37722281",
+              "type": "article",
+              "text": "Uptrend-consolidation-uptrend setup,作個簡稱比佢UCU setup. (我之後會一連續介紹自己最鐘意既setup,然後係每日既day trading review 都講返呢D setup 好等大家明白我每個買入型態行為。) 記著這個型態在開市頭一個鐘是不理大市下跌而不斷上升的股票，這些股票9成是有特別消息才會不理大市方向下跌而上升。 對日線圖有條件的： 就是要真空狀態(講左好多次咩係真空狀態)，如圖UBER日線圖35企穩後，下個唯一阻力位在36，即35-36是真空，這個狀態35蚊大機率當日會上36。 請先看當日指數開市後持續下跌。…"
+            },
+            {
+              "label": "UCU Setup 實例",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/6yue-11ri-jin-de-38155527",
+              "type": "article",
+              "text": "盈利: 696.92美金 Win rate:50.88% Risk Reward 1:2.39 Expected value :0.73 Volume:45604 請把今天和6月10日的journal 一起看，正是因為昨天的檢討，令我仍有信心在大跌市中找強勢股。 ——————————————————————————————————————— 6月10日學到的事情: 不過即使是失敗的一天，我也不想完全懶私人事和議息關係。 我相信市場即使再悶，但總會有機會的，如果認為當天很悶，有9成是因為自己懶沒有找到異動的股票。 每天除了練習看盤看圖，交易管理技巧等能力，還有更重要的就是選股能力。 在指數大跌時，不要一起恐慌，去看看有那些之前升得勁的股票，給你有回調買入的機會還好。…"
+            }
+          ]
+        },
+        {
+          "id": "m5l6",
+          "number": 23,
+          "title": "Range Play",
+          "duration": "16 分鐘",
+          "level": "入門",
+          "summary": "Range Play 是在區間邊界做均值回歸：低位買、高位賣，突破則停止。",
+          "objectives": [
+            "找區間",
+            "在邊界交易",
+            "設定止損"
+          ],
+          "sections": [
+            {
+              "heading": "區間交易",
+              "paragraphs": [
+                "區間的上邊界是阻力，下邊界是支持。價格回到邊界時，風險回報較好。",
+                "不要在區間中間交易，因為止損難放，勝率也低。"
+              ]
+            },
+            {
+              "heading": "風險",
+              "paragraphs": [
+                "區間可能突破或擴張。當價格突破邊界並站穩，range play 失效。",
+                "止損放在邊界外。不要在突破後仍然堅持區間交易。"
+              ]
+            }
+          ],
+          "checklist": [
+            "畫出上下邊界",
+            "只在邊界交易",
+            "突破止損",
+            "不交易中間"
+          ],
+          "drill": "找 1 隻區間股票，寫下上下邊界與入場計劃。",
+          "quiz": {
+            "question": "Range Play 應該在哪裡進場？",
+            "options": [
+              "區間中間",
+              "區間邊界",
+              "任意位置",
+              "只在突破後"
+            ],
+            "answer": 1,
+            "explain": "區間邊界的風險回報較好，中間是低勝率地帶。"
+          },
+          "sources": [
+            {
+              "label": "Chapter 7. My Setup: Range Play",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-7-my-98531969",
+              "type": "video"
+            },
+            {
+              "label": "Range Play NCLH",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/2021nian-de-zui-61016082",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "Range",
+            "均值回歸",
+            "區間"
+          ],
+          "rules": [
+            "如果價格喺區間中間，就唔做。",
+            "如果區間太窄或波動太低，就唔值得做。",
+            "如果突破區間邊界，就停止 range play，改為觀望或順突破。"
+          ],
+          "mistakes": [
+            "區間中間入場。",
+            "突破後仍然逆勢。"
+          ],
+          "practice": {
+            "goal": "找 5 個 range 案例，標出上下界、入場位、止蝕同成敗。",
+            "setup": "歷史圖表、課程原文。",
+            "steps": [
+              "畫區間。",
+              "等價格到邊界。",
+              "寫入場同止蝕。",
+              "對照結果。"
+            ],
+            "feedback": "對照原文 NCLH 例子；檢查有冇避開中間。",
+            "upgrade": "5 個案例中 4 個能正確標出區間同入場位。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": []
+        },
+        {
+          "id": "m5l7",
+          "number": 24,
+          "title": "Trend Play",
+          "duration": "18 分鐘",
+          "level": "入門",
+          "summary": "Trend Play 是順勢交易：等待趨勢回調，然後在動能恢復時入場。",
+          "objectives": [
+            "辨認趨勢",
+            "找 pullback 入場",
+            "持倉與移動止損"
+          ],
+          "sections": [
+            {
+              "heading": "順勢入場",
+              "paragraphs": [
+                "趨勢交易不是追高，而是等回調至 EMA、VWAP 或結構支持，然後等動能恢復。",
+                "回調時成交量通常收縮，恢復時成交量放大。"
+              ]
+            },
+            {
+              "heading": "持倉",
+              "paragraphs": [
+                "用 trailing stop 保護利潤。只要趨勢結構未破，讓利潤奔跑。",
+                "如果價格破壞趨勢結構，減倉或離場，不要愛上股票。"
+              ]
+            }
+          ],
+          "checklist": [
+            "標記趨勢結構",
+            "等 pullback",
+            "用 trailing stop",
+            "不逆勢"
+          ],
+          "drill": "找 1 隻趨勢股票，寫下 pullback 入場計劃與 trailing stop。",
+          "quiz": {
+            "question": "Trend Play 的最佳入場時機是甚麼？",
+            "options": [
+              "趨勢回調後動能恢復",
+              "趨勢最頂部",
+              "隨機買入",
+              "跌破趨勢後"
+            ],
+            "answer": 0,
+            "explain": "順勢交易等待回調，然後在動能恢復時入場。"
+          },
+          "sources": [
+            {
+              "label": "Chapter 7. My Setup: Trend Play",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-7-my-99316119",
+              "type": "video"
+            },
+            {
+              "label": "PINS Uptrend Play",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/pins-uptrend-zuo-66907489",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "Trend",
+            "順勢",
+            "Pullback"
+          ],
+          "rules": [
+            "如果趨勢未確認（HH/HL），就唔好當 trend play。",
+            "如果價格離 EMA 太遠，等回調先入。",
+            "如果趨勢結構破壞，就止蝕或離場，唔好死抱。"
+          ],
+          "mistakes": [
+            "追高。",
+            "趨勢中逆勢做空。"
+          ],
+          "practice": {
+            "goal": "找 5 個 trend 案例，標出趨勢、pullback 入場、移動止蝕同出場。",
+            "setup": "歷史圖表、課程原文。",
+            "steps": [
+              "標趨勢結構。",
+              "等 pullback。",
+              "寫入場同止蝕。",
+              "跟蹤移動止蝕，對照結果。"
+            ],
+            "feedback": "對照原文；檢查有冇違反「唔追高」。",
+            "upgrade": "5 個案例中 4 個能正確寫出計劃同執行。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "PINS Uptrend Play",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/pins-uptrend-zuo-66907489",
+              "type": "article",
+              "text": "PINS news: Second day play, 上一個交易日跟隨SNAP 暴跌20%PINS 30分鐘圖上一天的反彈高點在17.80，如果企穩後，上望上一天的Day high 18.75Trade plan 是盡量找方法入場，以合理的風險回報比進場，以及坐trend 到目"
+            }
+          ]
+        }
+      ],
+      "prerequisites": [
+        "m1",
+        "m3",
+        "m4"
+      ]
+    },
+    {
+      "id": "m6",
+      "number": 6,
+      "title": "高階 Setup",
+      "subtitle": "極端機會，極端紀律",
+      "description": "Daily Over-extended、Capitulation、No Man's Land、Easy Money Trade。這些 setup 風險高，但也是大錢所在。",
+      "lessons": [
+        {
+          "id": "m6l1",
+          "number": 25,
+          "title": "Daily Over-extended Reversal",
+          "duration": "20 分鐘",
+          "level": "進階",
+          "summary": "Daily Over-extended Reversal 是炒日線過度延伸後的均值回歸。重點是極端、成交量與反轉確認。",
+          "objectives": [
+            "辨認日線過度延伸",
+            "等反轉確認",
+            "設定風險與目標"
+          ],
+          "sections": [
+            {
+              "heading": "條件",
+              "paragraphs": [
+                "股票遠離均線、連續多根 bar 無明顯回調、成交量放大，代表短線過度延伸。",
+                "過度延伸不等於立即反轉。要等價格停止延伸，出現反轉結構。"
+              ]
+            },
+            {
+              "heading": "入場與目標",
+              "paragraphs": [
+                "入場可以在反轉 bar 突破，或跌破短期趨勢線。止損放在極端點外。",
+                "目標可以是均線、VWAP 或近期盤整區間。"
+              ]
+            }
+          ],
+          "checklist": [
+            "計算延伸程度",
+            "等反轉確認",
+            "止損放極端點",
+            "不接飛刀"
+          ],
+          "drill": "找 1 隻日線過度延伸股票，標記反轉位與目標。",
+          "quiz": {
+            "question": "Daily Over-extended Reversal 屬於哪一類策略？",
+            "options": [
+              "順勢突破",
+              "均值回歸",
+              "長期投資",
+              "套利"
+            ],
+            "answer": 1,
+            "explain": "它是押注過度延伸後回到平均值，屬於均值回歸。"
+          },
+          "sources": [
+            {
+              "label": "Playbook 研究: Daily Over-extended Reversal",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/playbookjiao-xue-106112598",
+              "type": "article"
+            },
+            {
+              "label": "Daily Over extended Short: MPW",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/daily-over-short-104275428",
+              "type": "article"
+            },
+            {
+              "label": "Market Update: Daily over extended Stocks",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/12-7-market-yi-108040200",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "Over-extended",
+            "均值回歸",
+            "反轉"
+          ],
+          "rules": [
+            "如果日線未極端偏離 EMA 或未連續多根單向 K，就唔算 over-extended。",
+            "如果冇成交量或加速確認，唔好逆勢。",
+            "如果出現價格接受（inside bar、細 range），反轉機會下降，要等。"
+          ],
+          "mistakes": [
+            "只因為跌得多就買。",
+            "忽略日線級別同成交量。"
+          ],
+          "practice": {
+            "goal": "每日 scan 找 3 隻日線過度延伸股票，寫低反轉條件同風險。",
+            "setup": "日線圖、EMA、成交量、課程原文。",
+            "steps": [
+              "用 6 指標評估。",
+              "等反轉確認。",
+              "寫入場、止蝕、目標。",
+              "對照之後走勢。"
+            ],
+            "feedback": "對照原文；檢查有冇將「穩定趨勢」當過度延伸。",
+            "upgrade": "3 個案例中 2 個能事前寫出完整反向計劃。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "Daily Over extended Short: MPW",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/daily-over-short-104275428",
+              "type": "article",
+              "text": "4月講的Month Review setup 今日做左MPW 是exactly 的例子 未睇既可以望返4月month review 先 PDF attached"
+            },
+            {
+              "label": "Market Update: Daily over extended Stocks",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/12-7-market-yi-108040200",
+              "type": "article",
+              "text": "更正一下大家對於我既market update 既預期先~ 我既Market update 唔會同大家講: 拿最近個市將會點行，準備點點點行 我既Market update 通常係指而家當炒D 乜, 個市熱鬧定冷清/ 或個市好強或好弱 從而如何轉變自己心態或策略,調整自己要關注D 咩playbook / setup 簡單D 講，唔係預測股市走向，而係而家個市：當下發生緊什麼 而day trader 對於大市發生緊D 咩呢個能力好重要 因為你唔會想係跌市時玩VCP long, 或橫行市玩Breakout trade 我地要順應個市，永遠活在當下"
+            }
+          ]
+        },
+        {
+          "id": "m6l2",
+          "number": 26,
+          "title": "Capitulation Trade",
+          "duration": "22 分鐘",
+          "level": "進階",
+          "summary": "Capitulation 是恐慌性拋售或搶購的末端。只有當價格與成交量同時極端，反轉機會才值得考慮。",
+          "objectives": [
+            "辨認 capitulation",
+            "分辨 steady strong",
+            "等確認才逆勢"
+          ],
+          "sections": [
+            {
+              "heading": "Capitulation 的條件",
+              "paragraphs": [
+                "Bar 幅度擴大、成交量倍數上升、價格遠離均線，代表市場出現恐慌。",
+                "如果價格只是慢慢上升，沒有成交量加速，那不是 capitulation，不要逆勢。"
+              ]
+            },
+            {
+              "heading": "入場與風險",
+              "paragraphs": [
+                "等反轉 bar 或結構突破才入場。止損放在極端點外。",
+                "目標是均線或 VWAP。如果價格出現 price acceptance，機會可能減弱。"
+              ]
+            }
+          ],
+          "checklist": [
+            "檢查 bar 幅度與成交量",
+            "不逆勢 steady strong",
+            "等反轉確認",
+            "止損極端點"
+          ],
+          "drill": "找 1 個 capitulation 例子，寫下價格與成交量怎樣極端。",
+          "quiz": {
+            "question": "Capitulation 最重要的兩個條件是甚麼？",
+            "options": [
+              "價格與成交量極端",
+              "市值與股息",
+              "分析師評級與目標價",
+              "時間與星期"
+            ],
+            "answer": 0,
+            "explain": "Capitulation 需要價格與成交量同時出現極端加速。"
+          },
+          "sources": [
+            {
+              "label": "Capitulation Trade Evernotes Playbook",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/capitulation-100397842",
+              "type": "article"
+            },
+            {
+              "label": "Daily Capitulation Playbook: XPEV, TAL",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/7-april-2025-tal-126180590",
+              "type": "article"
+            },
+            {
+              "label": "Monthly Live Meeting: Daily Capitulation Play",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/10yue-monthly-115227466",
+              "type": "video"
+            }
+          ],
+          "tags": [
+            "Capitulation",
+            "逆勢",
+            "成交量"
+          ],
+          "rules": [
+            "如果價格同成交量冇同時極端放大，唔好打 capitulation。",
+            "如果仲係 steady strong uptrend，唔好逆勢做空。",
+            "如果出現價格接受（inside bar、唔再加速），要等第二次確認或放棄。"
+          ],
+          "mistakes": [
+            "把「升得多」當 capitulation。",
+            "未等確認就逆勢。"
+          ],
+          "practice": {
+            "goal": "找 5 個 capitulation 案例，標出價格／成交量極端點同確認入場。",
+            "setup": "歷史圖表、課程原文。",
+            "steps": [
+              "比較連續 K 幅度同成交量。",
+              "等極端加速。",
+              "寫入場同止蝕。",
+              "對照結果。"
+            ],
+            "feedback": "對照原文 Steady Strong vs Capitulatory；檢查有冇太早。",
+            "upgrade": "5 個案例中 4 個能正確分辨 capitulation 同 steady strong。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "Capitulation Trade Evernotes Playbook",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/capitulation-100397842",
+              "type": "article",
+              "text": "因為我練緊呢個playbook 所以evernotes 做筆記時會打得比較完整，其他我平時做的playbook 只會記錄圖（因為細節太過重複，我廢事每日都打） 琴日咁岩有3隻Capitulation Trade 機會，我分享給大家看~ https://www.evernote.com/shard/s440/sh/354412ac-3bec-1d8a-5143-b5b663ed56e0/0vPAa9r50rpN_A4MOBYgCUDODPpSPySvJFo3dPTB7CNHB-99G8ixxRYZGA https://www.evernote.com/shard/s440/sh/d1c52a63-fd1a-aa7d-9f54-e7cf2576eb1b/Oh6lr5Vee6j…"
+            },
+            {
+              "label": "Daily Capitulation Playbook: XPEV, TAL",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/7-april-2025-tal-126180590",
+              "type": "article",
+              "text": "The daily Capitulation is the Big Key factor that the setup work so well!!! SPY spend 1 month to drop $60 and now just 3 days to drop $60, and don't forget this is index , not a stock !! Which is A++ daily capitulaiton Also HSI today drop 3000 points !!! FXI also daily capi Remember my playbook for daily over extended turn? Just flip it,…"
+            }
+          ]
+        },
+        {
+          "id": "m6l3",
+          "number": 27,
+          "title": "No Man's Land",
+          "duration": "16 分鐘",
+          "level": "進階",
+          "summary": "No Man's Land 是區間中間的低勝率地帶。專業交易者會避開，而不是硬做。",
+          "objectives": [
+            "辨認 No Man's Land",
+            "設定交易規則",
+            "減少 over trading"
+          ],
+          "sections": [
+            {
+              "heading": "甚麼是 No Man's Land",
+              "paragraphs": [
+                "股票在區間內橫盤、波動收縮，卡在支持與阻力中間。這時候入場，容易被來回掃。",
+                "沒有明確 catalyst 或清晰支持阻力時，最好等待。"
+              ]
+            },
+            {
+              "heading": "規則範例",
+              "paragraphs": [
+                "如果仍然想在區間內交易，只使用 25% 資金，最多嘗試兩次。",
+                "經過大幅下跌後，除非盤整至少 30 分鐘並再次跌破當日新低，否則不做空。沒有成交量，不交易。"
+              ]
+            }
+          ],
+          "checklist": [
+            "標記 No Man's Land",
+            "降低注碼或不做",
+            "等突破或跌破",
+            "記錄有此類交易的天數"
+          ],
+          "drill": "回顧今日交易，有無在 No Man's Land 進場？寫下當時原因。",
+          "quiz": {
+            "question": "No Man's Land 通常應該怎樣做？",
+            "options": [
+              "加大注碼",
+              "避免交易，等待明確突破",
+              "一定做 long",
+              "一定做 short"
+            ],
+            "answer": 1,
+            "explain": "No Man's Land 是低勝率地帶，應避免交易，等待明確方向。"
+          },
+          "sources": [
+            {
+              "label": "No Man's Land",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/no-mans-land-135600602",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "No Man's Land",
+            "Over trading",
+            "區間"
+          ],
+          "rules": [
+            "如果價格喺區間中間、波動收縮，就當 No Man's Land，唔做新倉。",
+            "如果一定要做，最多用計劃倉位 25%，且最多試兩次。",
+            "如果冇明確突破或新 catalyst，就等。"
+          ],
+          "mistakes": [
+            "悶市硬做。",
+            "區間中間追漲殺跌。"
+          ],
+          "practice": {
+            "goal": "翻查最近 10 筆交易，標出邊啲係喺 No Man's Land 入場，並寫規則防止再犯。",
+            "setup": "交易日誌、圖表、課程原文。",
+            "steps": [
+              "重溫每筆入場位置。",
+              "標出區間中間／無 catalyst。",
+              "統計比例同結果。",
+              "寫 3 條 anti-playbook。"
+            ],
+            "feedback": "對照原文規則；用比例同虧損金額衡量改善。",
+            "upgrade": "之後 10 筆交易中，No Man's Land 入場 ≤ 1 次。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "No Man's Land",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/no-mans-land-135600602",
+              "type": "article",
+              "text": "Lance 提出「No Man's Land」這個概念，是指波動性收縮、難以出現明確走勢的盤整區間。在這些區域內，獲利的機會大減，反而容易因為頻繁小虧損而蠶食掉先前的收益。 他強調，辨認股票正在盤整的階段非常重要，除非有明確的契機（如最新消息或清晰明顯的支撐／阻力），否則應避免在這種時期進行交易。透過分析自己的交易數據並建立規則，以減少在這些低勝率區域的操作，交易者能有效提升勝率、守住利潤，把重點放在更高質素的突破盤整機會。…"
+            }
+          ]
+        },
+        {
+          "id": "m6l4",
+          "number": 28,
+          "title": "Easy Money Trade",
+          "duration": "18 分鐘",
+          "level": "進階",
+          "summary": "Easy Money Trade 是穩定、可重複、低風險、高勝率的 setup。先靠它建立穩定 P&L，再放大。",
+          "objectives": [
+            "找出自己的 easy money trade",
+            "重複執行",
+            "穩定後才 size up"
+          ],
+          "sections": [
+            {
+              "heading": "Easy Money 的特徵",
+              "paragraphs": [
+                "走勢緩慢、出現頻繁、風險低、勝率高。它可能不刺激，但能建立穩定損益。",
+                "Lance 的例子是 exhaustion gap trade：重複、可預測、風險明確。"
+              ]
+            },
+            {
+              "heading": "由細開始",
+              "paragraphs": [
+                "先問：我可以做的最簡單、最可複製的 100 美元交易是甚麼？",
+                "穩定後才加大注碼。不要一开始就追求大波動、高風險的交易。"
+              ]
+            }
+          ],
+          "checklist": [
+            "找出最穩定的 setup",
+            "每日重複",
+            "記錄勝率與 R",
+            "穩定後才 size up"
+          ],
+          "drill": "寫下你最穩定、最可重複的 setup，並定義入場與止損。",
+          "quiz": {
+            "question": "Easy Money Trade 的目標是甚麼？",
+            "options": [
+              "刺激的大波動",
+              "穩定、可重複的利潤",
+              "每日交易次數",
+              "高槓桿"
+            ],
+            "answer": 1,
+            "explain": "Easy money trade 重點是穩定與可重複，建立長期 P&L。"
+          },
+          "sources": [
+            {
+              "label": "Easy Money Trades Make Trading Careers",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/easy-money-make-135993887",
+              "type": "article"
+            },
+            {
+              "label": "Lance's Concept: Easy Money Trade",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/lances-concept-102663745",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "Easy Money",
+            "穩定",
+            "重複"
+          ],
+          "rules": [
+            "如果一個 setup 唔係簡單、可重複、高勝率、低風險，就唔算 easy money trade。",
+            "如果未穩定賺錢，就唔好加大倉位或做複雜 setup。",
+            "如果同一 setup 連續做到穩定，才慢慢 size up。"
+          ],
+          "mistakes": [
+            "追求刺激或複雜 setup。",
+            "未穩定就加大注碼。"
+          ],
+          "practice": {
+            "goal": "從自己日誌找出 1 個最穩定、最易重複嘅 setup，寫低佢嘅 5 個特徵。",
+            "setup": "交易日誌、歷史圖表。",
+            "steps": [
+              "列出過去賺錢交易。",
+              "找重複出現嘅模式。",
+              "定義 easy money trade 條件。",
+              "用 10 個歷史案例測試。"
+            ],
+            "feedback": "對照原文 Lance 例子；檢查係咪「簡單到可以重複」。",
+            "upgrade": "用細倉重複 10 次，勝率同執行率達標才 size up。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "Easy Money Trades Make Trading Careers",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/easy-money-make-135993887",
+              "type": "article",
+              "text": "Lance 討論了掌握「Easy Money Trade」的重要性，這些交易是指穩定且可複製的交易模式，是成功交易的基礎。他回顧自己早期在交易上的掙扎，並特別提到一個關鍵的「耗盡缺口交易」（exhaustion gap trade），這個交易重燃了他的信心並改變了職業生涯的走向。 「Easy Money Trade」的特點在於走勢緩慢、出現頻繁、風險低且勝率高，這讓交易者可以建立穩定的損益表（P&L），有效控制回撤，並為抓住更大機會預留空間。 Lance 強調，應該從一套可靠的交易模式開始，逐步擴大規模，並專注於穩定性，而不是去追逐波動大、高風險的交易。這種方法不僅能建立信心，還能讓交易者隨著時間推移，將小而穩定的獲利逐漸累積成重大的收益。…"
+            }
+          ]
+        }
+      ],
+      "prerequisites": [
+        "m4",
+        "m5"
+      ]
+    },
+    {
+      "id": "m7",
+      "number": 7,
+      "title": "風險管理與倉位",
+      "subtitle": "先存活，再盈利",
+      "description": "風險管理、position sizing、R multiple、bad day 規則。這些決定你能不能在市場留下來。",
+      "lessons": [
+        {
+          "id": "m7l1",
+          "number": 29,
+          "title": "風險管理四招",
+          "duration": "20 分鐘",
+          "level": "入門",
+          "summary": "風險管理不是止損咁簡單，而是控制每筆交易、每日、每週的風險總量。",
+          "objectives": [
+            "設定每筆風險",
+            "設定每日上限",
+            "避免爆倉"
+          ],
+          "sections": [
+            {
+              "heading": "每筆交易風險",
+              "paragraphs": [
+                "先用固定金額或帳戶百分比定義 1R。倉位大小由止損距離決定，而不是凭感覺。",
+                "如果止損很遠，注碼就要細；如果止損很近，注碼可以較大，但不要超過上限。"
+              ]
+            },
+            {
+              "heading": "每日與每週上限",
+              "paragraphs": [
+                "設定每日最大虧損，達到就停手。這可以避免一日的壞情緒毀掉幾週利潤。",
+                "每週檢討風險使用情況。如果連續虧損，降低注碼，而不是加大注碼追回。"
+              ]
+            }
+          ],
+          "checklist": [
+            "入場前計算 size",
+            "設定每日最大虧損",
+            "達上限停手",
+            "連續虧損降低注碼"
+          ],
+          "drill": "計算你的 1R 金額，寫下每日最大虧損與停手規則。",
+          "quiz": {
+            "question": "Position size 主要由甚麼決定？",
+            "options": [
+              "感覺",
+              "風險金額與止損距離",
+              "股票名氣",
+              "昨日盈虧"
+            ],
+            "answer": 1,
+            "explain": "倉位大小由可承受風險與止損距離計算，不是凭感覺。"
+          },
+          "sources": [
+            {
+              "label": "Chapter 9. 風險管理",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-9-feng-98532024",
+              "type": "video"
+            },
+            {
+              "label": "Your Real Risk Part 1",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/your-real-risk-40691788",
+              "type": "article"
+            },
+            {
+              "label": "Day Trade 風險管理 Step by Step",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/day-trade-de-li-58888477",
+              "type": "video"
+            }
+          ],
+          "tags": [
+            "風險管理",
+            "Position Size",
+            "1R"
+          ],
+          "rules": [
+            "如果一筆交易風險超過戶口 1–2%，就減倉或唔做。",
+            "如果一日虧損到預設上限，就停手，唔好報復交易。",
+            "如果連續虧損或狀態差，就縮小倉位，唔好加大。"
+          ],
+          "mistakes": [
+            "冇每日上限。",
+            "輸錢後加注追回。"
+          ],
+          "practice": {
+            "goal": "寫低自己嘅每筆、每日、每週最大風險規則，並喺 5 個交易日執行。",
+            "setup": "戶口數字、日誌、課程原文。",
+            "steps": [
+              "計算每筆最大股數。",
+              "設每日最大虧損。",
+              "設每週上限。",
+              "每日收市檢查有冇超限。"
+            ],
+            "feedback": "用日誌核對；計算遵守率。",
+            "upgrade": "連續 10 日冇超過風險上限。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "Your Real Risk Part 1",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/your-real-risk-40691788",
+              "type": "article",
+              "text": "Trading 係講緊風險與回報，我地有必要對風險有緊好的把握，才能走得更遠。 以下的技巧，如果你學識了，長遠可以節省不少金錢，特別是你想玩大注碼的情況，這些技巧更是變得必須的。 以下的例子，我做得不好，不過我會照講應該要什樣做才是正確。 首先在影片中，我正在做VIPS long 1000 share at 18.72，19元是阻力位，現在正面對阻力位。 然後在18.99 出現了十萬股NYSE，因此我在19.00 加多了1000股。 我的計劃是只要10萬股有人沽，我就會立即平倉。 為什麼？你們必須要留意18.99大貨量下面有多少貨，這些才是真正風險所在。…"
+            }
+          ]
+        },
+        {
+          "id": "m7l2",
+          "number": 30,
+          "title": "Position Sizing 與 Exponential Bet Sizing",
+          "duration": "20 分鐘",
+          "level": "進階",
+          "summary": "Exponential Bet Sizing 是根據機會質量調整注碼：A 級大注，C/D 級細注或不注。",
+          "objectives": [
+            "分辨 A/B/C/D 交易",
+            "按質量調整注碼",
+            "避免過度交易"
+          ],
+          "sections": [
+            {
+              "heading": "交易分級",
+              "paragraphs": [
+                "A 級：每月只出現幾次的全壘打機會。B 級：每月數十次的好機會。C 級：普通正 EV。D 級：負 EV 或五五波。",
+                "只有當你能穩定分辨級別，才適合使用 exponential bet sizing。新手先專注 easy money trade。"
+              ]
+            },
+            {
+              "heading": "調整注碼",
+              "paragraphs": [
+                "頂級交易者往往只有 5% 的交易占年度損益的 80%。他們會在最好的機會上下注更多。",
+                "不要在所有交易都加大注碼。只在 A 級機會，並且事先計劃風險。"
+              ]
+            }
+          ],
+          "checklist": [
+            "每筆標記 A/B/C/D",
+            "A 級才加大",
+            "D 級不做",
+            "先穩定 easy money"
+          ],
+          "drill": "將最近 10 筆交易分為 A/B/C/D，寫下分類理由。",
+          "quiz": {
+            "question": "Exponential Bet Sizing 的前提是甚麼？",
+            "options": [
+              "每日交易",
+              "能分辨交易機會質量",
+              "使用最大槓桿",
+              "跟隨別人下注"
+            ],
+            "answer": 1,
+            "explain": "你必須能區分 A/B/C/D 級機會，才能按質量調整注碼。"
+          },
+          "sources": [
+            {
+              "label": "Exponential Bet Sizing",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/exponential-bet-136070567",
+              "type": "article"
+            },
+            {
+              "label": "Lance 對交易機會分級的討論",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/xi-wo-ji-wen-ti-136074860",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "Position Sizing",
+            "注碼",
+            "A/B/C/D"
+          ],
+          "rules": [
+            "如果未有能力分 A/B/C/D 級，就唔好用 exponential bet sizing。",
+            "如果係 A 級機會，先計劃風險，再決定加注；唔好臨場先加。",
+            "如果係 C/D 級，就細注或唔做，唔好因為悶而做。"
+          ],
+          "mistakes": [
+            "所有交易同樣大注。",
+            "把每筆都當 A 級。"
+          ],
+          "practice": {
+            "goal": "將最近 10 筆交易分 A/B/C/D 級，寫低分類理由，比較各級平均 R。",
+            "setup": "日誌、課程原文。",
+            "steps": [
+              "定義 A/B/C/D 標準。",
+              "逐筆分類。",
+              "計算各級結果。",
+              "寫低下次如何調整注碼。"
+            ],
+            "feedback": "對照原文 Lance 定義；檢查分類有冇「事後孔明」。",
+            "upgrade": "連續 10 筆能事前分類，且 A 級平均 R 高於 C 級。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "Exponential Bet Sizing",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/exponential-bet-136070567",
+              "type": "article",
+              "text": "Lance 討論了對於想在不改變交易策略的情況下，更快速增長賬戶的交易者而言，正確下注規模的重要性。 他介紹了一個名為（exponential bet sizing）的概念，讓交易者可以根據交易機會的質量來調整下注金額，從而在高價值交易中最大化回報。 經驗豐富的交易者往往能從少部分交易中獲得顯著的利潤，他們更專注於較少但品質更高的機會。 Lance 強調，這種方法不論對於仍在掙扎的交易者，還是已經持續盈利的交易者來說，都適用於將交易水準提升到更高層次。…"
+            },
+            {
+              "label": "Lance 對交易機會分級的討論",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/xi-wo-ji-wen-ti-136074860",
+              "type": "article",
+              "text": "Lance 探討了交易員在低潮期常面對的兩個關鍵問題：如何判斷表現不佳是源於個人錯誤還是市場環境的變化，以及何時應該調整策略。 建議的核心是對交易結果負起全部責任，因為 90% 的困境源於交易員的錯誤或未及時適應市場變化。 關鍵步驟包括檢視自己的交易方式、專注於特定且高勝率的進場機會，並避免與市場趨勢對抗。 短期行動上，應先縮小部位規模、採取防守思維，同時重新評估策略。 Lance 也強調應使用近期數據而非僅依賴歷史勝率，並建立調整倉位的規則，分析市場指標（如波動率指數 VIX 水平）、主題與成交量。 透過與其他交易員交流來比較表現，以及定期檢討，可以幫助及早察覺新興趨勢或操作上的偏差。…"
+            }
+          ]
+        },
+        {
+          "id": "m7l3",
+          "number": 31,
+          "title": "止損、R Multiple 與 Bad Day",
+          "duration": "18 分鐘",
+          "level": "進階",
+          "summary": "止損是風險定義，不是預測。R multiple 幫你用統一單位衡量交易，bad day 規則幫你保住資本。",
+          "objectives": [
+            "用 R multiple 衡量交易",
+            "設定合理止損",
+            "處理壞日子"
+          ],
+          "sections": [
+            {
+              "heading": "止損的邏輯",
+              "paragraphs": [
+                "止損可以放在 2 分鐘 bar 高低位、當日高低點或結構位置。原則是風險明確。",
+                "有經驗的交易者有時會基於 EV 調整止損，但新手應嚴格遵守預先設定的規則。"
+              ]
+            },
+            {
+              "heading": "R Multiple 與 Bad Day",
+              "paragraphs": [
+                "R multiple = 盈利或虧損除以初始風險。用 R 可以比較不同股票、不同注碼的交易。",
+                "Bad day 規則：連續虧損、情緒失控、偏離計劃時停手。保留資本，明天再來。"
+              ]
+            }
+          ],
+          "checklist": [
+            "每筆記錄 1R",
+            "不擴大止損",
+            "計算 R multiple",
+            "Bad day 停手"
+          ],
+          "drill": "計算最近 10 筆交易的 R multiple，找出平均 R。",
+          "quiz": {
+            "question": "R multiple 是甚麼？",
+            "options": [
+              "盈利或虧損相對初始風險的倍數",
+              "股票市值",
+              "成交量",
+              "移動平均線"
+            ],
+            "answer": 0,
+            "explain": "R multiple 用初始風險作為單位，衡量交易結果。"
+          },
+          "sources": [
+            {
+              "label": "Your Real Risk Part 1",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/your-real-risk-40691788",
+              "type": "article"
+            },
+            {
+              "label": "什麼時候不該遵循系統的停損指示",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/shi-mo-shi-hou-127791723",
+              "type": "article"
+            },
+            {
+              "label": "Chapter 9. 風險管理",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-9-feng-98532024",
+              "type": "video"
+            }
+          ],
+          "tags": [
+            "止損",
+            "R Multiple",
+            "Bad Day"
+          ],
+          "rules": [
+            "如果入場前冇定止蝕位，就唔好入場。",
+            "如果 R:R 少於 1:1，要有好強理由才做。",
+            "如果當日已經到 bad day 上限，就停止交易，明日再嚟。"
+          ],
+          "mistakes": [
+            "移動止蝕逃避止損。",
+            "輸錢後加大倉位。"
+          ],
+          "practice": {
+            "goal": "用 R multiple 記錄 10 筆交易，計算平均賺／蝕 R，寫低 bad day 規則。",
+            "setup": "日誌、課程原文。",
+            "steps": [
+              "每筆入場前寫 risk。",
+              "平倉後計 R。",
+              "統計勝率同平均 R。",
+              "設 bad day 規則。"
+            ],
+            "feedback": "對照原文〈什麼時候不該遵循系統的停損指示〉；檢查例外有冇理由。",
+            "upgrade": "連續 10 筆都有事前止蝕同 R 記錄。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "Your Real Risk Part 1",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/your-real-risk-40691788",
+              "type": "article",
+              "text": "Trading 係講緊風險與回報，我地有必要對風險有緊好的把握，才能走得更遠。 以下的技巧，如果你學識了，長遠可以節省不少金錢，特別是你想玩大注碼的情況，這些技巧更是變得必須的。 以下的例子，我做得不好，不過我會照講應該要什樣做才是正確。 首先在影片中，我正在做VIPS long 1000 share at 18.72，19元是阻力位，現在正面對阻力位。 然後在18.99 出現了十萬股NYSE，因此我在19.00 加多了1000股。 我的計劃是只要10萬股有人沽，我就會立即平倉。 為什麼？你們必須要留意18.99大貨量下面有多少貨，這些才是真正風險所在。…"
+            },
+            {
+              "label": "什麼時候不該遵循系統的停損指示",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/shi-mo-shi-hou-127791723",
+              "type": "article",
+              "text": "在頂尖交易層級，優化停損點的設置往往不僅僅是遵循僵化的系統，而是根據期望值來做決策，即使這有時意味著要打破自己的規則。 雖然 Lance 通常會使用移動停損（如前一根K棒的高點或低點）作為依據，但他強調自己並不拘泥於任何一種方法--唯一的原則是堅持使用能持續帶來最佳結果的方式。 有經驗的交易者有時可以在盤勢結構顯示更佳風險報酬比時，合理地「臨場調整」（即偏離原本系統）；但對於初學者來說，強烈建議嚴格遵守預先設定的系統，以避免因情緒化而做出低價值的決策。 最重要的啟示是，每一次停損點的選擇都應以最大化期望值為依歸，而這需要經驗累積與數據追蹤。交易者應該反思何時適合臨場調整，並將其結果與傳統停損方式進行比較，以持續優化自身優勢。…"
+            }
+          ]
+        }
+      ],
+      "prerequisites": [
+        "m1",
+        "m5"
+      ]
+    },
+    {
+      "id": "m8",
+      "number": 8,
+      "title": "交易心理",
+      "subtitle": "處理結果，專注過程",
+      "description": "Bobblehead、Steady Strong vs Capitulatory、逆境與失控。心理不是安慰，而是風險管理的一部分。",
+      "lessons": [
+        {
+          "id": "m8l1",
+          "number": 32,
+          "title": "Bobblehead Concept",
+          "duration": "18 分鐘",
+          "level": "進階",
+          "summary": "Bobblehead Concept：專注可控的過程與長期期望值，不被每日 P&L 牽動。",
+          "objectives": [
+            "分清過程與結果",
+            "接受虧損為學習機會",
+            "建立長期成長心態"
+          ],
+          "sections": [
+            {
+              "heading": "結果不等於表現",
+              "paragraphs": [
+                "當日賺賠往往取決於市場走勢，不足以反映決策品質。唯一可控的是自己的標準、態度與行動。",
+                "把焦點放在過程，可以減少壓力，讓你在不同市況下保持穩定。"
+              ]
+            },
+            {
+              "heading": "虧損的價值",
+              "paragraphs": [
+                "虧損日可能是成長最多的日子，因為你發現錯誤，然後改正。",
+                "不要用 P&L 定義自我價值。用「有無跟計劃」與「有無改善」評價自己。"
+              ]
+            }
+          ],
+          "checklist": [
+            "每日寫過程分數",
+            "不看 P&L 決定自我價值",
+            "記錄學到的錯誤",
+            "專注可控行動"
+          ],
+          "drill": "寫下今日 3 個可控行動，並為自己的過程打分。",
+          "quiz": {
+            "question": "Bobblehead Concept 的重點是甚麼？",
+            "options": [
+              "每日追求最大利潤",
+              "專注過程與長期期望值",
+              "避免所有虧損",
+              "跟隨市場情緒"
+            ],
+            "answer": 1,
+            "explain": "Bobblehead 強調專注可控過程與長期 EV，不被每日 P&L 牽動。"
+          },
+          "sources": [
+            {
+              "label": "Bobblehead Concept",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/bobblehead-zhuan-136137409",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "心理",
+            "過程",
+            "EV"
+          ],
+          "rules": [
+            "如果只用當日盈虧評價自己，就會被結果牽住；用「有冇跟規則」評價。",
+            "如果輸錢但跟足規則，唔好否定策略；當作一次學習數據。",
+            "如果賺錢但違規，都唔算好交易。"
+          ],
+          "mistakes": [
+            "以賺蝕論英雄。",
+            "輸錢就亂改規則。"
+          ],
+          "practice": {
+            "goal": "連續 5 日寫「過程分」同「結果分」分開嘅 Daily Report Card。",
+            "setup": "Daily Report Card 模板、日誌。",
+            "steps": [
+              "每日評規則遵守、執行、情緒。",
+              "分開記錄盈虧。",
+              "寫低今日學到咩。",
+              "週末統計「好交易但輸錢」比例。"
+            ],
+            "feedback": "對照 rubric；檢查有冇因單日結果改規則。",
+            "upgrade": "連續 10 日能分開評價過程同結果。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "Bobblehead Concept",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/bobblehead-zhuan-136137409",
+              "type": "article",
+              "text": "Lance 介紹了（Bobblehead Concept），這是一種心態，重點放在交易中的期望值，而非每日的盈虧（P&L）。這種方法鼓勵交易者減少對最終結果的執著，降低壓力，並著重於持續改進與適應能力。透過將虧損與挑戰視為學習的機會，交易者能提升長期表現與韌性。Lance 結合輔導經驗與個人經歷，強調關注可控因素、重視長期成長，以及建立可持續、以流程為導向的交易與自我提升方法的重要性。 Oliver's Notes: Bobblehead Concept 的核心理念，是在交易與人生中專注於期望值與可控的過程，而非每日盈虧（PnL）或短期結果。 結果不等於表現：當天賺賠往往取決於市場走勢，不足以反映決策品質。…"
+            }
+          ]
+        },
+        {
+          "id": "m8l2",
+          "number": 33,
+          "title": "Steady Strong vs Capitulatory",
+          "duration": "18 分鐘",
+          "level": "進階",
+          "summary": "穩定趨勢不要逆勢；只有價格與成交量極端加速，才是 capitulation。升得多不是做空理由。",
+          "objectives": [
+            "分辨穩定強勢與恐慌走勢",
+            "避免逆勢",
+            "等待極端信號"
+          ],
+          "sections": [
+            {
+              "heading": "Steady Strong",
+              "paragraphs": [
+                "Slope 穩定、價格與 EMA 距離近、成交量正常，即使升了很多，也不要逆勢。",
+                "「升得多」不是理由。市場可以持續延伸，直到出現真正的 capitulation。"
+              ]
+            },
+            {
+              "heading": "Capitulatory",
+              "paragraphs": [
+                "Bar 幅度一倍倍擴大、成交量倍數上升、價格遠離均線，才是 capitulation 候選。",
+                "即使出現 capitulation，也要等反轉確認。不要在半空中接飛刀。"
+              ]
+            }
+          ],
+          "checklist": [
+            "看 slope",
+            "看成交量",
+            "看離 EMA 距離",
+            "不逆勢穩定趨勢"
+          ],
+          "drill": "找 1 隻 steady strong 與 1 隻 capitulation 股票，寫下分別。",
+          "quiz": {
+            "question": "股票升了很多，是否應該立即做空？",
+            "options": [
+              "是，升多必跌",
+              "不是，要看是否出現 capitulation",
+              "只在星期一做空",
+              "只看市值"
+            ],
+            "answer": 1,
+            "explain": "升得多不是理由。只有價格與成交量極端加速，才考慮逆勢。"
+          },
+          "sources": [
+            {
+              "label": "Steady Strong vs Capitulatory",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/steady-strong-vs-135994503",
+              "type": "article"
+            },
+            {
+              "label": "如何定義及衡量過度延伸",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/ru-he-ding-yi-ji-135200044",
+              "type": "article"
+            },
+            {
+              "label": "移動平均線概述",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/yi-dong-ping-jun-133551914",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "Steady Strong",
+            "Capitulation",
+            "逆勢"
+          ],
+          "rules": [
+            "如果係穩定上升趨勢（slope 穩定、離 EMA 唔遠），唔好逆勢做空。",
+            "如果價格同成交量同時 extreme 放大，才考慮 capitulation 反轉。",
+            "如果只係升得多但冇加速或放量，唔算 capitulation。"
+          ],
+          "mistakes": [
+            "把穩定趨勢當過度延伸。",
+            "逆勢接飛刀。"
+          ],
+          "practice": {
+            "goal": "用 10 張圖分類「盤整／穩定強勢／capitulation」，至少 8 張正確。",
+            "setup": "10 張歷史圖、課程原文。",
+            "steps": [
+              "觀察 slope、K 幅度、成交量、EMA 距離。",
+              "分類。",
+              "寫低理由。",
+              "對照答案，重做錯嘅圖。"
+            ],
+            "feedback": "對照原文例子（AVGO、LIFW、F）；檢查有冇只看百分比。",
+            "upgrade": "10 張中 8 張正確，並能事前寫低逆勢條件。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "Steady Strong vs Capitulatory",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/steady-strong-vs-135994503",
+              "type": "article",
+              "text": "Lance 討論了一交易的概念，重點在於辨識「可持續」與「亢奮性」的價格走勢，尤其強調止損交易（capitulation trading）及均值回歸策略。 他認為分析價格走勢和成交量非常重要，可以分辨哪些是穩健、可持續的趨勢，哪些則是劇烈、亢奮的價格波動，容易出現反轉。 Lance 鼓勵交易者不僅要關注百分比變化，更要細看股票的走勢，包括Slope、成交量，以及與移動平均線和布林通道的距離等因素。 關鍵提醒是要識別價格走勢何時變得不可持續，避免與主要趨勢對抗，否則容易造成虧損。Lance 建議建立一套框架，把價格行為分為「盤整」、「穩定強勢」或「拋售式」等階段，適用於不同時間週期。透過定期檢視圖表並分類價格行為，交易者能培養更直覺、精準的交易判斷力。…"
+            },
+            {
+              "label": "如何定義及衡量過度延伸",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/ru-he-ding-yi-ji-135200044",
+              "type": "article",
+              "text": "Lance 探討了交易者如何定義及衡量一隻股票的過度延伸，並強調精確的定義對於有效交易至關重要。 他列出了六個關鍵指標： 1  偏離移動平均線的距離 2 偏離布林通道的幅度 3 連續上升/下跌的K棒數 4 距離近期盤整區間的遠近 5 價格隨時間的加速程度 6 價格走勢相對於大市或相關板塊的表現 Lance 強調，任何單一指標都不應該被單獨使用，並建議將這些指標視為一個連續光譜。綜合、多指標的分析方式能讓交易者在入市、離場和獲利了結時作出更明智的決策。…"
+            },
+            {
+              "label": "移動平均線概述",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/yi-dong-ping-jun-133551914",
+              "type": "article",
+              "text": "Lance 介紹了移動平均線作為一種多功能且強大的交易工具，並說明其在多種情境下的應用，包括： 移動平均線的用途 判斷過度延伸的指標 作為潛在反彈Reward 的其中一個指標 衡量盤整區間長度的依據 移動平均線本身可以成為支撐或阻力 --------------------------------------------------------------------------------------------------- 1.…"
+            }
+          ]
+        },
+        {
+          "id": "m8l3",
+          "number": 34,
+          "title": "面對逆境、失控與大輸",
+          "duration": "20 分鐘",
+          "level": "進階",
+          "summary": "面對逆境、失控與大輸，第一步是停手，第二步是分析，第三步是修正規則。",
+          "objectives": [
+            "辨認失控",
+            "建立停手規則",
+            "把虧損變成修正"
+          ],
+          "sections": [
+            {
+              "heading": "失控的信號",
+              "paragraphs": [
+                "報復交易、加大注碼、不認錯、盯著 P&L，都是失控信號。這時候最應該做的是停手。",
+                "停手不是軟弱，而是保護資本與判斷力。市場明天仍然存在。"
+              ]
+            },
+            {
+              "heading": "決策鏈覆盤",
+              "paragraphs": [
+                "寫下錯誤信念、當時決定、結果、學到甚麼、下次的新規則。",
+                "不要只說「運氣差」。找出可控制的部分，才是進步。"
+              ]
+            }
+          ],
+          "checklist": [
+            "設停手規則",
+            "寫決策鏈檢討",
+            "下一日細注",
+            "不報復交易"
+          ],
+          "drill": "寫一個最近虧損的決策鏈：信念、決定、結果、新規則。",
+          "quiz": {
+            "question": "大輸之後第一步應該做甚麼？",
+            "options": [
+              "加大注碼追回",
+              "停手，冷靜分析",
+              "立即再交易",
+              "怪責市場"
+            ],
+            "answer": 1,
+            "explain": "停手可以避免情緒化決策，之後再分析與修正。"
+          },
+          "sources": [
+            {
+              "label": "我分享一下我會點樣面對逆境",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/wo-fen-xiang-yi-143617464",
+              "type": "video"
+            },
+            {
+              "label": "每次的損失，都會有學習的機會",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/mei-ci-de-sun-du-102594456",
+              "type": "article"
+            },
+            {
+              "label": "交易時的心態、希望、貪婪",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/6yue-9ri-jiao-yi-38082350",
+              "type": "article"
+            },
+            {
+              "label": "The Best Trades Do Not Look Back",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/best-trades-dont-134238576",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "逆境",
+            "失控",
+            "檢討"
+          ],
+          "rules": [
+            "如果連續虧損或情緒失控，第一步係停手，唔係加大倉位追回。",
+            "如果一筆交易輸超過計劃，必須暫停並寫檢討，唔好即刻再入場。",
+            "如果發現自己「希望」價格返嚟，即係已經唔係按計劃交易。"
+          ],
+          "mistakes": [
+            "報復交易。",
+            "唔認錯，用運氣解釋虧損。"
+          ],
+          "practice": {
+            "goal": "寫一套「停手—分析—修正」流程，並喺一次模擬或真實虧損後實際執行。",
+            "setup": "日誌、課程原文。",
+            "steps": [
+              "寫低停手條件。",
+              "寫 3 個檢討問題。",
+              "重溫一次虧損交易，寫出修正規則。",
+              "下次遇到即刻用。"
+            ],
+            "feedback": "對照原文；檢查修正係咪具體到可以寫成 if/then。",
+            "upgrade": "下次出現違規或大虧時，24 小時內完成檢討並更新 anti-playbook。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "每次的損失，都會有學習的機會",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/mei-ci-de-sun-du-102594456",
+              "type": "article",
+              "text": "每當有比預期更大的意外損失，我會這樣分析細節，盡量學從中找學習機會，以防下次再犯 Big lost from LAC I play too aggressive the support hold the problem here : If the trend is down, then consolidate, it can short big But there is no clearn trend before the Consolidation spend so many time just tight range the support and resistance tend to fake people out See the first Big down mo…"
+            },
+            {
+              "label": "交易時的心態、希望、貪婪",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/6yue-9ri-jiao-yi-38082350",
+              "type": "article",
+              "text": "由於我忘記了把時間順序返才在charles export data，因此累計盈利線時間順序調轉了。 在圖中看見回落的時間點應該在最後時發生。一開始不斷賺至大約$450美金，開始失控輸掉170美金，最後回落至264.46美金，通常我會把盈利回落一時強制自己當日結束交易。 今天未到11點就結束了，因為我犯了幾嚴重錯誤導致盈利回落太多。 如果我是按機率和風險回報比而輸，我會完全不影響。 但今天我是受心理因素，貪婪，希望影響，我十分怪自己的行為，因此停止了交易，以防更多的失控。…"
+            },
+            {
+              "label": "The Best Trades Do Not Look Back",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/best-trades-dont-134238576",
+              "type": "article",
+              "text": "Lance 強調其中一條原則：「最好的交易不會回頭」——意思是，優質交易會立即發揮效果，不會回撤至先前的價格水平重新測試。 透過像是受新聞推動的突破行情或首次公開募股（IPO）等例子，說明強勢交易通常會因為需求壓倒性地強大而出現立即性的延續走势；而那些會拉回的則常反映出動能較弱、預期價值較低。 那些只在拉回時進場，或在價格回到關鍵水平時不斷加碼的交易者，可能是在選擇品質較差的交易，甚至因此削弱原本優質交易的價值。 最終，將這原則融入交易策略中，有助於優化進場時機、部位規模與整體績效。…"
+            }
+          ]
+        }
+      ],
+      "prerequisites": [
+        "m1",
+        "m7"
+      ]
+    },
+    {
+      "id": "m9",
+      "number": 9,
+      "title": "實戰與持續進步",
+      "subtitle": "把課程變成自己的系統",
+      "description": "用 Playbook、日誌與 Daily Report Card 建立 SOP，再用 30 天計劃把一個 setup 練到穩定。",
+      "lessons": [
+        {
+          "id": "m9l1",
+          "number": 35,
+          "title": "建立自己的 Playbook 與 Daily Report Card",
+          "duration": "18 分鐘",
+          "level": "進階",
+          "summary": "把課程變成自己的系統：用 Playbook、日誌與 Daily Report Card 建立可重複的交易流程。",
+          "objectives": [
+            "整合所學",
+            "建立交易 SOP",
+            "持續改進"
+          ],
+          "sections": [
+            {
+              "heading": "交易 SOP",
+              "paragraphs": [
+                "完整流程：開市前 watchlist → 等 setup → 入場 → 止損 → 注碼 → 記錄 → 覆盤。",
+                "每個步驟都要有明確規則，避免臨場憑感覺。"
+              ]
+            },
+            {
+              "heading": "每日與每週",
+              "paragraphs": [
+                "每日填 DRC：有無跟計劃？有無做 A+？最大錯誤？",
+                "每週回顧一次，只改一個變數。每月統計勝率、平均 R、最大回撤。"
+              ]
+            }
+          ],
+          "checklist": [
+            "寫出每日 SOP",
+            "每日填 DRC",
+            "每週改一個變數",
+            "每月統計"
+          ],
+          "drill": "寫出你的每日交易 SOP，由開市前到收市後。",
+          "quiz": {
+            "question": "交易系統化最重要的是甚麼？",
+            "options": [
+              "複雜的指標",
+              "可重複與可檢驗的流程",
+              "每日交易次數",
+              "高槓桿"
+            ],
+            "answer": 1,
+            "explain": "系統化讓流程可重複、可檢驗，才能持續改進。"
+          },
+          "sources": [
+            {
+              "label": "Chapter 10. Playbook",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-10-98532176",
+              "type": "video"
+            },
+            {
+              "label": "Chapter 10. Daily Report Card",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/chapter-10-daily-98532171",
+              "type": "video"
+            },
+            {
+              "label": "My Playbook",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/my-playbook-tier-125966866",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "SOP",
+            "DRC",
+            "系統"
+          ],
+          "rules": [
+            "如果冇書面 Playbook，就唔算有系統；要寫低入場、止蝕、出場同倉位規則。",
+            "如果冇每日 Daily Report Card，就唔知自己有冇跟規則。",
+            "如果規則改咗，要寫低原因同日期，方便日後回顧。"
+          ],
+          "mistakes": [
+            "規則只喺腦。",
+            "每次輸錢就改規則。"
+          ],
+          "practice": {
+            "goal": "完成一份個人 Playbook（至少 3 個 setup + anti-playbook）同每日 Daily Report Card 模板。",
+            "setup": "課程全部筆記、日誌、模板。",
+            "steps": [
+              "整理自己最擅長 setup。",
+              "寫 if/then 規則。",
+              "寫 anti-playbook。",
+              "設計 Daily Report Card 並連續用 5 日。"
+            ],
+            "feedback": "對照 rubric；檢查其他人能否照住執行。",
+            "upgrade": "用 Playbook 連續 10 筆交易，規則遵守率 ≥ 80%。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "My Playbook",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/my-playbook-tier-125966866",
+              "type": "article",
+              "text": "我想搵一個位去做一個小小既my playbook 總結: 到底我有D 咩playbook 去應付每一日: 1 Breakout 2 Capitulation 3 Strong leg and first pullback 4 Daily over extended Trun 5 Breaking News (First in or First Breakout) 當然呢個只係好簡略，但可以幫你地睇discord oliver review 時，知道我做緊D 乜 我之後得閒會將discord 果D review 慢慢加入去patreon 分類返比大家study"
+            }
+          ]
+        },
+        {
+          "id": "m9l2",
+          "number": 36,
+          "title": "30 天學習計劃與持續進步",
+          "duration": "20 分鐘",
+          "level": "進階",
+          "summary": "30 天學習計劃：用少量、重複、刻意練習，把一個 setup 練到穩定，再擴展。",
+          "objectives": [
+            "設計 30 天計劃",
+            "練習刻意練習",
+            "追蹤進度"
+          ],
+          "sections": [
+            {
+              "heading": "四週安排",
+              "paragraphs": [
+                "第 1 週：基礎、工具、選股。第 2 週：技術分析與盤面。第 3 週：選一個 setup 深入練習。第 4 週：實戰、覆盤、調整。",
+                "每次只專注一個目標。不要同時學五個 setup。"
+              ]
+            },
+            {
+              "heading": "持續進步",
+              "paragraphs": [
+                "每日 30 至 60 分鐘學習或覆盤。用模擬或細注驗證。每週末檢討一次。",
+                "不要比較別人的短期成績。交易是長期競賽，穩定比速度重要。"
+              ]
+            }
+          ],
+          "checklist": [
+            "選一個 setup",
+            "每日練習",
+            "週末檢討",
+            "不比較短期成績"
+          ],
+          "drill": "寫下你的 30 天計劃：每週目標、每日練習、檢討方式。",
+          "quiz": {
+            "question": "30 天計劃最重要的是甚麼？",
+            "options": [
+              "每日交易",
+              "重複與刻意練習一個目標",
+              "學越多 setup 越好",
+              "追求即時利潤"
+            ],
+            "answer": 1,
+            "explain": "少量、重複、刻意練習，比一次學很多更有效。"
+          },
+          "sources": [
+            {
+              "label": "Oliver 的刻意練習計劃",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/olivers-practice-112139893",
+              "type": "article"
+            },
+            {
+              "label": "學習階段",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/xue-xi-jie-duan-110624226",
+              "type": "article"
+            },
+            {
+              "label": "Lance 對新手的建議",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/lance-dui-xin-de-112279550",
+              "type": "article"
+            },
+            {
+              "label": "Mindset in the A.M.",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/mindset-in-m-39097631",
+              "type": "article"
+            }
+          ],
+          "tags": [
+            "30 天",
+            "刻意練習",
+            "進步"
+          ],
+          "rules": [
+            "如果一次過改太多嘢，會唔知邊樣有效；每週只改一個變數。",
+            "如果只練熟悉嘅 setup，唔會進步；刻意練弱點。",
+            "如果冇記錄，就冇辦法知道自己有冇進步。"
+          ],
+          "mistakes": [
+            "冇計劃，跟心情練。",
+            "練強項唔練弱點。"
+          ],
+          "practice": {
+            "goal": "設計一個 30 天計劃：每週一個重點弱點、每日 20 分鐘練習、每週一次檢討。",
+            "setup": "課程、日誌、30 天日曆。",
+            "steps": [
+              "寫低 4 個弱點。",
+              "每週揀 1 個。",
+              "設計每日 drill。",
+              "每週日檢討同調整。"
+            ],
+            "feedback": "每週用 rubric 同交易日誌檢查；記錄「有冇做」而唔係「有冇賺」。",
+            "upgrade": "完成 30 天後，用數據比較第一週同第四週嘅遵守率同錯誤次數。",
+            "reviewDays": [
+              1,
+              3,
+              7,
+              14,
+              30
+            ]
+          },
+          "sourceExcerpts": [
+            {
+              "label": "Oliver 的刻意練習計劃",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/olivers-practice-112139893",
+              "type": "article",
+              "text": "Day Trading 其實有好多特別既skill set 係需要刻意練習 之前有人問我點睇News 對股票既影響，我好老實講呢個係我既弱項 因為我好少真係去睇新聞，好多時我直頭開市前5分鐘先開機.. 不過我好明顯知道呢個係我弱項,而我見lance 呢方面係prefessional 可以用breaking news 輕鬆幾球美金一年 所以我對我自己這方面既刻意練習，計劃安排如下: 1: 我通常炒到10:30 就收手, 而家10:30 休息5分鐘, 重望10:30-11:30 既要求, 開哂D News sources 放係中間個mon 到睇news, 或等Trade idea 叫Breaking news /Capitulation 等機會 2: 第二日做檢討時重新望返有…"
+            },
+            {
+              "label": "學習階段",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/xue-xi-jie-duan-110624226",
+              "type": "article",
+              "text": "有人問我新手應該如何學習: 呢個問題其實我都答過好多次，不過可能D post 太多，洗走哂 我係到簡單咁再答多次: 新手應該吸收知識(而呢D 知識你要確保係有用，例如...um..既然呢到係我patreon 我就直接D咁講) 例如如果一D 出面好出名既教學，例如MACD, ICT, RSI, VCP .. 好多好多 前題係我認為你必須得知教你果個係穩定賺錢.. 我係到用一D youtuber 做例子(重申我咁做好似好衰，不過呢到係付費patreon ,少D人睇,我唔介意老實D咁講) 呢位youtuber 好似好勁吧? 5年交易者 而佢最近一年做真實的自己，佢就是不能穩定盈利 不斷爆倉，7年經驗也不代表穩定盈利...…"
+            },
+            {
+              "label": "Lance 對新手的建議",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/lance-dui-xin-de-112279550",
+              "type": "article",
+              "text": "有一個人問新手應該點樣? Lance: 新手一開始無Edge 根本唔應該Risk 任何capital, 或者你可以玩1 股去練習 Lance: 要認識到Learning Curve 係Longer 佢係SMB 同Trillium 呢D Tier 1 Trading firm, 會同所有新入職既人講: It is a 2 years learning curve 佢地前題係有以下呢D 資源: 1 With Close Mentorship 2 With a Trading pod 3 With Firm Technology 4 With Firm Resources 5 It's not your Capital You have all Optimal envirome…"
+            },
+            {
+              "label": "Mindset in the A.M.",
+              "href": "https://www.patreon.com/MyTradingJournalHK/posts/mindset-in-m-39097631",
+              "type": "article",
+              "text": "在每天之前，您應該提醒自己要有耐心和紀律。這將是漫長的一天，如果您有耐心的話，機會會增加。通過保持紀律，您將最大限度地利用這些機會。 Before each day you should remind yourself to be patient and disciplined. It will be a long day and opportunities will arise if you are patient. You will maximize these opportunities by maintaining your discipline. 相信今天將是美好的一天。想像一個美好的一天。如果您相信這一點，那麼它將發生。…"
+            }
+          ]
+        }
+      ],
+      "prerequisites": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6",
+        "m7",
+        "m8"
+      ]
+    }
+  ]
+}
